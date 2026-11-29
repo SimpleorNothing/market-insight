@@ -1,7 +1,338 @@
 {
-  "updatedAt": "2026-11-29T01:00:53.719Z",
+  "updatedAt": "2026-11-29T12:52:32.602Z",
   "schemaVersion": "v2",
   "items": [
+    {
+      "id": 10838,
+      "lens": "정책",
+      "grade": "주요",
+      "impact": 3.8,
+      "factors": {
+        "salesRelevance": 4,
+        "timeUrgency": 3,
+        "marketSize": 5,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [],
+      "tags": [
+        "관세",
+        "통상",
+        "중국",
+        "멕시코",
+        "북미"
+      ],
+      "headline": "멕시코 국경 관세, 북미 자동차 압박 속 중국 경쟁사 약진",
+      "summary": "멕시코 국경 관세 조치가 북미 지역 자동차 제조사들을 압박하고 있으며, 그 사이 중국 경쟁사들이 입지를 넓히고 있습니다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "멕시코 국경 관세가 북미 자동차 제조사들을 압박함"
+        },
+        {
+          "type": "content",
+          "text": "중국 경쟁사들이 시장에서 입지를 넓히고 있음"
+        }
+      ],
+      "source": {
+        "name": "Google News - US Trade Policy",
+        "url": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground"
+      },
+      "region": "US",
+      "publishedAt": "2026-11-29T12:00:00.000Z",
+      "url": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground",
+      "linkCheckedAt": "2026-11-29T12:50:09.035Z",
+      "image": "https://www.freightwaves.com/wp-content/uploads/2026/11/27/Borderlands_trade_NOV27-26.jpg",
+      "imageChecked": true
+    },
+    {
+      "id": 10840,
+      "lens": "거시",
+      "grade": "참고",
+      "impact": 2.3,
+      "factors": {
+        "salesRelevance": 2,
+        "timeUrgency": 1,
+        "marketSize": 4,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [],
+      "tags": [
+        "원자재",
+        "건설수요",
+        "시장전망"
+      ],
+      "headline": "프리페인티드 메탈 시장, 2035년까지 건설 수요로 성장 전망",
+      "summary": "인덱스박스는 프리페인티드 메탈 시장이 2035년까지 건설 수요와 친환경 건축 기준으로 성장할 것으로 전망했습니다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "프리페인티드 메탈 시장은 2035년까지 지속적인 성장세 전망"
+        },
+        {
+          "type": "content",
+          "text": "건설 수요 증가와 친환경 건축 표준이 시장 성장을 견인"
+        }
+      ],
+      "source": {
+        "name": "Google News - Appliance Consumer & Retail US",
+        "url": "https://www.indexbox.io/blog/pre-painted-metal-market-forecast-to-2035-construction-demand-and-green-building-standards-drive-growth/"
+      },
+      "region": "US",
+      "publishedAt": "2026-11-29T10:36:04.000Z",
+      "url": "https://www.indexbox.io/blog/pre-painted-metal-market-forecast-to-2035-construction-demand-and-green-building-standards-drive-growth/",
+      "linkCheckedAt": "2026-11-29T12:50:09.035Z",
+      "image": "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-pre-painted-metal-market-analysis-forecast-size-trends-and-insights-1795948587.webp",
+      "imageChecked": true
+    },
+    {
+      "id": 10833,
+      "lens": "경쟁사",
+      "grade": "주시",
+      "impact": 2.6,
+      "factors": {
+        "salesRelevance": 2,
+        "timeUrgency": 3,
+        "marketSize": 3,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [
+        "LG전자"
+      ],
+      "tags": [
+        "CES",
+        "혁신상",
+        "수상"
+      ],
+      "headline": "LG전자, CES 2027 혁신상 수상",
+      "summary": "LG전자가 CES 2027 혁신상 수상 명단에 올랐습니다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "LG전자가 CES 2027 혁신상을 수상함"
+        }
+      ],
+      "source": {
+        "name": "Google News - LG Global",
+        "url": "https://twaslnews1.twaslnews.com/8475536/"
+      },
+      "region": "Global",
+      "publishedAt": "2026-11-29T09:11:50.000Z",
+      "url": "https://twaslnews1.twaslnews.com/8475536/",
+      "linkCheckedAt": "2026-11-29T12:50:09.035Z",
+      "image": null
+    },
+    {
+      "id": 10832,
+      "lens": "기술",
+      "grade": "주시",
+      "impact": 2.6,
+      "factors": {
+        "salesRelevance": 2,
+        "timeUrgency": 2,
+        "marketSize": 4,
+        "sourceReliability": 3
+      },
+      "products": [
+        "세탁기"
+      ],
+      "competitors": [
+        "삼성전자",
+        "LG전자"
+      ],
+      "tags": [
+        "로보틱스",
+        "스마트팩토리",
+        "자동화",
+        "신사업"
+      ],
+      "headline": "삼성·현대차·LG, 로봇 도입 첫 일터로 공장 선택",
+      "summary": "삼성, 현대차, LG 등이 스마트폰 조립, 자동차 부품 선별, 세탁기 운반 등 제조 공정 현장에 로봇 도입을 본격화하고 있습니다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "삼성, 현대차, LG가 공장을 로봇의 첫 일터로 지정"
+        },
+        {
+          "type": "content",
+          "text": "스마트폰 조립, 자동차 부품 선별, 세탁기 운반 등에 로봇 투입"
+        }
+      ],
+      "source": {
+        "name": "Google News - 한국 가전 산업",
+        "url": "https://www.chosun.com/economy/tech_it/2026/11/29/GFU7OX32OJASTKSUUDV7OADS3U/"
+      },
+      "region": "KR",
+      "publishedAt": "2026-11-29T09:01:42.000Z",
+      "url": "https://www.chosun.com/economy/tech_it/2026/11/29/GFU7OX32OJASTKSUUDV7OADS3U/",
+      "linkCheckedAt": "2026-11-29T12:50:09.035Z",
+      "image": "https://www.chosun.com/resizer/v2/UX4RYSLVR5GAPF6X45EF5AMQGQ.png?auth=36d35a714f1355cab09561ecbb57ddbccf2a6d236ec2443cb069cb08a46f92ea&width=1200&height=630&focal=61,229",
+      "imageChecked": true
+    },
+    {
+      "id": 10830,
+      "lens": "소비자",
+      "grade": "참고",
+      "impact": 2,
+      "factors": {
+        "salesRelevance": 1,
+        "timeUrgency": 2,
+        "marketSize": 3,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [],
+      "tags": [
+        "가구·인테리어",
+        "홈퍼니싱",
+        "소비자"
+      ],
+      "headline": "국내 가구업계, 앵커 가구 수요 확대에 주력 제품 판매 증가",
+      "summary": "국내 가구업계가 앵커 가구 수요 확대로 주력 제품 판매 증가세를 기록했습니다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "국내 가구업계 앵커 가구 수요 확대"
+        },
+        {
+          "type": "content",
+          "text": "주력 가구 제품 판매 증가세 기록"
+        }
+      ],
+      "source": {
+        "name": "Google News - 가구·인테리어 시장·트렌드 KR",
+        "url": "https://tradersunion.com/ko/news/business-wealth/show/4458779-korea-furniture-anchor-products-demand/"
+      },
+      "region": "KR",
+      "publishedAt": "2026-11-29T07:57:23.000Z",
+      "url": "https://tradersunion.com/ko/news/business-wealth/show/4458779-korea-furniture-anchor-products-demand/",
+      "linkCheckedAt": "2026-11-29T12:50:09.035Z",
+      "image": null
+    },
+    {
+      "id": 10839,
+      "lens": "경쟁사",
+      "grade": "주시",
+      "impact": 2.8,
+      "factors": {
+        "salesRelevance": 3,
+        "timeUrgency": 2,
+        "marketSize": 3,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [
+        "삼성전자"
+      ],
+      "tags": [
+        "삼성전자",
+        "가전",
+        "체질개선",
+        "전략"
+      ],
+      "headline": "삼성전자, 가전 한파 속 체질 개선 및 투트랙 전략 추진",
+      "summary": "삼성전자가 가전 시장 불황에 대응하여 수익성과 성장을 중심으로 한 체질 개선 전략을 추진하고 있습니다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "삼성전자가 가전 한파에 대응해 체질 개선에 나섬"
+        },
+        {
+          "type": "content",
+          "text": "수익성과 성장을 축으로 하는 투트랙 전략 추진"
+        }
+      ],
+      "source": {
+        "name": "Google News - 가전 소비·유통 KR",
+        "url": "https://www.g-enews.com/article/Industry/2026/11/202611271346455630139bf6e4b2_1"
+      },
+      "region": "KR",
+      "publishedAt": "2026-11-29T04:00:00.000Z",
+      "url": "https://www.g-enews.com/article/Industry/2026/11/202611271346455630139bf6e4b2_1",
+      "linkCheckedAt": "2026-11-29T12:50:09.035Z",
+      "image": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026112713470804878139bf6e4b2115951671.jpg",
+      "imageChecked": true
+    },
+    {
+      "id": 10836,
+      "lens": "기술",
+      "grade": "주요",
+      "impact": 3.6,
+      "factors": {
+        "salesRelevance": 3,
+        "timeUrgency": 3,
+        "marketSize": 5,
+        "sourceReliability": 4
+      },
+      "products": [],
+      "competitors": [
+        "삼성전자"
+      ],
+      "tags": [
+        "로보틱스",
+        "휴머노이드",
+        "CES 2027",
+        "신사업"
+      ],
+      "headline": "삼성전자, CES 2027서 자체 개발 휴머노이드 첫 공개",
+      "summary": "삼성전자가 CES 2027에서 자체 개발한 휴머노이드 로봇을 처음으로 공개할 예정입니다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "삼성전자, CES 2027서 자체 개발 휴머노이드 첫 공개"
+        }
+      ],
+      "source": {
+        "name": "Google News - 경쟁사 로봇·미래사업 KR",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447080"
+      },
+      "region": "KR",
+      "publishedAt": "2026-11-29T02:28:56.000Z",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447080",
+      "linkCheckedAt": "2026-11-29T12:50:09.035Z",
+      "image": "https://cdn.news.einfomax.co.kr/news/thumbnail/202611/4447080_360049_293_v150.jpg",
+      "imageChecked": true,
+      "relatedArticles": [
+        {
+          "id": 10844,
+          "headline": "삼성전자, 첫 휴머노이드 로봇 CES서 공개 예정",
+          "url": "https://www.khan.co.kr/article/202611292025005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+          "source": {
+            "name": "Google News - 한국 가전 산업"
+          },
+          "publishedAt": "2026-11-29T11:25:00.000Z"
+        },
+        {
+          "id": 10679,
+          "headline": "LG전자 류재철 사장, 대한전기학회 대상 수상",
+          "url": "https://www.mk.co.kr/en/business/12217087",
+          "source": {
+            "name": "Google News - LG Global"
+          },
+          "publishedAt": "2026-11-24T05:47:48.000Z"
+        },
+        {
+          "id": 10719,
+          "headline": "류재철 LG전자 사장, 올해 '한국전자공학상' 수상",
+          "url": "https://www.asiae.co.kr/en/article/enterprise-CEO/2026112415262833583",
+          "source": {
+            "name": "Google News - LG Global"
+          },
+          "publishedAt": "2026-11-24T06:26:29.000Z"
+        },
+        {
+          "id": 10782,
+          "headline": "LG전자 류재철 사장, CES서 공개할 휴머노이드 준비",
+          "url": "https://zdnet.co.kr/view/?no=20261127125050",
+          "source": {
+            "name": "Google News - 가전 신사업·비즈모델 KR"
+          },
+          "publishedAt": "2026-11-27T05:00:03.000Z"
+        }
+      ]
+    },
     {
       "id": 10823,
       "lens": "경쟁사",
@@ -48,6 +379,47 @@
       "imageChecked": true,
       "imageOriginal": "https://www.theguru.co.kr/data/photos/20261148/art_17957652930782_11f64d.jpg",
       "thumbFace": true
+    },
+    {
+      "id": 10834,
+      "lens": "경쟁사",
+      "grade": "참고",
+      "impact": 2.4,
+      "factors": {
+        "salesRelevance": 2,
+        "timeUrgency": 2,
+        "marketSize": 3,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [
+        "아르첼릭",
+        "월풀"
+      ],
+      "tags": [
+        "베코",
+        "월풀",
+        "이집트",
+        "신사업"
+      ],
+      "headline": "베코, 2027년부터 이집트 시장에 월풀 브랜드 도입",
+      "summary": "베코가 2027년부터 이집트 시장에서 네 번째 브랜드로 월풀을 도입할 예정이다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "베코가 2027년부터 이집트에서 월풀을 네 번째 브랜드로 도입할 예정"
+        }
+      ],
+      "source": {
+        "name": "Google News - Whirlpool",
+        "url": "https://enterpriseam.com/egypt/2026/11/29/beko-bringing-whirlpool-to-egypt-as-its-fourth-brand-starting-2027/"
+      },
+      "region": "US",
+      "publishedAt": "2026-11-28T22:00:00.000Z",
+      "url": "https://enterpriseam.com/egypt/2026/11/29/beko-bringing-whirlpool-to-egypt-as-its-fourth-brand-starting-2027/",
+      "linkCheckedAt": "2026-11-29T12:50:09.035Z",
+      "image": "https://i0.wp.com/ent.news/2026/11/2150.jpg?fit=%2C&ssl=1",
+      "imageChecked": true
     },
     {
       "id": 10817,
@@ -602,6 +974,15 @@
             "name": "Google News - 캐리어/오텍캐리어 KR"
           },
           "publishedAt": "2026-11-27T09:50:10.000Z"
+        },
+        {
+          "id": 10843,
+          "headline": "오텍캐리어, 23m 송풍 기능 탑재 상업용 인버터 냉난방기 출시",
+          "url": "https://www.etnews.com/20261126000357",
+          "source": {
+            "name": "Google News - 캐리어/오텍캐리어 KR"
+          },
+          "publishedAt": "2026-11-26T05:23:22.000Z"
         }
       ]
     },
@@ -646,6 +1027,44 @@
       "url": "https://news.samsung.com/za/try-smartthings-discover-a-smarter-way-to-live-one-connection-at-a-time",
       "linkCheckedAt": "2026-11-27T13:22:10.568Z",
       "image": "https://img.global.news.samsung.com/za/wp-content/uploads/2026/09/25113330/SEAsia_Kitchen_St_6_1_763259-1000x563.jpg",
+      "imageChecked": true
+    },
+    {
+      "id": 10829,
+      "lens": "소비자",
+      "grade": "참고",
+      "impact": 2,
+      "factors": {
+        "salesRelevance": 1,
+        "timeUrgency": 2,
+        "marketSize": 3,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [],
+      "tags": [
+        "가구·인테리어",
+        "오프라인매장",
+        "홈퍼니싱",
+        "소비자"
+      ],
+      "headline": "일룸, 신학기 학생방 수요 공략 ‘공부방람회’ 개최",
+      "summary": "가구 브랜드 일룸이 신학기 학생방 수요를 공략하기 위해 ‘공부방람회’를 개최한다고 밝혔습니다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "일룸이 신학기 학생방 수요 공략을 위한 공부방람회를 개최"
+        }
+      ],
+      "source": {
+        "name": "Google News - 가구·인테리어 업계 KR",
+        "url": "https://www.m-i.kr/news/articleView.html?idxno=2024468"
+      },
+      "region": "KR",
+      "publishedAt": "2026-11-27T08:06:56.000Z",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2024468",
+      "linkCheckedAt": "2026-11-29T12:50:09.035Z",
+      "image": "https://cdn.m-i.kr/news/photo/202611/2024468_2025345_3216.jpg",
       "imageChecked": true
     },
     {
@@ -792,66 +1211,6 @@
       ]
     },
     {
-      "id": 10782,
-      "lens": "기술",
-      "grade": "주시",
-      "impact": 2.5,
-      "factors": {
-        "salesRelevance": 2,
-        "timeUrgency": 2,
-        "marketSize": 3,
-        "sourceReliability": 4
-      },
-      "products": [],
-      "competitors": [
-        "LG전자"
-      ],
-      "tags": [
-        "로보틱스",
-        "신사업",
-        "CES",
-        "LG전자"
-      ],
-      "headline": "LG전자 류재철 사장, CES서 공개할 휴머노이드 준비",
-      "summary": "LG전자 류재철 사장이 CES에서 공개할 휴머노이드 로봇을 열심히 준비하고 있다고 밝혔다.",
-      "summaryPoints": [
-        {
-          "type": "content",
-          "text": "류재철 LG전자 사장이 CES에서 공개할 휴머노이드 로봇을 준비 중이라고 밝힘"
-        }
-      ],
-      "source": {
-        "name": "Google News - 가전 신사업·비즈모델 KR",
-        "url": "https://zdnet.co.kr/view/?no=20261127125050"
-      },
-      "region": "KR",
-      "publishedAt": "2026-11-27T05:00:03.000Z",
-      "url": "https://zdnet.co.kr/view/?no=20261127125050",
-      "linkCheckedAt": "2026-11-27T23:51:49.599Z",
-      "image": "https://image.zdnet.co.kr/2026/11/27/5ac51558f45b84a8e607ceee1d49067a.jpg",
-      "imageChecked": true,
-      "relatedArticles": [
-        {
-          "id": 10679,
-          "headline": "LG전자 류재철 사장, 대한전기학회 대상 수상",
-          "url": "https://www.mk.co.kr/en/business/12217087",
-          "source": {
-            "name": "Google News - LG Global"
-          },
-          "publishedAt": "2026-11-24T05:47:48.000Z"
-        },
-        {
-          "id": 10719,
-          "headline": "류재철 LG전자 사장, 올해 '한국전자공학상' 수상",
-          "url": "https://www.asiae.co.kr/en/article/enterprise-CEO/2026112415262833583",
-          "source": {
-            "name": "Google News - LG Global"
-          },
-          "publishedAt": "2026-11-24T06:26:29.000Z"
-        }
-      ]
-    },
-    {
       "id": 10766,
       "lens": "정책",
       "grade": "주요",
@@ -947,51 +1306,6 @@
           "publishedAt": "2026-11-27T03:34:32.000Z"
         }
       ]
-    },
-    {
-      "id": 10807,
-      "lens": "경쟁사",
-      "grade": "주요",
-      "impact": 3.8,
-      "factors": {
-        "salesRelevance": 4,
-        "timeUrgency": 3,
-        "marketSize": 4,
-        "sourceReliability": 4
-      },
-      "products": [],
-      "competitors": [
-        "로보락",
-        "삼성전자",
-        "LG전자"
-      ],
-      "tags": [
-        "구독",
-        "신사업",
-        "경쟁사동향"
-      ],
-      "headline": "로보락, 한국 가전 구독 시장서 삼성·LG와 격돌",
-      "summary": "로보락이 한국의 홈 어플라이언스 구독 시장에 진입하여 삼성전자 및 LG전자와 경쟁 구도를 형성합니다.",
-      "summaryPoints": [
-        {
-          "type": "content",
-          "text": "로보락이 한국 가전 구독 시장에 진출함"
-        },
-        {
-          "type": "content",
-          "text": "삼성전자 및 LG전자와 구독 시장서 경쟁"
-        }
-      ],
-      "source": {
-        "name": "Google News - Appliance New Business Models",
-        "url": "https://pulse.mk.co.kr/news/all/12220012"
-      },
-      "region": "Global",
-      "publishedAt": "2026-11-27T01:57:58.000Z",
-      "url": "https://pulse.mk.co.kr/news/all/12220012",
-      "linkCheckedAt": "2026-11-28T16:31:31.424Z",
-      "image": "https://pimg.mk.co.kr/news/cms/202611/27/news-p.v1.20261127.33eee89e00414433b3c9bc029d4904d7_R.png",
-      "imageChecked": true
     },
     {
       "id": 10752,
@@ -2053,6 +2367,15 @@
             "name": "Google News - Appliance New Business Models"
           },
           "publishedAt": "2026-11-27T01:57:58.000Z"
+        },
+        {
+          "id": 10841,
+          "headline": "로보락, 삼성·LG 양강 '가전 구독 시장' 본격 진출",
+          "url": "https://m.mk.co.kr/amp/12219369",
+          "source": {
+            "name": "Google News - 로봇청소기·소형가전 경쟁 KR"
+          },
+          "publishedAt": "2026-11-26T05:54:51.000Z"
         }
       ]
     },
@@ -2755,8 +3078,59 @@
             "name": "Google News - 로봇청소기·소형가전 경쟁 KR"
           },
           "publishedAt": "2026-11-25T07:55:25.000Z"
+        },
+        {
+          "id": 10828,
+          "headline": "로보락 로봇청소기 청소 중 폭발 주장 제기",
+          "url": "https://www.donga.com/news/Society/article/all/20261123/135071862/1",
+          "source": {
+            "name": "Google News - 로봇청소기·소형가전 경쟁 KR"
+          },
+          "publishedAt": "2026-11-23T01:18:28.000Z"
         }
       ]
+    },
+    {
+      "id": 10842,
+      "lens": "소비자",
+      "grade": "참고",
+      "impact": 1.8,
+      "factors": {
+        "salesRelevance": 1,
+        "timeUrgency": 2,
+        "marketSize": 2,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [],
+      "tags": [
+        "가구·인테리어",
+        "홈퍼니싱",
+        "난방매트",
+        "신제품"
+      ],
+      "headline": "에이스침대, 99단계 온도 조절 '닥터스 온열매트' 출시",
+      "summary": "에이스침대가 1㎜ 두께에 온도를 99단계로 세밀하게 조절할 수 있는 '닥터스 온열매트'를 선보이며 겨울철 침실 난방 수요 공략에 나섰다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "에이스침대, 1㎜ 두께의 '닥터스 온열매트' 출시"
+        },
+        {
+          "type": "content",
+          "text": "온도를 99단계로 세밀하게 조절 가능"
+        }
+      ],
+      "source": {
+        "name": "Google News - 가구·인테리어 업계 KR",
+        "url": "https://www.hankyung.com/article/2026112586731"
+      },
+      "region": "KR",
+      "publishedAt": "2026-11-25T07:05:23.000Z",
+      "url": "https://www.hankyung.com/article/2026112586731",
+      "linkCheckedAt": "2026-11-29T12:50:09.035Z",
+      "image": "https://img.hankyung.com/photo/202611/AA.46537071.1.jpg",
+      "imageChecked": true
     },
     {
       "id": 10808,
@@ -17139,7 +17513,7 @@
       "region": "KR",
       "publishedAt": "2026-11-09T21:00:00.000Z",
       "url": "https://www.etnews.com/20261109000425",
-      "linkCheckedAt": "2026-11-09T23:56:11.656Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": null
     },
     {
@@ -17180,7 +17554,7 @@
       "region": "US",
       "publishedAt": "2026-11-09T20:15:00.000Z",
       "url": "https://www.bnamericas.com/en/analysis/us-democratic-congress-offers-mexico-new-channel-not-quick-tariff-relief",
-      "linkCheckedAt": "2026-11-09T23:56:11.656Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://cdnimg.bnamericas.com/DTMMWYPoiBGjOXSQajfVdnKGbCVfPGccSMXHmMGZrIrSygCpGzVcaSoctFUlMbYF.jpg",
       "imageChecked": true
     },
@@ -17264,7 +17638,7 @@
       "region": "US",
       "publishedAt": "2026-11-09T16:06:20.000Z",
       "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/whirlpool-faces-2-class-action-lawsuits-over-alleged-range-defects/",
-      "linkCheckedAt": "2026-11-09T23:56:11.656Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://topclassactions.com/wp-content/uploads/2026/11/shutterstock_2595726407.jpg.webp",
       "imageChecked": true
     },
@@ -17474,7 +17848,7 @@
       "region": "EU",
       "publishedAt": "2026-11-09T12:17:00.000Z",
       "url": "https://www.thailand-business-news.com/pr-news/cop31-beko-to-showcase-connected-appliances-that-tackle-home-energy-use",
-      "linkCheckedAt": "2026-11-09T23:56:11.656Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": null,
       "relatedArticles": [
         {
@@ -18369,7 +18743,7 @@
       "region": "KR",
       "publishedAt": "2026-11-08T21:01:00.000Z",
       "url": "https://www.viva100.com/article/20261108500332",
-      "linkCheckedAt": "2026-11-09T23:56:11.656Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/11/08/.cache/512/20261108500330.png?v=20261110085737",
       "imageChecked": true
     },
@@ -31849,7 +32223,7 @@
       "region": "KR",
       "publishedAt": "2026-10-27T05:07:00.000Z",
       "url": "https://www.asiatime.co.kr/article/20261027500183",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://csossihettpx2597658.cdn.gov-ntruss.com/data2/content/image/2026/10/27/.cache/512/20261027500178.png",
       "imageChecked": true
     },
@@ -32245,7 +32619,7 @@
       "region": "KR",
       "publishedAt": "2026-10-27T00:25:36.000Z",
       "url": "https://www.ajunews.com/amp/20261027091628921",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://image.ajunews.com/content/image/2026/10/27/20261027091754813293.jpg",
       "imageChecked": true
     },
@@ -32558,7 +32932,7 @@
       "region": "US",
       "publishedAt": "2026-10-26T20:43:58.000Z",
       "url": "https://www.bloomberg.com/news/articles/2026-10-26/whirlpool-plunges-after-cutting-outlook-for-third-time-this-year",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": null,
       "relatedArticles": [
         {
@@ -32813,7 +33187,7 @@
       "region": "Global",
       "publishedAt": "2026-10-26T18:00:00.000Z",
       "url": "https://www.daily-sun.com/business-print/905568",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": null
     },
     {
@@ -32896,7 +33270,7 @@
       "region": "Global",
       "publishedAt": "2026-10-26T13:00:00.000Z",
       "url": "https://www.aol.com/articles/consumer-reports-says-south-korean-130000000.html",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://hermes.media.static.aol.com/media/2026/10/26/b474b552-6295-3d0a-a20e-7354c44678be/7a480b42-e03c-4d42-b4e8-af40958a189b.jpg",
       "imageChecked": true
     },
@@ -32939,7 +33313,7 @@
       "region": "Global",
       "publishedAt": "2026-10-26T12:59:42.000Z",
       "url": "https://www.myeverydaytech.com/samsung-smartthings-now-update/",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://www.myeverydaytech.com/wp-content/uploads/2026/10/Samsung-SmartThings-Now-Update.webp",
       "imageChecked": true
     },
@@ -33604,7 +33978,7 @@
       "region": "KR",
       "publishedAt": "2026-10-26T05:14:05.000Z",
       "url": "https://www.sedaily.com/article/20106120",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://wimg.sedaily.com/news/cms/2026/10/26/news-p.v1.20261026.0c3b77570dbb424f89986414bbb0458e_Z1.jpg",
       "imageChecked": true
     },
@@ -35952,7 +36326,7 @@
       "region": "Global",
       "publishedAt": "2026-10-23T15:15:00.000Z",
       "url": "https://www.achrnews.com/articles/166899-trane-to-acquire-heat-transfer-products-manufacturer",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://www.achrnews.com/ext/resources/2022/12-December/TraneTechnologies_Logo.jpg?height=635&t=1792767563&width=1200",
       "imageChecked": true
     },
@@ -40242,7 +40616,7 @@
       "region": "US",
       "publishedAt": "2026-10-20T14:45:00.000Z",
       "url": "https://www.heraldpalladium.com/communities/benton_harbor/whirlpool-names-risi-to-board-of-directors/article_c02013f9-f808-550d-a7c3-ffb83eeffe26.html",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": null
     },
     {
@@ -43764,7 +44138,7 @@
       "region": "Global",
       "publishedAt": "2026-10-17T00:47:00.000Z",
       "url": "https://news.sbs.co.kr/amp/news.amp?news_id=N1008801988",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://img.sbsnews.co.kr/newimg/news/20261014/202231489_1280.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -44067,7 +44441,7 @@
       "region": "KR",
       "publishedAt": "2026-10-16T20:40:04.000Z",
       "url": "https://mezha.net/ko/news/mezha-73ffe7da870ba1d2e3842d3f_mexico-limits-five-year-tariff-break/",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://mezha.fsn1.your-objectstorage.com/ua/uploads/2026/10/16/mexico-limits-tariffs-break-e13e526c58c5.webp",
       "imageChecked": true,
       "relatedArticles": [
@@ -46576,7 +46950,7 @@
       "region": "Global",
       "publishedAt": "2026-10-15T08:00:00.000Z",
       "url": "https://www.t3.com/home-living/kitchen/smegs-new-multigrill-is-a-griddle-toastie-maker-and-bbq-in-one-its-the-ultimate-countertop-appliance",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://cdn.mos.cms.futurecdn.net/CKCjodka9xSaVwVynN3Ew5-1280-80.jpg",
       "imageChecked": true
     },
@@ -47086,7 +47460,7 @@
       "region": "KR",
       "publishedAt": "2026-10-15T01:10:17.000Z",
       "url": "https://www.mobiinside.co.kr/2026/10/15/ai-home-appliance-security-trust-marketing-strategy/",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://mobiinsidecontent.s3.ap-northeast-2.amazonaws.com/kr/wp-content/uploads/2026/10/14094350/%ED%99%94%EB%A9%B4-%EC%BA%A1%EC%B2%98-2026-10-14-093026.png",
       "imageChecked": true
     },
@@ -54090,7 +54464,7 @@
       "region": "Global",
       "publishedAt": "2026-10-06T23:41:46.000Z",
       "url": "https://www.cultofmac.com/news/apple-partners-with-lg-electronics-smart-home-devices",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://www.cultofmac.com/wp-content/uploads/2026/10/LG-smart-thermostat-drawing.jpg.webp",
       "imageChecked": true,
       "relatedArticles": [
@@ -56639,7 +57013,7 @@
       "region": "KR",
       "publishedAt": "2026-10-02T22:02:02.000Z",
       "url": "https://v.daum.net/v/20261003070202116",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202610/03/NEWS1/20261003070204544vmqu.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -58073,7 +58447,7 @@
       "region": "KR",
       "publishedAt": "2026-10-01T02:08:25.000Z",
       "url": "https://zdnet.co.kr/view/?no=20261001105513",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://image.zdnet.co.kr/2026/10/01/40222fc835d1a78e77e3aeeeeef9c673.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -63700,7 +64074,7 @@
       "region": "KR",
       "publishedAt": "2026-09-26T07:45:18.000Z",
       "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4436542",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "assets/img/topics/policy.svg",
       "imageChecked": true,
       "imageOriginal": "https://cdn.news.einfomax.co.kr/news/thumbnail/202609/4436542_345732_462_v150.jpg",
@@ -63755,7 +64129,7 @@
       "region": "KR",
       "publishedAt": "2026-09-26T03:17:00.000Z",
       "url": "https://www.ytn.co.kr/_ln/0101_202609261217538524",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://image.ytn.co.kr/general/jpg/2026/0926/202609261217538524_t.jpg",
       "imageChecked": true
     },
@@ -63794,7 +64168,7 @@
       "region": "Global",
       "publishedAt": "2026-09-26T02:09:51.000Z",
       "url": "https://electronics.economictimes.indiatimes.com/news/consumer-electronics/lg-india-receives-show-cause-notice-to-pay-153-57-crore-as-customs-duty/134495701",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://etimg.etb2bimg.com/thumb/msid-134495701,imgsize-66216,width-1200,height=627,overlay-etelectronics,resizemode-75/news/consumer-electronics/lg-india-receives-show-cause-notice-to-pay-153-57-crore-as-customs-duty.jpg",
       "imageChecked": true
     },
@@ -64016,7 +64390,7 @@
       "region": "KR",
       "publishedAt": "2026-09-25T22:41:03.000Z",
       "url": "https://www.hankyung.com/article/2026092662517",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://img.hankyung.com/photo/202609/01.45828413.1.jpg",
       "imageChecked": true
     },
@@ -64662,7 +65036,7 @@
       "region": "EU",
       "publishedAt": "2026-09-25T11:04:53.000Z",
       "url": "https://assetphysics.com/panattoni-develops-production-and-logistics-site-for-bsh-hausgeraete-gmbh-in-lower-franconia/",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://assetphysics.com/wp-content/uploads/2026/09/bts_immobilie_fuer_bsh_hausgeraete-1024x767.jpeg",
       "imageChecked": true
     },
@@ -70220,7 +70594,7 @@
       "region": "KR",
       "publishedAt": "2026-09-20T00:36:00.000Z",
       "url": "https://www.etoday.co.kr/news/view/2627562",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://img.etoday.co.kr/pto_db/2026/09/20260920093617_2390727_655_489.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -71213,7 +71587,7 @@
       },
       "publishedAt": "2026-09-18T16:25:00.000Z",
       "url": "https://finance.biggo.com/news/7c200118-30bf-4011-a986-ad20c93d44b2",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://img.biggo.com/3-re_o1U-4-HZluyUoHlpMvcDBBZ2jT7IGNRgrNjF-A/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTA5LzdjMjAwMTE4LTMwYmYtNDAxMS1hOTg2LWFkMjBjOTNkNDRiMl8xNzg5NzQ4OTkwX2RlZmF1bHQuanBn.jpg",
       "imageChecked": true
     },
@@ -71301,7 +71675,7 @@
       },
       "publishedAt": "2026-09-18T15:31:37.000Z",
       "url": "https://www.wnylabortoday.com/news/2026/09/18/national-labor-news/ge-appliances-the-iue-cwa-announce-a-1-billion-investment-in-its-louisville-plant-creating-the-largest-home-appliance-manufacturing-site-in-the-u.s./",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://www.wnylabortoday.com/news/2026/09/18/national-labor-news/ge-appliances-the-iue-cwa-announce-a-1-billion-investment-in-its-louisville-plant-creating-the-largest-home-appliance-manufacturing-site-in-the-u.s./cache/sql/fba/fs_310.gif"
     },
     {
@@ -71521,7 +71895,7 @@
       },
       "publishedAt": "2026-09-18T07:22:42.000Z",
       "url": "https://v.daum.net/v/XwC1ZnQ9gq",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202609/18/fnnewsi/20260918162242151yjdl.jpg",
       "imageChecked": true
     },
@@ -72775,7 +73149,7 @@
       },
       "publishedAt": "2026-09-17T09:48:29.000Z",
       "url": "https://www.yeongnam.com/web/view.php?key=20260917028239240",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://www.yeongnam.com/mnt/thum/202609/news-a.v1.20260917.783a0e03a16b4a8aa2a055967869baa5_T1.png",
       "imageChecked": true
     },
@@ -73582,7 +73956,7 @@
       },
       "publishedAt": "2026-09-16T23:21:00.000Z",
       "url": "https://www.e4ds.com/sub_view.asp?idx=23638",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://cdn.e4ds.com/news_thumb/b15fbcdc7ede400d899d4deed8c6c9ea.jpg",
       "imageChecked": true
     },
@@ -74977,7 +75351,7 @@
       },
       "publishedAt": "2026-09-16T01:48:00.000Z",
       "url": "https://m.tf.co.kr/amp/economy/2366483.htm",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": null,
       "relatedArticles": [
         {
@@ -75737,7 +76111,7 @@
       },
       "publishedAt": "2026-09-15T12:05:54.000Z",
       "url": "https://www.businesswire.com/news/home/20260915916573/en/Stronger-Products-Across-Appliances-and-Electronics-Cant-Offset-Service-Declines-ACSI-Data-Show",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": null
     },
     {
@@ -76027,7 +76401,7 @@
       },
       "publishedAt": "2026-09-15T07:39:06.000Z",
       "url": "https://www.newstomato.com/readnews.aspx?no=1313772",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://image.newstomato.com/newsimg/2026/9/15/1313772/attach.jpg?v=202609151639",
       "imageChecked": true
     },
@@ -79003,7 +79377,7 @@
       },
       "publishedAt": "2026-09-12T05:10:28.000Z",
       "url": "https://www.venturesquare.net/1112764/",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://www.venturesquare.net/wp-content/uploads/2026/09/2026-10.jpg",
       "imageChecked": true
     },
@@ -79169,7 +79543,7 @@
       },
       "publishedAt": "2026-09-11T18:28:34.000Z",
       "url": "https://abc7news.com/story/trump-slaps-additional-50-tariff-certain-canadian-goods/19545803/?userab=kfsn_content_recs-582*variant_a_control_kfsn-2512,kabc_content_recs-577*variant_a_control-2480,wls_content_recs-584*variant_a_control_wls-2516,wtvd_content_recs-585*variant_b_trending_wtvd-2519,ktrk_content_recs-587*variant_b_trending_ktrk-2523,wpvi_content_recs-586*variant_a_control_wpvi-2520,otv_web_content_rec-539*variant_c_trending-2268,otv_web_topic-580*variant_b_topic_redesign-2509,follow_abcnews_otv_on_google-654*variant_a_control-3493,otv_search_page_design_unification-546*variant_b_search_redesign-2300,vertical_video_web-519*enabled-2164,abcn_popular_reads_exp_followup-648*variant_c_autotagswpopularity-3458,otv_mobile_web_content_recs-639*variant_b_mobile_content_recs_enabled-3431,kgo_content_recs-583*variant_a_control_kgo-2514,otvlink_abcnnav-576*variant_a_control-2478",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://cdn.abcotvs.com/dip/images/19545801_Trump-07-20-img.png?w=1600",
       "imageChecked": true,
       "relatedArticles": [
@@ -79344,7 +79718,7 @@
       },
       "publishedAt": "2026-09-11T15:45:00.000Z",
       "url": "https://www.globalbrandsmagazine.com/lg-ai-home-thinq-claw/",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://www.globalbrandsmagazine.com/wp-content/uploads/2026/09/lg-ai-home-ifa-stage.webp",
       "imageChecked": true
     },
@@ -83417,7 +83791,7 @@
       },
       "publishedAt": "2026-09-07T14:48:38.000Z",
       "url": "https://www.forbes.com/sites/bennyhareven/2026/09/07/dreame-aqua20-pro-ultra-roller-x-vacuum-can-now-climb-up-to-10cm/",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": null
     },
     {
@@ -84090,7 +84464,7 @@
       },
       "publishedAt": "2026-09-07T05:30:00.000Z",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=214954",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://cdn.aitimes.com/news/photo/202609/214954_218701_187.png",
       "imageChecked": true
     },
@@ -84418,7 +84792,7 @@
       },
       "publishedAt": "2026-09-06T10:47:34.000Z",
       "url": "https://www.coolingpost.com/world-news/daikin-issues-second-amana-recall/",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://www.coolingpost.com/wp-content/uploads/2026/09/Amana-recalls.jpg",
       "imageChecked": true
     },
@@ -85404,7 +85778,7 @@
       },
       "publishedAt": "2026-09-05T19:10:00.000Z",
       "url": "https://www.g-enews.com/article/Global-Biz/2026/09/2026090520183930802bd56fbc3c_1",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20260905202703005672bd56fbc3c21121419978.jpg",
       "imageChecked": true
     },
@@ -87606,7 +87980,7 @@
       },
       "publishedAt": "2026-09-02T12:40:34.000Z",
       "url": "https://www.moomoo.com/news/post/75705823/midea-group-00300-cumulative-repurchase-of-99-798-million-a",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": null
     },
     {
@@ -88555,7 +88929,7 @@
       },
       "publishedAt": "2026-09-01T06:51:00.000Z",
       "url": "https://www.sammobile.com/news/samsung-make-iot-chips-lg-home-appliances/",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://www.sammobile.com/wp-content/uploads/2026/08/Samsung-zHBM-zNAND-O-Memory-Chips-AI-Data-Centers-FMS-2026.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -93953,45 +94327,6 @@
       "imageChecked": true
     },
     {
-      "id": 5585,
-      "lens": "경쟁사",
-      "grade": "주시",
-      "impact": 2.8,
-      "factors": {
-        "salesRelevance": 3,
-        "timeUrgency": 2,
-        "marketSize": 3,
-        "sourceReliability": 3
-      },
-      "products": [],
-      "competitors": [
-        "월풀"
-      ],
-      "tags": [
-        "월풀",
-        "매출",
-        "혁신",
-        "경쟁동향"
-      ],
-      "headline": "월풀, 혁신으로 매출 압박 극복할 수 있을까",
-      "summary": "월풀이 혁신을 통해 최근의 매출 압박을 완화할 수 있을지에 대한 시장의 관심이 집중되고 있습니다.",
-      "summaryPoints": [
-        {
-          "type": "content",
-          "text": "월풀의 혁신 전략이 매출 압박을 완화할 수 있을지 조명"
-        }
-      ],
-      "source": {
-        "name": "Google News - Whirlpool",
-        "url": "https://kalkinemedia.com/us/stocks/consumer/whirlpool-nysewhr-can-innovation-ease-revenue-pressure"
-      },
-      "publishedAt": "2026-08-25T15:32:00.000Z",
-      "url": "https://kalkinemedia.com/us/stocks/consumer/whirlpool-nysewhr-can-innovation-ease-revenue-pressure",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
-      "image": "https://kalkinemedia.com/storage/uploads/original/Screenshot2026-05-06165032_05_06_2026_11_21_24_402838.jpg",
-      "imageChecked": true
-    },
-    {
       "id": 5591,
       "lens": "소비자",
       "grade": "참고",
@@ -94154,7 +94489,7 @@
       },
       "publishedAt": "2026-08-25T06:33:06.000Z",
       "url": "https://m.ekn.kr/view.php?key=20260825021226022",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": null,
       "relatedArticles": [
         {
@@ -98221,7 +98556,7 @@
       },
       "publishedAt": "2026-08-21T04:27:00.000Z",
       "url": "https://biz.chosun.com/en/en-it/2026/08/21/LKS4COMKY5GSRBJOJ2CBIKXQFE/",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://biz.chosun.com/resizer/v2/NV7KYVH3MNKENNOFH5SKHR2IVY.jpg?auth=9b0a1c6f1609874462dc71868e2602216a1bd58c689539f77e6c8b04d2ece479&width=1200&height=630&smart=true",
       "imageChecked": true,
       "relatedArticles": [
@@ -100659,7 +100994,7 @@
       },
       "publishedAt": "2026-08-17T13:54:00.000Z",
       "url": "https://finance.yahoo.com/small-business/articles/payrange-license-mobile-payment-technology-135400257.html",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": null
     },
     {
@@ -100698,7 +101033,7 @@
       },
       "publishedAt": "2026-08-17T13:06:19.000Z",
       "url": "https://www.twice.com/product/appliances/laundry/ge-appliances-to-use-more-u-s-made-ti-chips-in-next-laundry-platform",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://www.twice.com/wp-content/uploads/2026/08/GE-Profile-UltraFast-Combo-scaled.jpg",
       "imageChecked": true
     },
@@ -100740,7 +101075,7 @@
       },
       "publishedAt": "2026-08-17T12:38:00.000Z",
       "url": "https://www.newspim.com/news/view/20260817000281",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://img.newspim.com/news/2026/08/17/2608172138069990_t1.jpg",
       "imageChecked": true
     },
@@ -122669,7 +123004,7 @@
       },
       "publishedAt": "2026-07-28T21:55:51.000Z",
       "url": "https://v.daum.net/v/20260729065551400",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202607/29/kedtv/20260729065551922glys.jpg",
       "imageChecked": true
     },
@@ -126070,7 +126405,7 @@
       },
       "publishedAt": "2026-07-26T01:43:12.000Z",
       "url": "https://www.mk.co.kr/news/business/12107525",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://pimg.mk.co.kr/news/cms/202607/26/news-p.v1.20260726.945c0d82af4f42589eedc7ed34428e31_R.png",
       "imageChecked": true
     },
@@ -129728,7 +130063,7 @@
       },
       "publishedAt": "2026-07-22T23:35:00.000Z",
       "url": "https://www.newspim.com/news/view/20260723000093",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://img.newspim.com/news/2026/07/23/2607230827340060_t1.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -129786,7 +130121,7 @@
       },
       "publishedAt": "2026-07-22T23:29:00.000Z",
       "url": "https://www.dailian.co.kr/news/view/1669868/%EB%A9%95%EC%8B%9C%EC%BD%94-EU-%EC%83%88-%EB%AC%B4%EC%97%AD%ED%98%91%EC%A0%95-%EC%84%9C%EB%AA%85%EB%B6%81%EB%AF%B8-%EA%B3%B5-2026",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://cdnimage.dailian.co.kr/news/202607/news_1784762912_1669868_m_1.jpg",
       "imageChecked": true
     },
@@ -129895,7 +130230,7 @@
       },
       "publishedAt": "2026-07-22T17:40:56.000Z",
       "url": "https://www.news1.kr/world/usa-canada/6236023",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": null
     },
     {
@@ -130289,7 +130624,7 @@
       },
       "publishedAt": "2026-07-22T07:13:00.000Z",
       "url": "https://news.nate.com/view/20260722n25788",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://thumbnews.nateimg.co.kr/view610///news.nateimg.co.kr/orgImg/mt/2026/07/22/2026072216024028694_1.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -130496,7 +130831,7 @@
       },
       "publishedAt": "2026-07-22T06:02:52.000Z",
       "url": "http://m.socialvalue.kr/news/amp.html?ncode=1065592940386224",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "https://www.socialvalue.kr/news/data/20260722/p1065592940386224_142_thum.png",
       "imageChecked": true
     },
@@ -130590,7 +130925,7 @@
       },
       "publishedAt": "2026-07-22T03:26:22.000Z",
       "url": "https://www.asiatoday.co.kr/kn/view.php?key=20260722010007940",
-      "linkCheckedAt": "2026-11-10T05:29:33.934Z",
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z",
       "image": "assets/img/topics/policy.svg",
       "imageChecked": true,
       "imageOriginal": "https://img.asiatoday.co.kr/file/2026y/07m/22d/2026072201001445200079401.jpg",
@@ -158614,7 +158949,7 @@
       "publishedAt": "2026-05-26T21:33:13.000Z",
       "url": "https://www.kitchenbathdesign.com/electrolux-group-midea-group-announce-partnership/",
       "image": "https://sola-images.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/05/26163042/Electrolux-Logo-copy-scaled.jpg",
-      "linkCheckedAt": "2026-11-09T23:55:20.661Z"
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z"
     },
     {
       "id": 307,
@@ -158651,7 +158986,7 @@
       "publishedAt": "2026-05-26T16:53:40.000Z",
       "url": "https://valorinternational.globo.com/business/news/2026/05/26/whirlpool-invests-r300m-in-domestic-sourcing.ghtml",
       "image": "https://s2-valorinternational.glbimg.com/_sSEuB77TyMLhDc3DcigaOOCJJU=/3504x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/s/h/cN50C1RxiaUHaGHB5dXg/fabrica-da-whirpool-em-rio-claro-sp-.jpg",
-      "linkCheckedAt": "2026-11-09T23:55:20.661Z"
+      "linkCheckedAt": "2026-11-29T12:49:19.572Z"
     },
     {
       "id": 225,
