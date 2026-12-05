@@ -1,9 +1,53 @@
 {
-  "updatedAt": "2026-12-05T05:31:27.219Z",
+  "updatedAt": "2026-12-05T16:45:41.245Z",
   "schemaVersion": "v2",
   "items": [
     {
-      "id": 10979,
+      "id": 10995,
+      "lens": "정책",
+      "grade": "주요",
+      "impact": 3.8,
+      "factors": {
+        "salesRelevance": 4,
+        "timeUrgency": 3,
+        "marketSize": 5,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [],
+      "tags": [
+        "관세",
+        "USMCA",
+        "통상정책",
+        "북미"
+      ],
+      "headline": "2026년 미국 자동차 관세 1000억 달러 초과 전망",
+      "summary": "미국 USMCA 불확실성이 지속되는 가운데 2026년 자동차 관세 비용이 1000억 달러를 넘어설 것으로 예상됩니다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "2026년 미국 자동차 관세 비용 1000억 달러 초과 전망"
+        },
+        {
+          "type": "content",
+          "text": "USMCA 관련 무역 불확실성이 지속되는 상황 반영"
+        }
+      ],
+      "source": {
+        "name": "Google News - US Trade Policy",
+        "url": "https://news.dealershipguy.com/p/u-s-auto-tariff-bill-on-pace-to-exceed-100-billion-in-2026-as-usmca-uncertainty-lingers"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-05T13:26:01.000Z",
+      "url": "https://news.dealershipguy.com/p/u-s-auto-tariff-bill-on-pace-to-exceed-100-billion-in-2026-as-usmca-uncertainty-lingers",
+      "linkCheckedAt": "2026-12-05T16:43:49.873Z",
+      "image": "assets/img/topics/policy.svg",
+      "imageChecked": true,
+      "imageOriginal": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/2f1e450f-c7c3-4ed0-b002-436b02608fc6/CDG-Stories-12-1-2-IRNtCWWXukrdSzAVOsT3OETLUiVgUt.jpg?t=1796157321",
+      "thumbFace": true
+    },
+    {
+      "id": 10991,
       "lens": "정책",
       "grade": "긴급",
       "impact": 4.7,
@@ -19,32 +63,43 @@
         "관세",
         "통상정책",
         "미국",
-        "보호무역"
+        "수출규제"
       ],
-      "headline": "트럼프, 미국에 공장 미건설시 300% 관세 부과 시사",
-      "summary": "도널드 트럼프 미국 대통령이 각국 관세에 대응해 미국 내 공장을 짓지 않는 경우 최대 300%의 관세를 부과하겠다고 경고했습니다.",
+      "headline": "트럼프, 미국 미건립 공장에 300% 관세 경고 및 한국 언급",
+      "summary": "도널드 트럼프 대통령이 미국 내에 공장을 짓지 않는 해외 생산품에 대해 300% 관세를 부과하겠다고 경고하며 한국을 직접 거론했습니다.",
       "summaryPoints": [
         {
           "type": "content",
-          "text": "미국 내 공장을 건설하지 않을 경우 300% 관세 부과 방침 표명"
+          "text": "미국에 공장을 짓지 않는 경우 300% 관세를 부과하겠다고 경고함"
         },
         {
           "type": "content",
-          "text": "각국의 대미 관세 조치에 따른 타격 대응 목적"
+          "text": "발언 과정에서 한국을 콕 집어 거론함"
         }
       ],
       "source": {
         "name": "Google News - 통상·관세 정책 KR",
-        "url": "https://imnews.imbc.com/news/2026/world/article/6871184_36925.html"
+        "url": "https://www.chosun.com/international/international_general/2026/12/05/HG3HC7ZJGJDPPOMFN6HP2DSJLQ/"
       },
       "region": "KR",
-      "publishedAt": "2026-12-05T04:42:03.000Z",
-      "url": "https://imnews.imbc.com/news/2026/world/article/6871184_36925.html",
-      "linkCheckedAt": "2026-12-05T05:29:09.642Z",
+      "publishedAt": "2026-12-05T09:48:00.000Z",
+      "url": "https://www.chosun.com/international/international_general/2026/12/05/HG3HC7ZJGJDPPOMFN6HP2DSJLQ/",
+      "linkCheckedAt": "2026-12-05T16:43:49.873Z",
       "image": "assets/img/topics/policy.svg",
       "imageChecked": true,
-      "imageOriginal": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/05/jhp_20261205_21.jpg",
-      "thumbFace": true
+      "imageOriginal": "https://www.chosun.com/resizer/v2/4KLZY72EPFHEFHSWLV74KX7ZWQ.jpg?auth=6cbededa40f5042334e4ff8e15cc804b5d7da0a902d2ea7c902f9f67aa2aceda&width=1200&height=630&smart=true",
+      "thumbFace": true,
+      "relatedArticles": [
+        {
+          "id": 10979,
+          "headline": "트럼프, 미국에 공장 미건설시 300% 관세 부과 시사",
+          "url": "https://imnews.imbc.com/news/2026/world/article/6871184_36925.html",
+          "source": {
+            "name": "Google News - 통상·관세 정책 KR"
+          },
+          "publishedAt": "2026-12-05T04:42:03.000Z"
+        }
+      ]
     },
     {
       "id": 10977,
@@ -512,6 +567,52 @@
       "imageChecked": true
     },
     {
+      "id": 10989,
+      "lens": "기술",
+      "grade": "주시",
+      "impact": 3.1,
+      "factors": {
+        "salesRelevance": 3,
+        "timeUrgency": 2,
+        "marketSize": 4,
+        "sourceReliability": 4
+      },
+      "products": [
+        "세탁기"
+      ],
+      "competitors": [
+        "Haier"
+      ],
+      "tags": [
+        "세탁기",
+        "신제품",
+        "Haier",
+        "자동투입"
+      ],
+      "headline": "하이알, 동시 3종 세탁 가능한 신형 세탁기 공개",
+      "summary": "하이알이 세 가지 세탁을 동시에 수행하고 세제 자동 투입 기능을 갖춘 신형 세탁기를 공개했다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "하이알이 세 가지 다른 세탁을 동시에 수행하는 신형 세탁기 공개"
+        },
+        {
+          "type": "content",
+          "text": "사용자를 대신해 세제를 자동으로 투입하는 기능 탑재"
+        }
+      ],
+      "source": {
+        "name": "Google News - Haier Gree Hisense",
+        "url": "https://www.t3.com/home-living/appliances/haiers-new-washing-machine-can-do-three-different-washes-at-the-same-time-and-it-even-dispenses-detergent-for-you"
+      },
+      "region": "Global",
+      "publishedAt": "2026-12-04T09:00:00.000Z",
+      "url": "https://www.t3.com/home-living/appliances/haiers-new-washing-machine-can-do-three-different-washes-at-the-same-time-and-it-even-dispenses-detergent-for-you",
+      "linkCheckedAt": "2026-12-05T16:43:49.873Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/WLys5cDkJm4rHDPRZYKFgK-1280-80.jpg",
+      "imageChecked": true
+    },
+    {
       "id": 10957,
       "lens": "소비자",
       "grade": "주시",
@@ -878,6 +979,48 @@
       "image": null
     },
     {
+      "id": 10987,
+      "lens": "소비자",
+      "grade": "참고",
+      "impact": 2,
+      "factors": {
+        "salesRelevance": 1,
+        "timeUrgency": 2,
+        "marketSize": 3,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [],
+      "tags": [
+        "가구·인테리어",
+        "홈퍼니싱",
+        "패키지",
+        "소비자"
+      ],
+      "headline": "한샘, 공간별 단품·결합 패키지로 연말 인테리어 시장 공략",
+      "summary": "한샘이 연말 인테리어 시장을 겨냥해 공간별 단품 및 2곳 결합 패키지 상품을 선보이며 공략에 나섰다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "한샘이 공간별 단품 및 2곳 결합 패키지를 선보임"
+        },
+        {
+          "type": "content",
+          "text": "연말 인테리어 수요를 겨냥한 시장 공략 강화"
+        }
+      ],
+      "source": {
+        "name": "Google News - 가구·인테리어 시장·트렌드 KR",
+        "url": "https://www.koreastocknews.com/news/articleView.html?idxno=122652"
+      },
+      "region": "KR",
+      "publishedAt": "2026-12-03T07:01:06.000Z",
+      "url": "https://www.koreastocknews.com/news/articleView.html?idxno=122652",
+      "linkCheckedAt": "2026-12-05T16:43:49.873Z",
+      "image": "https://cdn.koreastocknews.com/news/thumbnail/202612/122652_102942_028_v150.jpg",
+      "imageChecked": true
+    },
+    {
       "id": 10966,
       "lens": "경쟁사",
       "grade": "주시",
@@ -1241,6 +1384,49 @@
           "publishedAt": "2026-12-03T00:23:40.000Z"
         }
       ]
+    },
+    {
+      "id": 10992,
+      "lens": "경쟁사",
+      "grade": "주시",
+      "impact": 2.8,
+      "factors": {
+        "salesRelevance": 3,
+        "timeUrgency": 2,
+        "marketSize": 3,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [
+        "LG전자"
+      ],
+      "tags": [
+        "구독",
+        "유통",
+        "신사업"
+      ],
+      "headline": "LG전자 가전 구독 확대로 유통 자회사 하이프라자 실적 호조",
+      "summary": "LG전자의 가전 구독 사업 성장에 힘입어 유통을 담당하는 자회사 하이프라자도 긍정적 실적 흐름을 보이고 있습니다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "LG전자의 가전 구독 서비스 확대로 유통 담당 자회사 실적 호조"
+        },
+        {
+          "type": "content",
+          "text": "하이프라자의 오프라인 매장 및 유통망 역할 확대"
+        }
+      ],
+      "source": {
+        "name": "Google News - 가전 신사업·비즈모델 KR",
+        "url": "https://www.greened.kr/news/articleView.html?idxno=356164"
+      },
+      "region": "KR",
+      "publishedAt": "2026-12-02T21:00:00.000Z",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=356164",
+      "linkCheckedAt": "2026-12-05T16:43:49.873Z",
+      "image": "https://cdn.greened.kr/news/photo/202612/356164_408488_4320.jpg",
+      "imageChecked": true
     },
     {
       "id": 10930,
@@ -1689,49 +1875,6 @@
       "imageChecked": true
     },
     {
-      "id": 10914,
-      "lens": "경쟁사",
-      "grade": "주시",
-      "impact": 3.2,
-      "factors": {
-        "salesRelevance": 3,
-        "timeUrgency": 3,
-        "marketSize": 4,
-        "sourceReliability": 3
-      },
-      "products": [],
-      "competitors": [
-        "삼성전자"
-      ],
-      "tags": [
-        "삼성전자",
-        "실적부진",
-        "구조조정",
-        "감원"
-      ],
-      "headline": "삼성전자 DX 부문, 2개 분기 연속 적자에 1만 명 감원 검토",
-      "summary": "삼성전자가 스마트폰과 가전 사업의 2개 분기 연속 적자 여파로 DX 부문에서 약 1만 명 규모의 감원을 검토 중인 것으로 전해졌다.",
-      "summaryPoints": [
-        {
-          "type": "content",
-          "text": "스마트폰과 가전 사업이 2개 분기 연속 적자를 기록함."
-        },
-        {
-          "type": "content",
-          "text": "삼성전자가 DX 부문에서 약 1만 명 규모의 감원을 검토 중임."
-        }
-      ],
-      "source": {
-        "name": "Google News - TCL Hisense Panasonic Global",
-        "url": "https://finance.biggo.com/news/414f0f93-6a92-4a65-b631-c870eaeeba9c"
-      },
-      "region": "Global",
-      "publishedAt": "2026-12-02T06:06:00.000Z",
-      "url": "https://finance.biggo.com/news/414f0f93-6a92-4a65-b631-c870eaeeba9c",
-      "linkCheckedAt": "2026-12-02T13:25:39.070Z",
-      "image": "https://img.biggo.com/-2Pl-OAOXCD5EU22uRcfY0feQE-YTxKQgYZf8Bu0cAk/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzQxNGYwZjkzLTZhOTItNGE2NS1iNjMxLWM4NzBlYWVlYmE5Y18xNzk2MTkxODMzX2RlZmF1bHQuanBn.jpg"
-    },
-    {
       "id": 10918,
       "lens": "경쟁사",
       "grade": "주시",
@@ -1785,6 +1928,15 @@
             "name": "Google News - 캐리어/오텍캐리어 KR"
           },
           "publishedAt": "2026-12-02T00:53:16.000Z"
+        },
+        {
+          "id": 10988,
+          "headline": "오텍캐리어, 구미 AI 데이터센터에 1000억원 규모 냉동기 공급",
+          "url": "https://www.electimes.com/news/articleView.html?idxno=375585",
+          "source": {
+            "name": "Google News - 캐리어/오텍캐리어 KR"
+          },
+          "publishedAt": "2026-12-02T05:03:32.000Z"
         }
       ]
     },
@@ -2053,8 +2205,65 @@
             "name": "Google News - TCL·하이센스·파나소닉 등 KR"
           },
           "publishedAt": "2026-12-02T07:39:07.000Z"
+        },
+        {
+          "id": 10985,
+          "headline": "삼성전자 DX, 영업익 88% 급감…1만명 감축 및 M&A 추진",
+          "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=201157",
+          "source": {
+            "name": "Google News - TCL·하이센스·파나소닉 등 KR"
+          },
+          "publishedAt": "2026-12-01T23:47:48.000Z"
+        },
+        {
+          "id": 10914,
+          "headline": "삼성전자 DX 부문, 2개 분기 연속 적자에 1만 명 감원 검토",
+          "url": "https://finance.biggo.com/news/414f0f93-6a92-4a65-b631-c870eaeeba9c",
+          "source": {
+            "name": "Google News - TCL Hisense Panasonic Global"
+          },
+          "publishedAt": "2026-12-02T06:06:00.000Z"
         }
       ]
+    },
+    {
+      "id": 10984,
+      "lens": "경쟁사",
+      "grade": "참고",
+      "impact": 2.1,
+      "factors": {
+        "salesRelevance": 2,
+        "timeUrgency": 1,
+        "marketSize": 3,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [
+        "샤크닌자"
+      ],
+      "tags": [
+        "샤크닌자",
+        "헤어드라이어",
+        "디자인",
+        "소형가전"
+      ],
+      "headline": "샤크닌자, 기존 형태 탈피한 신개념 헤어드라이어 공개",
+      "summary": "샤크닌자가 기존 헤어드라이어와 전혀 다른 디자인을 적용한 신제품을 선보이며 디자인 차별화 전략을 공개했습니다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "샤크닌자가 기존 헤어드라이어와 다른 디자인의 신제품을 설계함"
+        }
+      ],
+      "source": {
+        "name": "Google News - Robot Vacuum & Small Appliance Rivals",
+        "url": "https://www.fastcompany.com/91649813/sharkninja-shark-jet-hairdryer"
+      },
+      "region": "Global",
+      "publishedAt": "2026-12-01T13:45:36.000Z",
+      "url": "https://www.fastcompany.com/91649813/sharkninja-shark-jet-hairdryer",
+      "linkCheckedAt": "2026-12-05T16:43:49.873Z",
+      "image": null
     },
     {
       "id": 10889,
@@ -2224,7 +2433,18 @@
       "url": "https://biz.chosun.com/policy/policy_sub/2026/12/01/I7HHV3OUEZGLZENSZ4RH4QQF2Y/",
       "linkCheckedAt": "2026-12-04T20:10:20.686Z",
       "image": "https://biz.chosun.com/resizer/v2/GM2WMNLDMQYWKNJTGFTDGYZRMY.jpg?auth=d3c6dd1ce9f450178ab115ad6393f022c426755fe6fb64dea68561f88baf6921&width=1036&height=543&smart=true",
-      "imageChecked": true
+      "imageChecked": true,
+      "relatedArticles": [
+        {
+          "id": 10986,
+          "headline": "공정위, 시몬스에 대리점 부당 약정 관련 시정명령 부과",
+          "url": "https://biz.sbs.co.kr/article/20000349963",
+          "source": {
+            "name": "Google News - 가구·인테리어 업계 KR"
+          },
+          "publishedAt": "2026-12-01T01:41:00.000Z"
+        }
+      ]
     },
     {
       "id": 10899,
@@ -2978,6 +3198,53 @@
       "imageChecked": true,
       "imageOriginal": "https://cdn.insightkorea.co.kr/news/thumbnail/202611/259984_273152_1448_v150.jpg",
       "thumbFace": true
+    },
+    {
+      "id": 10990,
+      "lens": "정책",
+      "grade": "주시",
+      "impact": 3,
+      "factors": {
+        "salesRelevance": 3,
+        "timeUrgency": 3,
+        "marketSize": 3,
+        "sourceReliability": 3
+      },
+      "products": [
+        "HVAC",
+        "조리기기"
+      ],
+      "competitors": [
+        "Electrolux"
+      ],
+      "tags": [
+        "정책",
+        "규제유예",
+        "가스기기",
+        "히트펌프",
+        "인덕션"
+      ],
+      "headline": "윌슨 승리로 가스기기 제조사 유예… 히트펌프 규제 약화",
+      "summary": "윌슨의 승리로 가스 기기 제조사들은 규제 유예를 얻었으나, 히트펌프와 인덕션 공급업체들은 규제적 성장 동력을 잃게 되었습니다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "윌슨의 승리로 가스 기기 제조사들이 규제적 유예를 획득함"
+        },
+        {
+          "type": "content",
+          "text": "히트펌프와 인덕션 공급업체들은 기존의 규제적 이점을 상실함"
+        }
+      ],
+      "source": {
+        "name": "Google News - Electrolux",
+        "url": "https://www.channelnews.com.au/wilson-win-hands-gas-appliance-makers-a-reprieve-heat-pump-and-induction-suppliers-lose-their-regulatory-tailwind/"
+      },
+      "region": "EU",
+      "publishedAt": "2026-11-29T22:22:47.000Z",
+      "url": "https://www.channelnews.com.au/wilson-win-hands-gas-appliance-makers-a-reprieve-heat-pump-and-induction-suppliers-lose-their-regulatory-tailwind/",
+      "linkCheckedAt": "2026-12-05T16:43:49.873Z",
+      "image": "https://www.channelnews.com.au/wp-content/uploads/2025/11/image-1-3.png"
     },
     {
       "id": 10845,
@@ -17471,7 +17738,7 @@
       "region": "KR",
       "publishedAt": "2026-11-12T21:18:00.000Z",
       "url": "https://www.ytn.co.kr/_cs/_ln_0102_202611130618429844_005.html",
-      "linkCheckedAt": "2026-11-12T21:59:44.526Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://image.ytn.co.kr/general/jpg/2026/1113/202611130618429844_t.jpg",
       "imageChecked": true
     },
@@ -17509,7 +17776,7 @@
       "region": "EU",
       "publishedAt": "2026-11-12T21:17:07.000Z",
       "url": "https://mexicobusiness.news/tech/news/siemens-bosch-cut-nvh-testing-time-93",
-      "linkCheckedAt": "2026-11-12T21:59:44.526Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://mexicobusiness.news/sites/default/files/styles/crop_16_9/public/2026-11/brecht-corbeel----lYkJ6R3k-unsplash%20%281%29.jpg?h=96316014&itok=YcDki8aQ",
       "imageChecked": true
     },
@@ -17681,7 +17948,7 @@
       "region": "Global",
       "publishedAt": "2026-11-12T09:41:26.000Z",
       "url": "https://www.moomoo.com/news/post/1004417779/midea-group-00300-repurchased-628200-class-a-shares-for-approximately",
-      "linkCheckedAt": "2026-11-12T21:59:44.526Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": null
     },
     {
@@ -17723,7 +17990,7 @@
       "region": "KR",
       "publishedAt": "2026-11-12T08:28:00.000Z",
       "url": "https://www.greened.kr/news/articleView.html?idxno=354494",
-      "linkCheckedAt": "2026-11-12T21:59:44.526Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://cdn.greened.kr/news/thumbnail/202611/354494_406618_2058_v150.jpg",
       "imageChecked": true
     },
@@ -17879,7 +18146,7 @@
       "region": "Global",
       "publishedAt": "2026-11-12T07:42:25.000Z",
       "url": "https://www.vietnam.vn/en/tu-chiec-may-nuoc-nong-den-can-bep-hien-dai-ferroli-va-haier-mang-gi-den-cho-to-am-viet",
-      "linkCheckedAt": "2026-11-12T21:59:44.526Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/12/1794467097839_word-zoirlx-jpg.webp",
       "imageChecked": true
     },
@@ -18239,7 +18506,7 @@
       "region": "KR",
       "publishedAt": "2026-11-12T03:48:38.000Z",
       "url": "http://www.choicenews.co.kr/news/articleViewAmp.html?idxno=173132",
-      "linkCheckedAt": "2026-11-12T21:59:44.526Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": null,
       "relatedArticles": [
         {
@@ -20293,7 +20560,7 @@
       "region": "EU",
       "publishedAt": "2026-11-10T12:46:13.000Z",
       "url": "https://www.electroluxgroup.com/en/news/frigidaire-becomes-first-refrigerator-manufacturer-to-launch-alkaline-water-and-ice-filter/",
-      "linkCheckedAt": "2026-11-12T21:59:44.526Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": null
     },
     {
@@ -20415,7 +20682,7 @@
       "region": "EU",
       "publishedAt": "2026-11-10T09:12:09.000Z",
       "url": "https://www.marketscreener.com/news/british-m-g-increases-stake-in-electrolux-ce785edadb81f623",
-      "linkCheckedAt": "2026-11-12T21:59:44.526Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": null
     },
     {
@@ -22006,7 +22273,7 @@
       "region": "KR",
       "publishedAt": "2026-11-09T04:50:15.000Z",
       "url": "https://www.g-enews.com/article/Distribution/2026/11/202611091131555440056c162803_1",
-      "linkCheckedAt": "2026-11-12T21:59:44.526Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026110911333409610056c162803218153113177.jpg",
       "imageChecked": true
     },
@@ -32462,7 +32729,7 @@
       "region": "KR",
       "publishedAt": "2026-10-29T15:01:01.000Z",
       "url": "https://www.joongang.co.kr/article/25474194",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://assets.joongang.co.kr/images/share/ja-opengraph-img.png",
       "imageChecked": true,
       "relatedArticles": [
@@ -32596,7 +32863,7 @@
       "region": "KR",
       "publishedAt": "2026-10-29T09:58:23.000Z",
       "url": "https://www.finomy.com/news/articleView.html?idxno=265091",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://cdn.finomy.com/news/thumbnail/202610/265091_259281_3212_v150.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -46225,7 +46492,7 @@
       "region": "KR",
       "publishedAt": "2026-10-19T01:00:00.000Z",
       "url": "https://www.newspim.com/news/view/20261019000070",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://img.newspim.com/news/2026/10/19/2610190831581700_t1.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -47551,7 +47818,7 @@
       "region": "US",
       "publishedAt": "2026-10-17T08:06:27.000Z",
       "url": "https://ua.news/en/world/meksika-dozvolila-11-avtovirobnikam-nulove-mito-na-detali-the-rio-times",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://cdn-cabinet.ua.news/uploads/images/mexico_zero_tariff_car_parts_11_carmaker_1792224222545.webp",
       "imageChecked": true
     },
@@ -48279,7 +48546,7 @@
       "region": "Global",
       "publishedAt": "2026-10-16T19:07:00.000Z",
       "url": "https://www.techbuzz.ai/articles/apple-enters-smart-home-hardware-race-with-home-collection",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://www.techbuzz.ai/cdn-cgi/image/width=1200,height=675,quality=80,format=auto,fit=cover/https://charming-card-d91ad3487b.media.strapiapp.com/apple_enters_smart_home_hardware_race_with_home_collection_78943df116.jpg",
       "imageChecked": true
     },
@@ -53467,7 +53734,7 @@
       "region": "KR",
       "publishedAt": "2026-10-13T06:53:17.000Z",
       "url": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202610131529031960408",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://image.dnews.co.kr/photo/photo/2026/10/13/202610131529031960408-2-697101.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -55921,7 +56188,7 @@
       "region": "Global",
       "publishedAt": "2026-10-09T05:48:19.000Z",
       "url": "https://www.bwmarketingworld.com/article/haier-india-becomes-title-sponsor-of-cricket-live-studio-for-india-s-bilateral-series-627639",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": null
     },
     {
@@ -56552,7 +56819,7 @@
       "region": "Global",
       "publishedAt": "2026-10-08T14:05:00.000Z",
       "url": "https://finance.biggo.com/news/efcf2681-bfd9-4b28-a6df-cad4845b6ea5",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://img.biggo.com/NBJS54FISrPv5UgrUZ2L07rbmzCmBHCyO8epcFe6i1w/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEwL2VmY2YyNjgxLWJmZDktNGIyOC1hNmRmLWNhZDQ4NDViNmVhNV8xNzkxNDY4NTg5X2RlZmF1bHQuanBn.jpg",
       "imageChecked": true
     },
@@ -56719,7 +56986,7 @@
       "region": "US",
       "publishedAt": "2026-10-08T11:03:44.000Z",
       "url": "https://www.reuters.com/business/autos-transportation/mexican-auto-exports-slump-september-us-tariffs-take-toll-2026-10-08/",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": null
     },
     {
@@ -57589,7 +57856,7 @@
       "region": "EU",
       "publishedAt": "2026-10-07T12:28:27.000Z",
       "url": "https://www.marketscreener.com/news/gladstone-capital-back-as-public-short-seller-in-electrolux-ce785dded88af120",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": null
     },
     {
@@ -59015,7 +59282,7 @@
       "region": "KR",
       "publishedAt": "2026-10-05T23:25:16.000Z",
       "url": "https://www.hankyung.com/article/2026100643096",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://img.hankyung.com/photo/202610/01.45661410.1.jpg",
       "imageChecked": true
     },
@@ -66618,7 +66885,7 @@
       "region": "Global",
       "publishedAt": "2026-09-27T18:54:00.000Z",
       "url": "https://m.economictimes.com/industry/cons-products/durables/costly-diwali-appliance-makers-set-to-serve-up-another-price-shock/amp_articleshow/134525243.cms",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://m.economictimes.com/thumb/width-1280,height-720,imgsize-136916,msid-134525426/consumer-durable-companies-faced-a-downward-trend-in-fy26-report.jpg",
       "imageChecked": true
     },
@@ -66664,7 +66931,7 @@
       "region": "US",
       "publishedAt": "2026-09-27T13:10:00.000Z",
       "url": "https://www.tastingtable.com/2267638/whirlpool-induction-cooktop-consumer-reports-avoid/",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://www.tastingtable.com/img/gallery/why-you-should-avoid-this-whirlpool-induction-cooktop-according-to-consumer-reports/l-intro-1790256031.jpg",
       "imageChecked": true
     },
@@ -66938,7 +67205,7 @@
       "region": "US",
       "publishedAt": "2026-09-27T05:40:04.000Z",
       "url": "https://money.rediff.com/news/market/appliance-prices-up-5-8-from-oct-1-ahead-of-festive-season/55099720260927",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://im.rediff.com/money/2021/mar/25price-rise.jpg?fr=money",
       "imageChecked": true
     },
@@ -74159,7 +74426,7 @@
       },
       "publishedAt": "2026-09-20T01:09:45.000Z",
       "url": "https://thenationonlineng.net/lg-unveils-equipment-for-african-menu/amp/",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://thenationonlineng.net/wp-content/uploads/2020/12/LG-Electronics.jpg",
       "imageChecked": true
     },
@@ -74643,7 +74910,7 @@
       },
       "publishedAt": "2026-09-19T07:02:11.000Z",
       "url": "https://en.yenisafak.com/world/mexico-cites-progress-in-us-trade-talks-after-trump-call-3723416",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "assets/img/topics/policy.svg",
       "imageChecked": true,
       "imageOriginal": "https://img.piri.net/piri/upload/3/2026/9/19/22f2eef1-mexico-cites-progress-toward-us-trade-deal-after-trump-call.webp",
@@ -76475,7 +76742,7 @@
       },
       "publishedAt": "2026-09-17T15:31:05.000Z",
       "url": "https://www.sortiraparis.com/ko/palieseo-hal-il/paesyeon-syoping/articles/189001-paliui-sagyogye-gajog-eun-leteulohan-laingwa-italliapung-ui-bun-wigileul-gangjohaneun-gagu-butikeuleul-un-yeonghanda",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://cdn.sortiraparis.com/images/80/83043/1313221-the-socialite-family-ouvre-une-boutique-deco-a-paris.jpg",
       "imageChecked": true
     },
@@ -80610,7 +80877,7 @@
       },
       "publishedAt": "2026-09-14T23:39:27.000Z",
       "url": "https://v.daum.net/v/bRupIRfzyB",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202609/15/dt/20260915083929546dvdq.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -82183,7 +82450,7 @@
       },
       "publishedAt": "2026-09-13T21:07:50.000Z",
       "url": "https://www.chosun.com/economy/tech_it/2026/09/14/IXIUMET6XND2XNZAB7YWSJBYQ4/",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://www.chosun.com/resizer/v2/4CH2OGIP5JBOFFCEKOVBVFUT6U.jpg?auth=6a9284ec361f52f44196a9ffed3343b5b4cb7c474df37ff08411d702d75857a8&width=1200&height=630&smart=true",
       "imageChecked": true
     },
@@ -82223,7 +82490,7 @@
       },
       "publishedAt": "2026-09-13T19:20:00.000Z",
       "url": "https://www.ytn.co.kr/_ln/0104_202609140420129479",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://image.ytn.co.kr/general/jpg/2026/0914/202609140420129479_t.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -82336,7 +82603,7 @@
       },
       "publishedAt": "2026-09-13T15:35:56.000Z",
       "url": "https://www.chosun.com/english/industry-en/2026/09/14/TJFFNGLOT5EWBO2EUHPFUOKZLI/",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://www.chosun.com/resizer/v2/56LL6ORCHRNW3MERUMV6BKNCI4.jpg?auth=6240a48b3cf94d3889b07855e764ece1acd68bfb3403cc449bdacfa8df137a84&width=1200&height=630&smart=true",
       "imageChecked": true
     },
@@ -82376,7 +82643,7 @@
       },
       "publishedAt": "2026-09-13T15:00:00.000Z",
       "url": "https://thehill.com/opinion/international/6082127-us-canada-trade-war-tariffs/",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": null
     },
     {
@@ -82536,7 +82803,7 @@
       },
       "publishedAt": "2026-09-13T07:00:00.000Z",
       "url": "https://www.g-enews.com/article/Industry/2026/09/202609111455173459139bf6e4b2_1",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026091114563408466139bf6e4b261737912.jpg",
       "imageChecked": true
     },
@@ -82717,7 +82984,7 @@
       },
       "publishedAt": "2026-09-12T23:15:04.000Z",
       "url": "https://www.chosun.com/english/industry-en/2026/09/13/DMYZXPYJNRFXZJ23VJG637GWQA/",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://www.chosun.com/resizer/v2/56LL6ORCHRNW3MERUMV6BKNCI4.jpg?auth=6240a48b3cf94d3889b07855e764ece1acd68bfb3403cc449bdacfa8df137a84&width=1200&height=630&smart=true",
       "imageChecked": true
     },
@@ -83668,7 +83935,7 @@
       },
       "publishedAt": "2026-09-11T09:21:36.000Z",
       "url": "https://www.donga.com/news/amp/all/20260911/134652700/1",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/09/11/134652639.1.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -91805,7 +92072,7 @@
       },
       "publishedAt": "2026-09-02T07:37:00.000Z",
       "url": "https://news.jtbc.co.kr/article/NB12316340",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://thumb.jtbc.co.kr/photo/r600x0/etc/2026/09/02/20260902163726851001.png",
       "imageChecked": true
     },
@@ -92068,7 +92335,7 @@
       },
       "publishedAt": "2026-09-02T07:00:00.000Z",
       "url": "https://www.etnews.com/20260902000315",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://img.etnews.com/news/article/2026/09/02/news-p.v1.20260902.5f7de59d76fd4cc3981900a0b832ade3_P1.jpg",
       "imageChecked": true
     },
@@ -117018,7 +117285,7 @@
       },
       "publishedAt": "2026-08-05T01:54:28.000Z",
       "url": "https://en.sedaily.com/finance/2026/08/05/lg-electronics-offers-50000-won-rebate-to-eco-friendly",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://wimg.sedaily.com/news/cms/2026/08/05/news-p.v1.20260805.1c0a84043c2e476b8f0accaae5798f9a_P1.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -117119,7 +117386,7 @@
       },
       "publishedAt": "2026-08-05T01:00:00.000Z",
       "url": "https://www.newspim.com/news/view/20260805000246",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://img.newspim.com/news/2026/08/05/2608050929379610_t1.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -117262,7 +117529,7 @@
       },
       "publishedAt": "2026-08-05T00:57:10.000Z",
       "url": "https://www.sisa-news.com/news/article.html?no=273983",
-      "linkCheckedAt": "2026-11-13T04:23:56.587Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "assets/img/topics/policy.svg",
       "imageChecked": true,
       "imageOriginal": "https://www.sisa-news.com/data/photos/20260832/art_178589139413_4257ec.jpg",
@@ -133287,7 +133554,7 @@
       },
       "publishedAt": "2026-07-23T01:00:00.000Z",
       "url": "https://www.asiatoday.co.kr/kn/view.php?key=20260723010008335",
-      "linkCheckedAt": "2026-11-12T21:58:46.815Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://img.asiatoday.co.kr/file/2026y/07m/23d/2026072301001519300083351.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -133731,7 +133998,7 @@
       },
       "publishedAt": "2026-07-22T22:20:00.000Z",
       "url": "https://www.marketplace.org/story/2026/07/22/as-tariffs-change-this-brokerage-manager-is-navigating-chaos",
-      "linkCheckedAt": "2026-11-12T21:58:46.815Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://img.apmcdn.org/ad394ade620f3ef7e5a45a3ebd3da2c3292ca584/widescreen/08e8f6-20260722-canada-ports-shipping-strike-labor-economy-2000.jpg",
       "imageChecked": true
     },
@@ -133948,71 +134215,6 @@
       "linkCheckedAt": "2026-11-24T19:14:37.920Z",
       "image": "https://static.stocktitan.net/company-logo/whr-lg.png?v=3022c9b91f",
       "imageChecked": true
-    },
-    {
-      "id": 2140,
-      "lens": "경쟁사",
-      "grade": "주시",
-      "impact": 3.2,
-      "factors": {
-        "salesRelevance": 3,
-        "timeUrgency": 3,
-        "marketSize": 4,
-        "sourceReliability": 3
-      },
-      "products": [
-        "HVAC"
-      ],
-      "competitors": [
-        "Trane"
-      ],
-      "tags": [
-        "주가",
-        "백로그",
-        "수주",
-        "시장심리"
-      ],
-      "headline": "Trane, 강한 백로그로 주가 낙폭 80% 회복",
-      "summary": "Trane Technologies의 주가가 20% 낙폭의 대부분을 회복했으며, 이는 강력한 수주잔고(백로그)에 기인한 것으로 분석된다. 글로벌 공조 시장에서 수요 선행 지표로 작용하는 백로그 강세는 향후 매출 시현 가능성을 시사한다.",
-      "summaryPoints": [
-        {
-          "type": "content",
-          "text": "Trane Technologies 주가가 20% 낙폭의 대부분을 회복, 강한 백로그가 주요 배경"
-        },
-        {
-          "type": "content",
-          "text": "공조 시장의 수요 선행 지표인 수주잔고 강세로 향후 매출 신뢰도 개선"
-        }
-      ],
-      "source": {
-        "name": "Google News - HVAC Majors",
-        "url": "https://www.tikr.com/blog/trane-technologies-stock-erased-most-of-a-20-drawdown-its-backlog-may-explain-why"
-      },
-      "publishedAt": "2026-07-22T14:57:25.000Z",
-      "url": "https://www.tikr.com/blog/trane-technologies-stock-erased-most-of-a-20-drawdown-its-backlog-may-explain-why",
-      "linkCheckedAt": "2026-11-12T21:58:46.815Z",
-      "image": "https://res.cloudinary.com/tikr/images/w_600,h_360,c_scale/f_webp,q_auto/v1784706216/images/FEATURED-IMAGE-MAKER-1123/FEATURED-IMAGE-MAKER-1123.png?_i=AA",
-      "imageChecked": true,
-      "relatedArticles": [
-        {
-          "id": 2293,
-          "headline": "Trane, 실적 성장 예상으로 매수 검토 대상",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trane-technologies-tt-earnings-expected-140033683.html",
-          "source": {
-            "name": "Google News - HVAC Majors"
-          },
-          "publishedAt": "2026-07-23T14:00:33.000Z"
-        },
-        {
-          "id": 2304,
-          "headline": "Trane, 시장 약세 속 주가 상승",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trane-technologies-tt-increases-despite-221503215.html",
-          "source": {
-            "name": "Google News - HVAC Majors"
-          },
-          "publishedAt": "2026-07-23T22:15:03.000Z"
-        }
-      ]
     },
     {
       "id": 2085,
@@ -135787,7 +135989,7 @@
       },
       "publishedAt": "2026-07-21T03:21:05.000Z",
       "url": "https://www.opportimes.com/en/manufacturing-reshoring-ge-appliances-invests-3-billion-in-the-united-states/",
-      "linkCheckedAt": "2026-11-12T21:58:46.815Z",
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z",
       "image": "https://8d073164.delivery.rocketcdn.me/wp-content/uploads/2026/07/Lavadoras-GE-1.png",
       "imageChecked": true
     },
@@ -165831,7 +166033,7 @@
       "publishedAt": "2026-05-15T23:53:29.000Z",
       "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/midea-group-co-ltd-stock-cne100001qq5-earnings-and-ai-appliances-in/69346303",
       "image": "https://mdb.ad-hoc-news.de/bild/bild-2404986_1200_800.webp",
-      "linkCheckedAt": "2026-11-12T21:58:46.815Z"
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z"
     },
     {
       "id": 15,
@@ -165869,7 +166071,7 @@
       "publishedAt": "2026-05-15T17:22:19.000Z",
       "url": "https://ca.investing.com/news/stock-market-news/raymond-james-reiterates-market-perform-on-whirlpool-stock-amid-weak-industry-data-93CH-4643200",
       "image": null,
-      "linkCheckedAt": "2026-11-12T21:58:46.815Z"
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z"
     },
     {
       "id": 68,
@@ -165902,7 +166104,7 @@
       "publishedAt": "2026-05-14T16:42:25.000Z",
       "url": "https://lbbonline.com/news/Bosch-Works-Like-A-Bosch-Bobs-Your-Uncle-Campaign-Canada",
       "image": null,
-      "linkCheckedAt": "2026-11-12T21:58:46.815Z"
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z"
     },
     {
       "id": 47,
@@ -165936,7 +166138,7 @@
       "publishedAt": "2026-05-14T13:16:01.000Z",
       "url": "http://www.msn.com/en-us/money/companies/feds-find-no-evidence-of-tariff-cheating-among-appliance-makers/ar-AA1Oy6JW?apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1",
       "image": null,
-      "linkCheckedAt": "2026-11-12T21:58:46.815Z"
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z"
     },
     {
       "id": 38,
@@ -165972,7 +166174,7 @@
       "publishedAt": "2026-05-13T16:08:24.000Z",
       "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/carrier-trane-rheem-among-hvac-companies-accused-of-price-fixing-in-class-action/",
       "image": null,
-      "linkCheckedAt": "2026-11-12T21:58:46.815Z"
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z"
     },
     {
       "id": 13,
@@ -166004,7 +166206,7 @@
       "publishedAt": "2026-05-13T13:34:33.000Z",
       "url": "https://www.stocktitan.net/sec-filings/WHR/schedule-13g-a-whirlpool-corp-de-amended-passive-investment-disclosur-f2ad94c29fe3.html",
       "image": "https://static.stocktitan.net/company-logo/whr-lg.png?v=3022c9b91f",
-      "linkCheckedAt": "2026-11-12T21:58:46.815Z"
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z"
     },
     {
       "id": 43,
@@ -166038,7 +166240,7 @@
       "publishedAt": "2026-05-13T13:32:00.000Z",
       "url": "https://finance.yahoo.com/news/johnson-controls-completes-acquisition-alloy-133200526.html",
       "image": null,
-      "linkCheckedAt": "2026-11-12T21:58:46.815Z"
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z"
     },
     {
       "id": 67,
@@ -166070,7 +166272,7 @@
       "publishedAt": "2026-05-13T11:47:11.000Z",
       "url": "https://www.tipranks.com/news/company-announcements/midea-group-raises-hk17-2-billion-via-dual-tranche-zero-coupon-convertible-bonds",
       "image": null,
-      "linkCheckedAt": "2026-11-12T21:58:46.815Z"
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z"
     },
     {
       "id": 39,
@@ -166105,7 +166307,7 @@
       "publishedAt": "2026-05-13T07:00:00.000Z",
       "url": "https://www.johnsoncontrols.com/media-center/news/press-releases/2026/05/13/johnson-controls-expands-its-investment-in-workforce-development",
       "image": "https://www.johnsoncontrols.com/-/media/project/jci-global/johnson-controls/us-region/united-states-johnson-controls/media-center/2026/press-release-assets/jadec-1.png",
-      "linkCheckedAt": "2026-11-12T21:58:46.815Z"
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z"
     },
     {
       "id": 32,
@@ -166139,7 +166341,7 @@
       "publishedAt": "2026-05-13T07:00:00.000Z",
       "url": "https://www.reviewed.com/dishwashers/best-right-now/the-best-dishwashers-that-dry-your-dishes",
       "image": "https://images.reviewed.com/fit-in/1200x0/filters:strip_icc():strip_exif():no_upscale():format(webp):quality(65)/1554486298000/Samsung-DW80K7050US-Glasses__1_.jpg",
-      "linkCheckedAt": "2026-11-12T21:58:46.815Z"
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z"
     },
     {
       "id": 24,
@@ -166174,7 +166376,7 @@
       "publishedAt": "2026-05-12T19:02:00.000Z",
       "url": "https://www.nytimes.com/wirecutter/reviews/the-best-dishwasher/",
       "image": "https://cdn.thewirecutter.com/wp-content/media/2024/12/BEST-DISHWASHER-2048px-0408-2x1-1.jpg?auto=webp&quality=75&crop=1.91:1&width=1200",
-      "linkCheckedAt": "2026-11-12T21:58:46.815Z"
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z"
     },
     {
       "id": 21,
@@ -166214,7 +166416,7 @@
       "publishedAt": "2026-05-12T13:02:00.000Z",
       "url": "https://news.futunn.com/en/post/72951087/midea-group-00300-hk-takeaways-from-2026-investor-day",
       "image": null,
-      "linkCheckedAt": "2026-11-12T21:58:46.815Z"
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z"
     },
     {
       "id": 30,
@@ -166252,7 +166454,7 @@
       "publishedAt": "2026-05-12T12:02:45.000Z",
       "url": "https://www.mexc.com/news/1084148",
       "image": "https://static.mocortech.com/image-host/web/new_og/news_og_en_US.webp",
-      "linkCheckedAt": "2026-11-12T21:58:46.815Z"
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z"
     },
     {
       "id": 12,
@@ -166290,7 +166492,7 @@
       "publishedAt": "2026-05-12T11:36:47.000Z",
       "url": "https://seekingalpha.com/article/4902939-whirlpool-downgrading-because-of-dividend-suspension-margin-compression-and-dilution",
       "image": null,
-      "linkCheckedAt": "2026-11-12T21:58:46.815Z"
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z"
     },
     {
       "id": 44,
@@ -166324,7 +166526,7 @@
       "publishedAt": "2026-05-12T00:17:37.000Z",
       "url": "https://businessfacilities.com/johnson-controls-expands-production-testing-facility-in-denmark/",
       "image": "https://businessfacilities.com/wp-content/uploads/2026/05/johnson_controls_ribbon_cutting_holme_plant_denmark.jpg",
-      "linkCheckedAt": "2026-11-12T21:58:46.815Z"
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z"
     },
     {
       "id": 45,
@@ -166358,7 +166560,7 @@
       "publishedAt": "2026-05-11T22:42:00.000Z",
       "url": "https://www.al.com/news/huntsville/2026/05/ge-appliances-invests-28-million-in-north-alabama-refrigeration-plant.html",
       "image": null,
-      "linkCheckedAt": "2026-11-12T21:58:46.815Z"
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z"
     },
     {
       "id": 57,
@@ -166392,7 +166594,7 @@
       "publishedAt": "2026-05-11T21:36:01.000Z",
       "url": "https://www.johnsoncontrols.com/media-center/news/press-releases/2026/05/11/european-opening-of-new-engineering-production-and-customer-centres-in-denmark",
       "image": "https://www.johnsoncontrols.com/-/media/project/jci-global/johnson-controls/us-region/united-states-johnson-controls/media-center/2026/press-release-assets/newsdenmarkcentres.jpg",
-      "linkCheckedAt": "2026-11-12T21:58:46.815Z"
+      "linkCheckedAt": "2026-12-05T16:43:05.854Z"
     },
     {
       "id": 40,
