@@ -1,7 +1,88 @@
 {
-  "updatedAt": "2026-12-19T08:07:26.809Z",
+  "updatedAt": "2026-12-19T12:07:14.789Z",
   "schemaVersion": "v2",
   "items": [
+    {
+      "id": 11849,
+      "lens": "기술",
+      "grade": "참고",
+      "impact": 2,
+      "factors": {
+        "salesRelevance": 1,
+        "timeUrgency": 2,
+        "marketSize": 3,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [],
+      "tags": [
+        "스마트홈",
+        "IoT기기",
+        "매터",
+        "조명"
+      ],
+      "headline": "이케아, 신규 매터 스마트 조명 드라이버 미국 출시",
+      "summary": "이케아가 새로운 매터(Matter) 스마트 조명 드라이버를 미국 시장에 선보였다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "이케아, 신규 매터 스마트 조명 드라이버 미국 출시"
+        }
+      ],
+      "source": {
+        "name": "Google News - Appliance Tech (Refrigerant/AI/SmartHome)",
+        "url": "https://www.notebookcheck.net/IKEA-brings-new-Matter-smart-lighting-driver-to-the-US.1483603.0.html"
+      },
+      "region": "Global",
+      "publishedAt": "2026-12-19T11:21:00.000Z",
+      "url": "https://www.notebookcheck.net/IKEA-brings-new-Matter-smart-lighting-driver-to-the-US.1483603.0.html",
+      "linkCheckedAt": "2026-12-19T12:05:16.153Z",
+      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/IKEA-Dubbelkisel-driver-for-wireless-control-launch.jpg",
+      "imageChecked": true
+    },
+    {
+      "id": 11841,
+      "lens": "거시",
+      "grade": "참고",
+      "impact": 2.1,
+      "factors": {
+        "salesRelevance": 2,
+        "timeUrgency": 1,
+        "marketSize": 3,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [
+        "월풀"
+      ],
+      "tags": [
+        "주택시장",
+        "주가",
+        "실적",
+        "거시경제"
+      ],
+      "headline": "월풀, 주택시장 침체 뉴스로 저평가 가능성 제기",
+      "summary": "최근 주택시장 침체 뉴스로 인해 월풀(WHR) 주식이 저평가되었을 가능성이 있다는 분석이 제기되었습니다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "최근 주택시장 침체 뉴스가 월풀(WHR) 주식에 영향을 미쳤습니다."
+        },
+        {
+          "type": "content",
+          "text": "시장에서는 월풀 주식이 현재 저평가 상태일 가능성을 제기했습니다."
+        }
+      ],
+      "source": {
+        "name": "Google News - US Home Appliances",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-whr-stock-may-undervalued-111007742.html"
+      },
+      "region": "US",
+      "publishedAt": "2026-12-19T11:10:07.000Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-whr-stock-may-undervalued-111007742.html",
+      "linkCheckedAt": "2026-12-19T12:05:16.153Z",
+      "image": null
+    },
     {
       "id": 11827,
       "lens": "소비자",
@@ -42,6 +123,51 @@
       "url": "https://www.newsis.com/view/NISX20261218_0003914775",
       "linkCheckedAt": "2026-12-19T08:05:01.829Z",
       "image": "https://img1.newsis.com/2026/12/18/NISI20261218_0002323613_web.jpg",
+      "imageChecked": true
+    },
+    {
+      "id": 11855,
+      "lens": "경쟁사",
+      "grade": "주시",
+      "impact": 3,
+      "factors": {
+        "salesRelevance": 3,
+        "timeUrgency": 2,
+        "marketSize": 4,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [
+        "하이센스",
+        "드리미"
+      ],
+      "tags": [
+        "중국가전",
+        "경쟁동향",
+        "하이센스",
+        "드리미"
+      ],
+      "headline": "중국 가전 하이센스·드리미, 몸집 확대 속 재무 부담 가중",
+      "summary": "몸집을 키워온 중국 가전업체 하이센스와 드리미가 재무적 부담 등 잇따른 악재를 겪고 있습니다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "하이센스와 드리미 등 중국 가전업체들이 잇단 악재 직면"
+        },
+        {
+          "type": "content",
+          "text": "몸집 확장에 따른 재무적 부담이 커지고 있는 상황"
+        }
+      ],
+      "source": {
+        "name": "Google News - 한국 가전 산업",
+        "url": "https://www.etnews.com/20261219000026"
+      },
+      "region": "KR",
+      "publishedAt": "2026-12-19T04:51:56.000Z",
+      "url": "https://www.etnews.com/20261219000026",
+      "linkCheckedAt": "2026-12-19T12:05:16.153Z",
+      "image": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.3021adc7e56d49a8bf4abfbace0212c1_P1.png",
       "imageChecked": true
     },
     {
@@ -128,6 +254,97 @@
       "imageChecked": true,
       "imageOriginal": "https://pimg.mk.co.kr/news/cms/202612/19/rcv.YNA.20261219.PAF20261219079701009_R.jpg",
       "thumbFace": true
+    },
+    {
+      "id": 11856,
+      "lens": "경쟁사",
+      "grade": "주시",
+      "impact": 3,
+      "factors": {
+        "salesRelevance": 3,
+        "timeUrgency": 2,
+        "marketSize": 4,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [
+        "Midea"
+      ],
+      "tags": [
+        "신사업",
+        "스마트홈",
+        "투자",
+        "M&A"
+      ],
+      "headline": "중국 메이디, 국부 자본과 10억 위안 스마트홈 펀드 조성",
+      "summary": "중국의 메이디 그룹이 국부 자본과 함께 10억 위안 규모의 스마트홈 산업 펀드에 3억 6000만 위안을 투자할 예정이다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "메이디 그룹이 10억 위안 규모 스마트홈 산업 펀드 참여"
+        },
+        {
+          "type": "content",
+          "text": "해당 펀드에 메이디가 3억 6000만 위안을 직접 투자"
+        },
+        {
+          "type": "content",
+          "text": "국부 자본과 공동으로 스마트홈 생태계 투자 추진"
+        }
+      ],
+      "source": {
+        "name": "Google News - Midea Global",
+        "url": "https://finance.biggo.com/news/d12ccd08-8544-4d1f-b44c-1159fab9419a"
+      },
+      "region": "Global",
+      "publishedAt": "2026-12-19T00:55:00.000Z",
+      "url": "https://finance.biggo.com/news/d12ccd08-8544-4d1f-b44c-1159fab9419a",
+      "linkCheckedAt": "2026-12-19T12:05:16.153Z",
+      "image": "https://img.biggo.com/7wAj1bJcYVjaD7F5X05aGB3c9DI-5tqZvKGoTT-tiAo/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2QxMmNjZDA4LTg1NDQtNGQxZi1iNDRjLTExNTlmYWI5NDE5YV8xNzk3NjQyMTQxX2RlZmF1bHQuanBn.jpg",
+      "imageChecked": true
+    },
+    {
+      "id": 11845,
+      "lens": "정책",
+      "grade": "주요",
+      "impact": 3.6,
+      "factors": {
+        "salesRelevance": 4,
+        "timeUrgency": 2,
+        "marketSize": 5,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [],
+      "tags": [
+        "통상",
+        "관세",
+        "무역흑자",
+        "미국",
+        "투자"
+      ],
+      "headline": "트럼프 지목 대미 무역흑자, 관세 및 대미 투자 영향 주목",
+      "summary": "트럼프 미국 대통령 당선인이 대미 무역흑자국을 겨냥하면서, 향후 관세 부과 및 대미 투자 기조에 미칠 파장에 관심이 집중되고 있습니다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "트럼프 미국 대통령이 대미 무역흑자 문제를 직접 거론함."
+        },
+        {
+          "type": "content",
+          "text": "향후 관세 정책 강화 및 대미 투자 압박에 미칠 영향에 관심."
+        }
+      ],
+      "source": {
+        "name": "Google News - 통상·관세 정책 KR",
+        "url": "https://www.yna.co.kr/amp/view/AKR20261219023900003"
+      },
+      "region": "KR",
+      "publishedAt": "2026-12-19T00:43:37.000Z",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261219023900003",
+      "linkCheckedAt": "2026-12-19T12:05:16.153Z",
+      "image": "https://img0.yna.co.kr/photo/ap/2026/12/19/PAP20261219059601009_P4.jpg",
+      "imageChecked": true
     },
     {
       "id": 11828,
@@ -590,61 +807,6 @@
       "image": null
     },
     {
-      "id": 11789,
-      "lens": "경쟁사",
-      "grade": "참고",
-      "impact": 2.4,
-      "factors": {
-        "salesRelevance": 2,
-        "timeUrgency": 2,
-        "marketSize": 3,
-        "sourceReliability": 3
-      },
-      "products": [],
-      "competitors": [
-        "Midea"
-      ],
-      "tags": [
-        "신사업",
-        "로보틱스",
-        "Midea",
-        "투자"
-      ],
-      "headline": "쿠카, 스털링 하이츠 로봇 공장 신설로 700명 고용 창출 추진",
-      "summary": "Midea 계열사 쿠카가 스털링 하이츠에 대규모 로봇 공장을 설립하고 700개의 신규 일자리를 창출할 계획이다.",
-      "summaryPoints": [
-        {
-          "type": "content",
-          "text": "쿠카, 스털링 하이츠에 대규모 로봇 공장 설립 추진"
-        },
-        {
-          "type": "content",
-          "text": "신규 공장을 통해 700개의 새로운 일자리 창출 계획"
-        }
-      ],
-      "source": {
-        "name": "Google News - Midea Global",
-        "url": "https://hoodline.com/2026/12/kuka-eyes-700-new-jobs-with-big-sterling-heights-robotics-plant/"
-      },
-      "region": "Global",
-      "publishedAt": "2026-12-18T13:21:54.000Z",
-      "url": "https://hoodline.com/2026/12/kuka-eyes-700-new-jobs-with-big-sterling-heights-robotics-plant/",
-      "linkCheckedAt": "2026-12-19T00:08:49.822Z",
-      "image": "https://img.hoodline.com/2026/12/kuka-eyes-700-new-jobs-with-big-sterling-heights-robotics-plant-1.webp",
-      "imageChecked": true,
-      "relatedArticles": [
-        {
-          "id": 11686,
-          "headline": "메이디 계열 쿠카, 스털링하이츠 대규모 확장 및 700명 고용 추진",
-          "url": "https://www.crainsdetroit.com/manufacturing-logistics/an-kuka-big-expansion-20261217/",
-          "source": {
-            "name": "Google News - Midea Global"
-          },
-          "publishedAt": "2026-12-17T18:30:00.000Z"
-        }
-      ]
-    },
-    {
       "id": 11768,
       "lens": "소비자",
       "grade": "주시",
@@ -996,6 +1158,50 @@
       "imageChecked": true
     },
     {
+      "id": 11858,
+      "lens": "정책",
+      "grade": "주시",
+      "impact": 2.9,
+      "factors": {
+        "salesRelevance": 3,
+        "timeUrgency": 2,
+        "marketSize": 3,
+        "sourceReliability": 4
+      },
+      "products": [],
+      "competitors": [
+        "Electrolux"
+      ],
+      "tags": [
+        "정책",
+        "정부규제",
+        "유럽",
+        "고용"
+      ],
+      "headline": "일렉트로룩스 합의 도달… 멜로니 총리 정부 감시 표명",
+      "summary": "일렉트로룩스와 합의가 체결된 가운데, 멜로니 이탈리아 총리가 정부가 합의 사항 이행 여부를 모니터링할 것이라고 밝혔다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "일렉트로룩스 관련 합의 체결 완료"
+        },
+        {
+          "type": "content",
+          "text": "멜로니 총리, 합의 이행 여부 정부 감시 방침 표명"
+        }
+      ],
+      "source": {
+        "name": "Google News - Electrolux",
+        "url": "https://jen.jiji.com/electrolux-agreement-reached-meloni-government-will-monitor-compliance-with-commitments-made/"
+      },
+      "region": "EU",
+      "publishedAt": "2026-12-18T07:40:08.000Z",
+      "url": "https://jen.jiji.com/electrolux-agreement-reached-meloni-government-will-monitor-compliance-with-commitments-made/",
+      "linkCheckedAt": "2026-12-19T12:05:16.153Z",
+      "image": "https://jen.jiji.com/wp-content/uploads/jiji/manual/2026/11/13133706/ogp-1200x630-1.jpg",
+      "imageChecked": true
+    },
+    {
       "id": 11786,
       "lens": "소비자",
       "grade": "참고",
@@ -1049,6 +1255,24 @@
             "name": "Google News - 가구·인테리어 업계 KR"
           },
           "publishedAt": "2026-12-18T02:20:00.000Z"
+        },
+        {
+          "id": 11813,
+          "headline": "에이스침대, 이태리 가구 박스터 신제품 국내 첫 공개",
+          "url": "https://biz.heraldcorp.com/article/10973815",
+          "source": {
+            "name": "Google News - 가구·인테리어 시장·트렌드 KR"
+          },
+          "publishedAt": "2026-12-18T02:10:46.000Z"
+        },
+        {
+          "id": 11852,
+          "headline": "에이스침대, 이탈리아 명품 가구 박스터 신제품 국내 최초 공개",
+          "url": "https://www.asiae.co.kr/realtime/sokbo_viewNew.htm?idxno=2026121810165075810",
+          "source": {
+            "name": "Google News - 가구·인테리어 시장·트렌드 KR"
+          },
+          "publishedAt": "2026-12-18T01:42:18.000Z"
         }
       ]
     },
@@ -1396,43 +1620,6 @@
       "url": "https://www.newspim.com/news/view/20261218000467",
       "linkCheckedAt": "2026-12-18T16:04:43.707Z",
       "image": "https://img.newspim.com/news/2026/12/18/2612181040420480_t1.jpg",
-      "imageChecked": true
-    },
-    {
-      "id": 11813,
-      "lens": "소비자",
-      "grade": "참고",
-      "impact": 1.8,
-      "factors": {
-        "salesRelevance": 1,
-        "timeUrgency": 2,
-        "marketSize": 2,
-        "sourceReliability": 3
-      },
-      "products": [],
-      "competitors": [],
-      "tags": [
-        "가구·인테리어",
-        "홈퍼니싱",
-        "쇼룸"
-      ],
-      "headline": "에이스침대, 이태리 가구 박스터 신제품 국내 첫 공개",
-      "summary": "에이스침대가 이탈리아 프리미엄 가구 브랜드 박스터의 신제품을 국내에 처음으로 공개하며 라인업을 확장했습니다.",
-      "summaryPoints": [
-        {
-          "type": "content",
-          "text": "에이스침대가 이태리 가구 브랜드 박스터의 신제품을 국내 최초 공개함"
-        }
-      ],
-      "source": {
-        "name": "Google News - 가구·인테리어 시장·트렌드 KR",
-        "url": "https://biz.heraldcorp.com/article/10973815"
-      },
-      "region": "KR",
-      "publishedAt": "2026-12-18T02:10:46.000Z",
-      "url": "https://biz.heraldcorp.com/article/10973815",
-      "linkCheckedAt": "2026-12-19T04:05:15.409Z",
-      "image": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20261218.834eea13601b4e408b2bfed57c9ff4f3_P1.jpg",
       "imageChecked": true
     },
     {
@@ -2036,6 +2223,47 @@
       ]
     },
     {
+      "id": 11850,
+      "lens": "경쟁사",
+      "grade": "주시",
+      "impact": 2.8,
+      "factors": {
+        "salesRelevance": 2,
+        "timeUrgency": 3,
+        "marketSize": 3,
+        "sourceReliability": 4
+      },
+      "products": [
+        "청소기"
+      ],
+      "competitors": [
+        "드리미"
+      ],
+      "tags": [
+        "경쟁사",
+        "CES",
+        "청소기"
+      ],
+      "headline": "드리미, 재무 위기 신호 속 CES 2027 불참",
+      "summary": "로봇청소기 경쟁사인 드리미가 재무적 어려움을 겪는 조짐 속에 CES 2027 불참을 선언했다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "드리미가 재무적 어려움의 조짐을 보이며 CES 2027 불참을 결정함"
+        }
+      ],
+      "source": {
+        "name": "Google News - Robot Vacuum & Small Appliance Rivals",
+        "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble"
+      },
+      "region": "Global",
+      "publishedAt": "2026-12-17T23:05:35.000Z",
+      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+      "linkCheckedAt": "2026-12-19T12:05:16.153Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200",
+      "imageChecked": true
+    },
+    {
       "id": 11699,
       "lens": "경쟁사",
       "grade": "주시",
@@ -2289,6 +2517,60 @@
       "imageChecked": true
     },
     {
+      "id": 11843,
+      "lens": "경쟁사",
+      "grade": "주시",
+      "impact": 2.5,
+      "factors": {
+        "salesRelevance": 2,
+        "timeUrgency": 2,
+        "marketSize": 3,
+        "sourceReliability": 4
+      },
+      "products": [],
+      "competitors": [
+        "Midea"
+      ],
+      "tags": [
+        "로보틱스",
+        "투자",
+        "고용",
+        "신사업"
+      ],
+      "headline": "로보틱스 기업 쿠카, 스털링하이츠 대규모 확장 및 700명 고용 추진",
+      "summary": "로보틱스 기업 쿠카가 스털링하이츠 지역에서 대규모 확장과 함께 700개의 일자리를 창출할 계획을 추진 중이다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "로보틱스 기업 쿠카가 스털링하이츠에서 대규모 확장을 추진한다."
+        },
+        {
+          "type": "content",
+          "text": "이번 확장을 통해 700개의 신규 일자리가 창출될 예정이다."
+        }
+      ],
+      "source": {
+        "name": "Google News - Midea Global",
+        "url": "https://www.crainsdetroit.com/manufacturing-logistics/an-kuka-big-expansion-20261217/"
+      },
+      "region": "Global",
+      "publishedAt": "2026-12-17T18:30:00.000Z",
+      "url": "https://www.crainsdetroit.com/manufacturing-logistics/an-kuka-big-expansion-20261217/",
+      "linkCheckedAt": "2026-12-19T12:05:16.153Z",
+      "image": null,
+      "relatedArticles": [
+        {
+          "id": 11789,
+          "headline": "쿠카, 스털링 하이츠 로봇 공장 신설로 700명 고용 창출 추진",
+          "url": "https://hoodline.com/2026/12/kuka-eyes-700-new-jobs-with-big-sterling-heights-robotics-plant/",
+          "source": {
+            "name": "Google News - Midea Global"
+          },
+          "publishedAt": "2026-12-18T13:21:54.000Z"
+        }
+      ]
+    },
+    {
       "id": 11713,
       "lens": "소비자",
       "grade": "주시",
@@ -2456,6 +2738,50 @@
       "url": "https://www.whitecase.com/insight-alert/ustr-finds-mexicos-manufacturing-policies-actionable-under-section-301-defers",
       "linkCheckedAt": "2026-12-18T08:05:48.116Z",
       "image": null
+    },
+    {
+      "id": 11853,
+      "lens": "기술",
+      "grade": "주시",
+      "impact": 3,
+      "factors": {
+        "salesRelevance": 3,
+        "timeUrgency": 2,
+        "marketSize": 4,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [
+        "LG전자"
+      ],
+      "tags": [
+        "스마트홈",
+        "협력",
+        "IoT기기",
+        "LG전자"
+      ],
+      "headline": "LG전자 류재철, 애플과 스마트홈 기기 공동 개발 추진",
+      "summary": "LG전자가 애플과의 협력을 통해 스마트홈 기기 공동 개발을 추진한다고 밝힘에 따라 양사 간 생태계 연동 확대가 기대된다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "LG전자 류재철 사장이 애플과 스마트홈 기기 공동 개발 추진 계획을 밝힘"
+        },
+        {
+          "type": "content",
+          "text": "양사 간 생태계 협력을 통해 스마트홈 기기 연동성 강화 예상"
+        }
+      ],
+      "source": {
+        "name": "Google News - 스마트홈·IoT 생태계 KR",
+        "url": "https://www.etoday.co.kr/news/section/newsview_photo.php?idxno=2643161&seq=1"
+      },
+      "region": "KR",
+      "publishedAt": "2026-12-17T11:53:13.000Z",
+      "url": "https://www.etoday.co.kr/news/section/newsview_photo.php?idxno=2643161&seq=1",
+      "linkCheckedAt": "2026-12-19T12:05:16.153Z",
+      "image": "https://img.etoday.co.kr/pto_db/2026/08/20260831091708_2380642_1199_815.jpg",
+      "imageChecked": true
     },
     {
       "id": 11668,
@@ -2959,6 +3285,15 @@
             "name": "Google News - 캐리어/오텍캐리어 KR"
           },
           "publishedAt": "2026-12-17T00:36:33.000Z"
+        },
+        {
+          "id": 11854,
+          "headline": "오텍캐리어, 국내 데이터센터 5곳 냉각설비 수주",
+          "url": "https://www.newstap.co.kr/news/articleView.html?idxno=340344",
+          "source": {
+            "name": "Google News - 캐리어/오텍캐리어 KR"
+          },
+          "publishedAt": "2026-12-17T00:48:23.000Z"
         }
       ]
     },
@@ -3856,6 +4191,15 @@
             "name": "Google News - HVAC Majors"
           },
           "publishedAt": "2026-12-15T13:49:50.000Z"
+        },
+        {
+          "id": 11857,
+          "headline": "트레인 테크놀로지스, 켄 보울스와 패트릭 케네디 이사 선임",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trane-technologies-appoints-ken-bowles-113100060.html",
+          "source": {
+            "name": "Google News - HVAC Majors"
+          },
+          "publishedAt": "2026-12-16T11:31:00.000Z"
         }
       ]
     },
@@ -16119,43 +16463,6 @@
       "imageChecked": true
     },
     {
-      "id": 10946,
-      "lens": "소비자",
-      "grade": "참고",
-      "impact": 2.4,
-      "factors": {
-        "salesRelevance": 2,
-        "timeUrgency": 3,
-        "marketSize": 2,
-        "sourceReliability": 3
-      },
-      "products": [],
-      "competitors": [],
-      "tags": [
-        "계절가전",
-        "가습기",
-        "온열매트",
-        "생활가전"
-      ],
-      "headline": "쿠쿠, 가습기·온열 매트로 겨울철 생활가전 수요 공략",
-      "summary": "쿠쿠가 겨울철 계절 가전인 가습기와 온열 매트를 통해 가전 수요 선점에 나섰다.",
-      "summaryPoints": [
-        {
-          "type": "content",
-          "text": "쿠쿠가 가습기와 온열 매트를 앞세워 겨울철 생활가전 수요 공략에 나섰다."
-        }
-      ],
-      "source": {
-        "name": "Google News - 가전 소비·유통 KR",
-        "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733932"
-      },
-      "region": "KR",
-      "publishedAt": "2026-12-04T02:06:20.000Z",
-      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733932",
-      "linkCheckedAt": "2026-12-04T10:04:15.770Z",
-      "image": null
-    },
-    {
       "id": 10948,
       "lens": "소비자",
       "grade": "참고",
@@ -16193,7 +16500,7 @@
       "region": "KR",
       "publishedAt": "2026-12-04T01:47:04.000Z",
       "url": "https://www.etnews.com/20261204000116",
-      "linkCheckedAt": "2026-12-04T10:04:15.770Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": null,
       "relatedArticles": [
         {
@@ -16335,7 +16642,7 @@
       "region": "US",
       "publishedAt": "2026-12-03T23:12:34.000Z",
       "url": "https://www.agbull.com/mexico-seeks-u-s-tariff-relief-by-g20-as-sheinbaum-draws-a-line-on-energy/",
-      "linkCheckedAt": "2026-12-04T10:04:15.770Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://www.agbull.com/wp-content/uploads/2026/12/mexico-seeks-u-s-tariff-relief-by-g20-as-sheinbaum-thumbnail.png",
       "imageChecked": true
     },
@@ -16376,7 +16683,7 @@
       "region": "Global",
       "publishedAt": "2026-12-03T16:52:11.000Z",
       "url": "https://www.timesunion.com/business/article/us-unemployment-claims-tumble-181-000-lowest-22562304.php",
-      "linkCheckedAt": "2026-12-04T10:04:15.770Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": null
     },
     {
@@ -16502,7 +16809,7 @@
       "region": "Global",
       "publishedAt": "2026-12-03T15:13:00.000Z",
       "url": "https://uk.finance.yahoo.com/news/residential-dehumidifiers-global-strategic-business-151300715.html",
-      "linkCheckedAt": "2026-12-04T10:04:15.770Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": null
     },
     {
@@ -16841,7 +17148,7 @@
       "region": "EU",
       "publishedAt": "2026-12-03T05:40:06.000Z",
       "url": "https://en.antaranews.com/amp/news/447019/hisense-makes-everyday-laundry-simpler-with-smarter-care",
-      "linkCheckedAt": "2026-12-04T10:04:15.770Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://cdn.antaranews.com/cache/1200x800/2026/12/03/hisense.jpg",
       "imageChecked": true
     },
@@ -34743,7 +35050,7 @@
       "region": "KR",
       "publishedAt": "2026-11-12T00:52:18.000Z",
       "url": "https://www.newsis.com/view/NISX20261112_0003865034",
-      "linkCheckedAt": "2026-12-04T20:09:22.577Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://img1.newsis.com/2026/08/10/NISI20260810_0002208343_web.jpg",
       "imageChecked": true
     },
@@ -34789,7 +35096,7 @@
       "region": "KR",
       "publishedAt": "2026-11-11T23:45:00.000Z",
       "url": "https://www.thepowernews.co.kr/view.php?ud=202611111548105788de3f0aa1be_7",
-      "linkCheckedAt": "2026-12-04T20:09:22.577Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "assets/img/topics/policy.svg",
       "imageChecked": true,
       "imageOriginal": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261111154943006020de3f0aa1be2208661207.jpg&nmt=7",
@@ -34834,7 +35141,7 @@
       "region": "US",
       "publishedAt": "2026-11-11T22:05:42.000Z",
       "url": "https://www.reuters.com/world/china/mexico-says-crackdown-asian-steel-shipments-is-paying-off-us-tariff-talks-2026-11-11/",
-      "linkCheckedAt": "2026-12-04T20:09:22.577Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": null,
       "relatedArticles": [
         {
@@ -34885,7 +35192,7 @@
       "region": "US",
       "publishedAt": "2026-11-11T18:05:00.000Z",
       "url": "https://finance.biggo.com/news/99016282-b735-4afd-9b3d-24db8b24435b",
-      "linkCheckedAt": "2026-12-04T20:09:22.577Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://img.biggo.com/-Rb1ac5rh0TUxsD0GW0XOgjBrHxZEP2U_SiLkqDa2vw/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExLzk5MDE2MjgyLWI3MzUtNGFmZC05YjNkLTI0ZGI4YjI0NDM1Yl8xNzk0NDIwNzQ4X2RlZmF1bHQuanBn.jpg",
       "imageChecked": true
     },
@@ -35096,7 +35403,7 @@
       "region": "KR",
       "publishedAt": "2026-11-11T14:37:00.000Z",
       "url": "https://kr.investing.com/news/stock-market-news/article-2169999",
-      "linkCheckedAt": "2026-12-04T20:09:22.577Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": null
     },
     {
@@ -35431,7 +35738,7 @@
       "region": "KR",
       "publishedAt": "2026-11-11T07:32:38.000Z",
       "url": "https://www.greened.kr/news/articleView.html?idxno=354310",
-      "linkCheckedAt": "2026-12-04T20:09:22.577Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://cdn.greened.kr/news/thumbnail/202611/354310_406504_947_v150.jpg",
       "imageChecked": true
     },
@@ -35636,7 +35943,7 @@
       "region": "Global",
       "publishedAt": "2026-11-11T07:02:01.000Z",
       "url": "https://homekitnews.com/2026/11/11/yeelights-ambient-smart-lamp-s2-offers-matter-over-thread-portable-lighting/",
-      "linkCheckedAt": "2026-12-04T20:09:22.577Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://homekitnews.com/wp-content/uploads/2026/11/Yeelight-smart-ambient-light-S2-mt-th-nw-fi.jpg",
       "imageChecked": true
     },
@@ -35815,7 +36122,7 @@
       "region": "KR",
       "publishedAt": "2026-11-11T02:22:00.000Z",
       "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/11/2026111100137.html",
-      "linkCheckedAt": "2026-12-04T20:09:22.577Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://image.newdaily.co.kr/site/data/img/2026/11/11/2026111100137_0.jpg?u=20261111112646?u=20261111112646",
       "imageChecked": true
     },
@@ -36668,7 +36975,7 @@
       "region": "EU",
       "publishedAt": "2026-11-10T11:34:10.000Z",
       "url": "https://themachinemaker.com/news/bosch-plans-corporate-restructuring-to-give-business-units-greater-autonomy/",
-      "linkCheckedAt": "2026-12-04T20:09:22.577Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://themachinemaker.com/wp-content/uploads/2026/11/Bosch-Group.jpg",
       "imageChecked": true
     },
@@ -36749,7 +37056,7 @@
       "region": "US",
       "publishedAt": "2026-11-10T08:50:29.000Z",
       "url": "https://indiantelevision.com/mam/whirlpool-india-q2-revenue-rises-13-7-per-cent-as-profit-declines-40-per-cent/",
-      "linkCheckedAt": "2026-12-04T20:09:22.577Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://indiantelevision.com/wp-content/uploads/2026/11/Whirlpool-1000x600.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -37166,7 +37473,7 @@
       "region": "KR",
       "publishedAt": "2026-11-10T04:43:00.000Z",
       "url": "https://www.asiatime.co.kr/article/20261110500253",
-      "linkCheckedAt": "2026-12-04T20:09:22.577Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://csossihettpx2597658.cdn.gov-ntruss.com/data2/content/image/2026/11/10/.cache/512/20261110500252.jpg",
       "imageChecked": true
     },
@@ -49345,7 +49652,7 @@
       "region": "KR",
       "publishedAt": "2026-10-28T23:49:26.000Z",
       "url": "https://zdnet.co.kr/view/?no=20261029084800",
-      "linkCheckedAt": "2026-12-04T20:09:22.577Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://image.zdnet.co.kr/2025/08/22/62f27e5f1c637fe1884e65f44cc8181b.jpg",
       "imageChecked": true
     },
@@ -49769,7 +50076,7 @@
       "region": "US",
       "publishedAt": "2026-10-28T16:03:56.000Z",
       "url": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-apos-price-hikes-offset-160356495.html",
-      "linkCheckedAt": "2026-12-04T20:09:22.577Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": null
     },
     {
@@ -52601,7 +52908,7 @@
       "region": "KR",
       "publishedAt": "2026-10-26T22:18:12.000Z",
       "url": "https://www.news1.kr/industry/sb-founded/6331920",
-      "linkCheckedAt": "2026-12-04T20:09:22.577Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": null
     },
     {
@@ -56526,7 +56833,7 @@
       "region": "EU",
       "publishedAt": "2026-10-23T10:30:11.000Z",
       "url": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/bosch-home-appliances-unveils-kitchen-up-campaign-with-vikrant-massey/135142502",
-      "linkCheckedAt": "2026-12-04T20:09:22.577Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "assets/img/topics/retail.svg",
       "imageChecked": true,
       "imageOriginal": "https://etimg.etb2bimg.com/thumb/msid-135142502,imgsize-60304,width-1200,height=627,overlay-etbrandequity,resizemode-75/research/advertising/bosch-home-appliances-unveils-kitchen-up-campaign-with-vikrant-massey.jpg",
@@ -62855,7 +63162,7 @@
       "region": "KR",
       "publishedAt": "2026-10-18T21:00:00.000Z",
       "url": "https://www.etnews.com/20261016000181",
-      "linkCheckedAt": "2026-12-04T20:09:22.577Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://img.etnews.com/news/article/2026/10/16/news-p.v1.20261016.a0d6f28e2a60459eb29ad052423f9289_P1.png",
       "imageChecked": true
     },
@@ -62899,7 +63206,7 @@
       "region": "Global",
       "publishedAt": "2026-10-18T19:06:12.000Z",
       "url": "https://m.economictimes.com/industry/cons-products/electronics/haier-india-to-invest-7000-crore-in-new-facility-in-andhra/articleshow/135034585.cms",
-      "linkCheckedAt": "2026-12-04T20:09:22.577Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://img.etimg.com/thumb/msid-135034619,width-1200,height-900,imgsize-34634,overlay-economictimes/articleshow.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -63093,7 +63400,7 @@
       "region": "US",
       "publishedAt": "2026-10-18T11:00:00.000Z",
       "url": "https://www.autonews.com/retail/marketing/an-intersection-midterms-1018/",
-      "linkCheckedAt": "2026-12-04T20:09:22.577Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": null
     },
     {
@@ -113779,7 +114086,7 @@
       },
       "publishedAt": "2026-08-25T22:21:27.000Z",
       "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000059594",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://cdn.jnilbo.com/news/photo/202608/90000059594_576802_1714.png",
       "imageChecked": true
     },
@@ -113825,7 +114132,7 @@
       },
       "publishedAt": "2026-08-25T22:00:00.000Z",
       "url": "https://it.chosun.com/news/articleView.html?idxno=2023092168793",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://cdn.it.chosun.com/news/thumbnail/202608/2023092168793_450907_1534_v150.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -114056,7 +114363,7 @@
       },
       "publishedAt": "2026-08-25T20:25:00.000Z",
       "url": "https://www.kbmaeil.com/article/20260826500003",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "assets/img/topics/policy.svg",
       "imageChecked": true,
       "imageOriginal": "https://umq1gm7a8386.edge.naverncp.com/data2/content/image/2026/08/26/.cache/512/20260826500001.jpg",
@@ -114145,7 +114452,7 @@
       },
       "publishedAt": "2026-08-25T17:34:31.000Z",
       "url": "https://www.phcppros.com/articles/23983-trane-technologies-introduces-first-data-center-thermal-management-kits-in-autodesk-revit-and-autodesk-forma",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://www.phcppros.com/ext/resources/2026/08/25/Trane-Technologies-Introduces-First-Data-Center-Thermal-Management-Kits-in-Autodesk-Revit-and-Autodesk-Forma.webp?height=635&t=1787676230&width=1200",
       "imageChecked": true
     },
@@ -117642,7 +117949,7 @@
       },
       "publishedAt": "2026-08-22T00:00:02.000Z",
       "url": "http://www.inews24.com/view/1997155",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://image.inews24.com/v1/cf473ffd9d91d8.jpg",
       "imageChecked": true
     },
@@ -120551,7 +120858,7 @@
       },
       "publishedAt": "2026-08-18T04:12:29.000Z",
       "url": "https://www.koreaherald.com/article/10844053",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://wimg.heraldcorp.com/news/cms/2026/08/18/news-p.v1.20260818.055dcd884d104656a669dd99294619b0_T1.jpg",
       "imageChecked": true
     },
@@ -120596,7 +120903,7 @@
       },
       "publishedAt": "2026-08-18T03:16:00.000Z",
       "url": "https://kr.investing.com/news/stock-market-news/article-2065190",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": null
     },
     {
@@ -122728,7 +123035,7 @@
       },
       "publishedAt": "2026-08-14T06:06:38.000Z",
       "url": "https://www.businesspost.co.kr/BP?command=article_view&num=444808",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": null
     },
     {
@@ -122808,7 +123115,7 @@
       },
       "publishedAt": "2026-08-14T05:07:00.000Z",
       "url": "https://m.tf.co.kr/amp/economy/2354305.htm",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": null,
       "relatedArticles": [
         {
@@ -122859,7 +123166,7 @@
       },
       "publishedAt": "2026-08-14T02:26:43.000Z",
       "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20260814_0003749123",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "assets/img/topics/policy.svg",
       "imageChecked": true,
       "imageOriginal": "https://img1.newsis.com/2026/08/10/NISI20260810_0002208261_web.jpg",
@@ -122914,7 +123221,7 @@
       },
       "publishedAt": "2026-08-14T02:19:38.000Z",
       "url": "https://mbiz.heraldcorp.com/article/10841442",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://wimg.heraldcorp.com/news/cms/2026/08/14/news-p.v1.20260814.8439b1ed9cf14c9b828802a3d94108b7_T1.png",
       "imageChecked": true,
       "relatedArticles": [
@@ -123035,7 +123342,7 @@
       },
       "publishedAt": "2026-08-14T01:51:00.000Z",
       "url": "https://news.nate.com/view/20260814n11469",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://thumbnews.nateimg.co.kr/view610///news.nateimg.co.kr/orgImg/hk/2026/08/14/01.45337298.1.jpg",
       "imageChecked": true
     },
@@ -124480,7 +124787,7 @@
       },
       "publishedAt": "2026-08-13T09:29:17.000Z",
       "url": "https://www.moomoo.com/news/post/74628119/midea-group-00300-repurchased-820400-a-shares-for-rmb-69",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": null,
       "relatedArticles": [
         {
@@ -126439,7 +126746,7 @@
       },
       "publishedAt": "2026-08-11T15:01:03.000Z",
       "url": "http://www.ulsanilbo.co.kr/news/articleView.html?idxno=117480",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": null
     },
     {
@@ -126526,7 +126833,7 @@
       },
       "publishedAt": "2026-08-11T14:12:04.000Z",
       "url": "https://pulse2.com/whirlpool-5-1-billion-recapitalization-addresses-2026-and-2027-maturities-as-dividend-is-suspended/",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://cdn.pulse2.com/cdn/2020/02/Whirlpool.jpg",
       "imageChecked": true
     },
@@ -126647,7 +126954,7 @@
       },
       "publishedAt": "2026-08-11T10:02:09.000Z",
       "url": "https://www.thelec.net/news/articleView.html?idxno=12949",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://cdn.thelec.net/news/photo/202608/12949_13059_232.jpg",
       "imageChecked": true
     },
@@ -129716,7 +130023,7 @@
       },
       "publishedAt": "2026-08-08T06:05:00.000Z",
       "url": "https://finance.biggo.com/news/30a6f230-8ef6-4b40-b2bc-8b79923cf755",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://img.biggo.com/ZD8L3ZIj_yYFfmAddTCwJlMcmR9ywz5ZOjzLeLqnHOc/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTA4LzMwYTZmMjMwLThlZjYtNGI0MC1iMmJjLThiNzk5MjNjZjc1NV8xNzg2MTY5NDY1X2RlZmF1bHQuanBn.jpg",
       "imageChecked": true
     },
@@ -145482,7 +145789,7 @@
       },
       "publishedAt": "2026-07-26T17:00:00.000Z",
       "url": "https://clarksvillenow.com/local/made-here-in-clarksville-trane-helps-keep-businesses-comfortable-around-world-video/",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "https://clarksvillenow.com/wp-content/blogs.dir/43/files/2026/07/Trane-07-2026-pipe-pull.jpg",
       "imageChecked": true
     },
@@ -145749,7 +146056,7 @@
       },
       "publishedAt": "2026-07-26T15:00:00.000Z",
       "url": "https://www.fntimes.com/html/view.php?ud=202607242152314370dd55077bc2_18",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "assets/img/topics/news.svg",
       "imageChecked": true,
       "imageOriginal": "https://cfnimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20260724215305012630dd55077bc212411124362.jpg&nmt=18",
@@ -145837,7 +146144,7 @@
       },
       "publishedAt": "2026-07-26T12:31:21.000Z",
       "url": "https://www.munhwa.com/article/11605080",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z",
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z",
       "image": "assets/img/topics/aircon.svg",
       "imageChecked": true,
       "imageOriginal": "https://wimg.munhwa.com/news/cms/2026/07/26/news-p.v1.20260725.939af4f7a0a748519ecc01dff76a23ac_R.jpg",
@@ -180844,7 +181151,7 @@
       "publishedAt": "2026-05-19T16:38:34.000Z",
       "url": "https://simplywall.st/stocks/us/consumer-durables/nyse-whr/whirlpool/news/should-whirlpools-dividend-suspension-losses-and-probes-requ/amp",
       "image": "https://images.simplywall.st/asset/industry/4114000-choice2-main-header/1585186648126",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z"
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z"
     },
     {
       "id": 92,
@@ -180877,7 +181184,7 @@
       "publishedAt": "2026-05-19T12:11:53.000Z",
       "url": "https://www.openpr.com/news/4518724/worldwide-trends-review-the-accelerating-development-of",
       "image": "https://cdn.open-pr.com/L/5/L519779524_g.jpg",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z"
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z"
     },
     {
       "id": 90,
@@ -180917,7 +181224,7 @@
       "publishedAt": "2026-05-19T10:36:56.000Z",
       "url": "https://zdnet.co.kr/view/?no=20260519160346",
       "image": "https://image.zdnet.co.kr/2026/05/19/744a2db4d9874af3fc99ee90a02feb4b.jpg",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z"
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z"
     },
     {
       "id": 104,
@@ -180955,7 +181262,7 @@
       "publishedAt": "2026-05-19T10:14:45.000Z",
       "url": "https://www.globenewswire.com/news-release/2026/05/19/3297259/0/en/electric-household-appliances-market-report-2026-global-revenue-reached-613-7-billion-in-2025-and-is-projected-to-grow-to-1-25-trillion-by-2035.html",
       "image": "https://ml.globenewswire.com/Resource/Download/9f02e117-4bd9-4d14-8ad2-d9e3152ab4be",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z"
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z"
     },
     {
       "id": 89,
@@ -180987,7 +181294,7 @@
       "publishedAt": "2026-05-19T08:54:21.000Z",
       "url": "https://www.openpr.com/news/4518174/segment-overview-and-principal-growth-areas-in-the-smart-cooktop",
       "image": "https://cdn.open-pr.com/L/5/L519795014_g.jpg",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z"
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z"
     },
     {
       "id": 87,
@@ -181020,7 +181327,7 @@
       "publishedAt": "2026-05-19T08:34:32.000Z",
       "url": "https://www.moodyonthemarket.com/whirlpool-to-sell-corporate-aircraft-cut-roles-tied-to-benton-harbor-travel-center/",
       "image": null,
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z"
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z"
     },
     {
       "id": 86,
@@ -181055,7 +181362,7 @@
       "publishedAt": "2026-05-19T06:14:52.000Z",
       "url": "https://dealsite.co.kr/articles/162125",
       "image": "https://dtd31o1ybbmk8.cloudfront.net/photos/4584593a86972877f3c1626b79a9cc47/thumb.jpg",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z"
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z"
     },
     {
       "id": 85,
@@ -181090,7 +181397,7 @@
       "publishedAt": "2026-05-19T03:36:05.000Z",
       "url": "https://www.hvacrj.co.kr/news/articleView.html?idxno=30962",
       "image": "https://cdn.hvacrj.co.kr/news/photo/202605/30962_33282_3510.png",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z"
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z"
     },
     {
       "id": 83,
@@ -181123,7 +181430,7 @@
       "publishedAt": "2026-05-18T23:17:28.000Z",
       "url": "https://www.ddaily.co.kr/page/view/2026051908145551417",
       "image": "https://www.ddaily.co.kr/photos/2026/05/19/2026051908143969931_l.jpg",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z"
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z"
     },
     {
       "id": 82,
@@ -181156,7 +181463,7 @@
       "publishedAt": "2026-05-18T21:00:00.000Z",
       "url": "https://www.etnews.com/20260519000001",
       "image": "https://img.etnews.com/news/article/2026/04/23/news-p.v1.20260423.57cceef0b806410c81ac3199e136b653_P1.jpg",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z"
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z"
     },
     {
       "id": 74,
@@ -181191,7 +181498,7 @@
       "publishedAt": "2026-05-18T19:07:30.000Z",
       "url": "https://corridorbusiness.com/ieda-board-approves-9-8-million-in-tax-credits-for-sub-zero-expansion-in-cedar-rapids/",
       "image": null,
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z"
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z"
     },
     {
       "id": 76,
@@ -181232,7 +181539,7 @@
       "publishedAt": "2026-05-18T17:03:33.000Z",
       "url": "https://www.modernluxury.com/lg-signature-redefining-the-connected-home/",
       "image": null,
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z"
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z"
     },
     {
       "id": 75,
@@ -181264,7 +181571,7 @@
       "publishedAt": "2026-05-18T16:05:47.000Z",
       "url": "https://www.aol.com/articles/housing-stocks-depression-mode-whirlpool-162126000.html",
       "image": "https://s.yimg.com/cv/apiv2/aolfp/images/og-image.png",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z"
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z"
     },
     {
       "id": 62,
@@ -181298,7 +181605,7 @@
       "publishedAt": "2026-05-18T10:00:00.000Z",
       "url": "https://www.adweek.com/creativity/marketers-adobe-whirlpool-mentorship-effie-lions-voices-of-the-future/",
       "image": null,
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z"
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z"
     },
     {
       "id": 61,
@@ -181333,7 +181640,7 @@
       "publishedAt": "2026-05-18T07:00:00.000Z",
       "url": "https://www.etnews.com/20260518000166",
       "image": "https://img.etnews.com/news/article/2026/05/18/news-p.v1.20260518.92f09d4e0d1143f7ab30f87ca99381dd_P1.png",
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z"
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z"
     },
     {
       "id": 63,
@@ -181366,7 +181673,7 @@
       "publishedAt": "2026-05-18T05:26:04.000Z",
       "url": "https://www.msn.com/en-us/money/companies/whirlpool-forecasts-3-350-2026-ongoing-eps-and-pauses-dividend-starting-q2-amid-north-america-reset/ar-AA22DNNO",
       "image": null,
-      "linkCheckedAt": "2026-12-04T10:03:33.905Z"
+      "linkCheckedAt": "2026-12-19T12:04:19.159Z"
     },
     {
       "id": 58,
