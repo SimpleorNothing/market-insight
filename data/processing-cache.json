@@ -1,7 +1,103 @@
 {
   "schemaVersion": "v1",
-  "updatedAt": "2026-12-19T04:07:20.856Z",
+  "updatedAt": "2026-12-19T08:07:25.938Z",
   "entries": {
+    "3ad199e23eca": {
+      "headline": "‘방송 중단 선언’ 백종원, 미국서 포착…LA 푸드트럭서 피자 장사 근황",
+      "contentHash": "044faa8ebcdb39a0",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-19T08:06:49.721Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "8e2f4398022a": {
+      "headline": "My Dreame vacuum mop saves me 3 hours per week, and it's 20% off right now - The Asheville Citizen Times",
+      "contentHash": "e01190fa65e60a63",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-19T08:06:44.108Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "92bf2c8b0183": {
+      "headline": "What Happens If You Delete The App That Controls Your Smart Home Devices? - BGR",
+      "contentHash": "988b6ef8157f3b4c",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-19T08:06:41.576Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "8bcbf47f88ff": {
+      "headline": "USMCA 2026 Review and Beyond: How Tariffs and Rules of Origin Are Reshaping North American Supply Chains - Foley & Lardner LLP",
+      "contentHash": "5742276e7574c536",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-19T08:06:40.376Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "f06006f6b2fa": {
+      "headline": "아우디, 멕시코 공장 전기차 생산라인 전환…최대 10억 달러 투자 전망 - 국제통상신문",
+      "contentHash": "a3b9370fe979120b",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-19T08:06:36.252Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "08159944e914": {
+      "headline": "Whirlpool names interim controller, launches outside search - News/Talk/Sports 94.9 WSJM",
+      "contentHash": "ee61fdff6df8a7e3",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-19T08:06:29.396Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "bcd39cf398ea": {
+      "headline": "삼성전자, 1년 만에 연간 D램 매출 1위 탈환 - 디일렉",
+      "contentHash": "83dea3f9be0a7848",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-19T08:06:28.408Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "ecdc8ae50023": {
+      "headline": "귀갓길 아시안 이어 노숙인까지…美 뉴욕 청소년 강력범죄에 '충격'",
+      "contentHash": "923c9164ec53510d",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-19T08:06:25.838Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "b92e947ab54e": {
+      "headline": "“부부라도 싫으면 거부할 수 있다”…‘성관계 의무’ 없앤 법 통과한 이 나라",
+      "contentHash": "4023d880e528f1b6",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-19T08:06:24.673Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "5365229c2c47": {
+      "headline": "도심 대신 ‘이케아 매장 34바퀴’ 풀코스 마라톤…런던서 첫 개최 - 한겨레",
+      "contentHash": "daa8bcab237f8b88",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-19T08:06:20.616Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "efd0070031f3": {
+      "headline": "히터부터 욕실환풍기까지…롯데하이마트, 난방가전 특가 판매 - 헤럴드경제",
+      "contentHash": "0bc87f31b33f0556",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-19T08:06:11.680Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "d3701ab460f4": {
+      "headline": "“그 누구의 생명도 희생돼선 안 돼”…BTS, 뉴욕 지하철서 숨진 중국인 셰프 추모",
+      "contentHash": "163764583ac27435",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-19T08:05:01.803Z",
+      "status": "prefilter",
+      "reason": "BTS|그래미|아이돌|연예인|concert|celebrity"
+    },
     "799f19233bfb": {
       "headline": "이 대통령 \"멕시코, 한국 화장품 관세면제 검토 빠른 공식화 감사\" - MBC 뉴스",
       "contentHash": "ee647d5981df38d8",
@@ -11081,5 +11177,5 @@
       "reason": "징역|구속|살인|폭행|절도|성폭행|crime|sentenced to prison"
     }
   },
-  "nextClassificationSource": "Google News - US Trade Policy"
+  "nextClassificationSource": "전자신문"
 }
