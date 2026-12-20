@@ -1,7 +1,87 @@
 {
   "schemaVersion": "v1",
-  "updatedAt": "2026-12-20T00:11:26.625Z",
+  "updatedAt": "2026-12-20T04:07:14.408Z",
   "entries": {
+    "cd4219bf4193": {
+      "headline": "CDC director announces some laid-off employees are returning to agency - KSAT",
+      "contentHash": "92db228c61968fc5",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-20T04:06:07.251Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "0cf8edb9bc6e": {
+      "headline": "멕시코에서 갑자기 한국화장품 '불티'…\"관세 인하 기대\" 들뜬 기업들 - 머니투데이",
+      "contentHash": "a1e4f7b0625bc2f4",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-20T04:06:03.277Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "a13a78b97069": {
+      "headline": "Haier Smart Home (600690 CH) — Earnings Calls, Decks & Events - Smartkarma",
+      "contentHash": "097ff02bf3135379",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-20T04:06:02.143Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "99aecba8c5f1": {
+      "headline": "LG전자, 990g '그램 프로' 공개…16형 중 국내 최초 1kg 미만 - 매일경제 마켓",
+      "contentHash": "2ac535f9df3176f6",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-20T04:05:55.138Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "84efd36f84e5": {
+      "headline": "실패작 '사이버트럭' 전화위복?…'중고가 역주행' 귀한 몸 됐다",
+      "contentHash": "1d47a0dc1f689579",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-20T04:05:52.589Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "e4a49af840a2": {
+      "headline": "현대건설, 파푸아뉴기니서 LNG 프로젝트 수주…계약액 약 1조원",
+      "contentHash": "cccf76bf18e59276",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-20T04:05:51.478Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "588556f26889": {
+      "headline": "[해외 크리에이티브] 이케아 매장에서 42.2km를 달렸다 - 매드타임스",
+      "contentHash": "e1b39068794335a5",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-20T04:05:47.569Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "62c4965a18f7": {
+      "headline": "TCL, CES 2027에서 '일상 속 AI' 선보이며 디스플레이 혁신과 지능형 생태계의 진화로 AI의 지평 확장 - 일간제주",
+      "contentHash": "3302b58e67435fc7",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-20T04:05:46.540Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "518e0487dc30": {
+      "headline": "지인 장례 조문 갔다가 유족 성폭행 시도…징역형 집행유예",
+      "contentHash": "92133f331c70ca04",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-20T04:04:53.035Z",
+      "status": "prefilter",
+      "reason": "부고|별세|장례|obituary|funeral"
+    },
+    "57effef2e843": {
+      "headline": "올림픽파크포레온 호가 8억 ‘뚝’…조정 본격화?",
+      "contentHash": "c55619da9d6aaaa1",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-20T04:04:53.034Z",
+      "status": "prefilter",
+      "reason": "프로야구|프로축구|배구|농구|챔피언십|올림픽|football club|high school.*(?:football|volleyball|basketball)"
+    },
     "fe95c4f7146d": {
       "headline": "Bullish block trade of MIDEA GROUP(00300) 85.9K shares at $101.8, $8.745M turnover - AAstocks",
       "contentHash": "7cca739e1d2cbbc9",
@@ -607,14 +687,6 @@
       "contentHash": "b5cd8b5f0aeea6f0",
       "classifierVersion": "mi-v1.4-cost-guard",
       "processedAt": "2026-12-19T00:09:54.705Z",
-      "status": "skip",
-      "reason": "model_skip"
-    },
-    "0cf8edb9bc6e": {
-      "headline": "관세 올려도 수출 78% '쑥'…K뷰티, 다음 무대로 중남미 '정조준' - 머니투데이",
-      "contentHash": "9a8826ddc3636cfc",
-      "classifierVersion": "mi-v1.4-cost-guard",
-      "processedAt": "2026-12-19T00:09:43.561Z",
       "status": "skip",
       "reason": "model_skip"
     },
@@ -11273,5 +11345,5 @@
       "reason": "부고|별세|장례|obituary|funeral"
     }
   },
-  "nextClassificationSource": "Google News - US Trade Policy"
+  "nextClassificationSource": "매일경제 산업"
 }
