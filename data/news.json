@@ -1,7 +1,48 @@
 {
-  "updatedAt": "2026-12-20T04:07:15.036Z",
+  "updatedAt": "2026-12-20T08:06:44.166Z",
   "schemaVersion": "v2",
   "items": [
+    {
+      "id": 11939,
+      "lens": "정책",
+      "grade": "주요",
+      "impact": 3.6,
+      "factors": {
+        "salesRelevance": 4,
+        "timeUrgency": 2,
+        "marketSize": 5,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [],
+      "tags": [
+        "정책",
+        "철강",
+        "관세",
+        "원자재"
+      ],
+      "headline": "AISI, 2027년 철강 관세 유지 및 강화 요구",
+      "summary": "미국철강협회(AISI)가 2027년 철강 관세의 유지 및 강화를 요구하며 보호무역 기조 강화를 촉구했습니다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "미국철강협회(AISI), 2027년 철강 관세 유지 및 강화 요구"
+        },
+        {
+          "type": "content",
+          "text": "보호무역 기조에 따른 철강 수입 규제 강화 추진"
+        }
+      ],
+      "source": {
+        "name": "Google News - 통상·관세 정책 KR",
+        "url": "https://www.ferrotimes.com/news/articleView.html?idxno=52177"
+      },
+      "region": "KR",
+      "publishedAt": "2026-12-20T03:53:58.000Z",
+      "url": "https://www.ferrotimes.com/news/articleView.html?idxno=52177",
+      "linkCheckedAt": "2026-12-20T08:05:04.112Z",
+      "image": null
+    },
     {
       "id": 11934,
       "lens": "정책",
@@ -42,7 +83,18 @@
       "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307774",
       "linkCheckedAt": "2026-12-20T04:04:53.047Z",
       "image": "https://cdn.financialpost.co.kr/news/photo/202612/307774_416162_524.png",
-      "imageChecked": true
+      "imageChecked": true,
+      "relatedArticles": [
+        {
+          "id": 11945,
+          "headline": "일룸, 사다리차 비용 전가로 공정위 시정명령 받아",
+          "url": "https://stock.mk.co.kr/news/view/1220690",
+          "source": {
+            "name": "Google News - 가구·인테리어 업계 KR"
+          },
+          "publishedAt": "2026-12-20T03:00:11.000Z"
+        }
+      ]
     },
     {
       "id": 11920,
@@ -269,7 +321,18 @@
       "url": "https://finance.biggo.com/news/537860af-06d6-47bb-a3e4-f2b0f4720ef7",
       "linkCheckedAt": "2026-12-20T04:04:53.047Z",
       "image": "https://img.biggo.com/pPrt-frf0Kire4pMUJsCe4t7Ojk1NIgqiS_oSwc9wUI/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzUzNzg2MGFmLTA2ZDYtNDdiYi1hM2U0LWYyYjBmNDcyMGVmN18xNzk3NzMwMzU0X2RlZmF1bHQuanBn.jpg",
-      "imageChecked": true
+      "imageChecked": true,
+      "relatedArticles": [
+        {
+          "id": 11948,
+          "headline": "LG전자, 국내 온라인 AI 가전 순위 1위... 삼성전자 추격",
+          "url": "https://biz.chosun.com/en/en-it/2026/12/20/66QM2GGTZJD2VAF72AK2ZWJT2A/",
+          "source": {
+            "name": "Google News - LG Global"
+          },
+          "publishedAt": "2026-12-20T00:52:00.000Z"
+        }
+      ]
     },
     {
       "id": 11932,
@@ -555,6 +618,45 @@
       "url": "https://www.g-enews.com/article/World/2026/12/202612191759484112fbbec65dfb_1",
       "linkCheckedAt": "2026-12-19T20:03:55.777Z",
       "image": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026121918060702086fbbec65dfb1241113231.jpg",
+      "imageChecked": true
+    },
+    {
+      "id": 11949,
+      "lens": "경쟁사",
+      "grade": "주시",
+      "impact": 2.5,
+      "factors": {
+        "salesRelevance": 2,
+        "timeUrgency": 1,
+        "marketSize": 5,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [
+        "Haier"
+      ],
+      "tags": [
+        "하이얼",
+        "스마트홈",
+        "경쟁사동향"
+      ],
+      "headline": "하이얼, 세계 스마트홈 기업 1위 등극",
+      "summary": "하이얼이 세계 스마트홈 기업 1위에 올랐다는 소식입니다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "하이얼이 세계 스마트홈 기업 1위로 선정됨"
+        }
+      ],
+      "source": {
+        "name": "Google News - Haier Gree Hisense",
+        "url": "https://techpana.com/en/haier-ranked-worlds-number-one-smart-home-enterprise-2025/"
+      },
+      "region": "Global",
+      "publishedAt": "2026-12-19T19:03:18.000Z",
+      "url": "https://techpana.com/en/haier-ranked-worlds-number-one-smart-home-enterprise-2025/",
+      "linkCheckedAt": "2026-12-20T08:05:04.112Z",
+      "image": "https://techpana.com/cdn/pressroom-renditions/haier-brand_S1hur8ndST.max-1600x1600.jpg",
       "imageChecked": true
     },
     {
@@ -16382,7 +16484,7 @@
       "region": "KR",
       "publishedAt": "2026-12-05T23:00:03.000Z",
       "url": "https://www.yna.co.kr/amp/view/AKR20261204162900003",
-      "linkCheckedAt": "2026-12-06T01:23:20.804Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://img9.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102814580001300_P4.jpg",
       "imageChecked": true
     },
@@ -16426,7 +16528,7 @@
       "region": "KR",
       "publishedAt": "2026-12-05T23:00:00.000Z",
       "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002637",
-      "linkCheckedAt": "2026-12-06T01:23:20.804Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://cdn.it.chosun.com/news/photo/202612/3000000002637_502966_499.png",
       "imageChecked": true
     },
@@ -16598,7 +16700,7 @@
       "region": "US",
       "publishedAt": "2026-12-05T09:54:09.000Z",
       "url": "https://www.diplomacyandlaw.com/post/usmca-explained",
-      "linkCheckedAt": "2026-12-06T01:23:20.804Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://static.wixstatic.com/media/aa0720_c9e0c9b91fa64d63beedd0bb772ffab3~mv2.png/v1/fill/w_1672,h_941,al_c,q_90/aa0720_c9e0c9b91fa64d63beedd0bb772ffab3~mv2.png"
     },
     {
@@ -17460,7 +17562,7 @@
       "region": "KR",
       "publishedAt": "2026-12-04T07:11:32.000Z",
       "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212607",
-      "linkCheckedAt": "2026-12-06T01:23:20.804Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://cdn.lcnews.co.kr/news/photo/202612/212607_216503_1052.jpg",
       "imageChecked": true
     },
@@ -17645,7 +17747,7 @@
       "region": "KR",
       "publishedAt": "2026-12-03T23:24:03.000Z",
       "url": "https://m.ekn.kr/view.php?key=20261204028488618",
-      "linkCheckedAt": "2026-12-06T01:23:20.804Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://www.ekn.kr/mnt/file/202612/news-p.v1.20261204.1c7afce5880d40639bef2460c2563da3_R.jpg",
       "imageChecked": true
     },
@@ -17978,7 +18080,7 @@
       "region": "Global",
       "publishedAt": "2026-12-03T06:33:51.000Z",
       "url": "https://www.theshortcut.com/products/ecovacs-deebot-n30-omni",
-      "linkCheckedAt": "2026-12-06T01:23:20.804Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://www.theshortcut.com/img/asset/YXNzZXRzL3Byb2R1Y3RzL2F1dG8vZWNvdmFjcy1kZWVib3QtbjMwLW9tbmktMjAyNjExMjMwMzU4MDcuanBn/ecovacs-deebot-n30-omni-20261123035807.jpg?w=1200&h=630&fit=fill&bg=ffffff&s=e657d00e4882e42f74ed59fc4ea257e1",
       "imageChecked": true
     },
@@ -18353,7 +18455,7 @@
       "region": "KR",
       "publishedAt": "2026-12-03T02:32:58.000Z",
       "url": "https://www.yna.co.kr/view/AKR20261203091300030",
-      "linkCheckedAt": "2026-12-06T01:23:20.804Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://img2.yna.co.kr/etc/inner/KR/2026/12/03/AKR20261203091300030_01_i_P4.jpg",
       "imageChecked": true
     },
@@ -20152,7 +20254,7 @@
       "region": "KR",
       "publishedAt": "2026-11-30T13:29:30.000Z",
       "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602586",
-      "linkCheckedAt": "2026-12-06T01:23:20.804Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://cdn.autodaily.co.kr/news/photo/202611/602586_204946_287.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -34424,7 +34526,7 @@
       "region": "US",
       "publishedAt": "2026-11-13T09:48:04.000Z",
       "url": "https://www.bastillepost.com/global/article/6357162-full-supply-chain-in-shunde-drives-exports-of-small-home-appliances-to-apec-markets",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://image.bastillepost.com/640x/wp-content/uploads/global/2026/11/8508122_1794562440003_a_FB.jpg",
       "imageChecked": true
     },
@@ -34468,7 +34570,7 @@
       "region": "KR",
       "publishedAt": "2026-11-13T09:45:50.000Z",
       "url": "https://www.econovill.com/news/articleView.html?idxno=757240",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://cdn.econovill.com/news/thumbnail/202611/757240_734981_2449_v150.jpg",
       "imageChecked": true
     },
@@ -34506,7 +34608,7 @@
       "region": "KR",
       "publishedAt": "2026-11-13T09:07:44.000Z",
       "url": "https://www.hankyung.com/article/2026111357061",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://img.hankyung.com/photo/202611/AA.46415268.1.jpg",
       "imageChecked": true
     },
@@ -34592,7 +34694,7 @@
       "region": "Global",
       "publishedAt": "2026-11-13T08:15:52.000Z",
       "url": "https://t.co/RAQzyUNf3W",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": null
     },
     {
@@ -34731,7 +34833,7 @@
       "region": "Global",
       "publishedAt": "2026-11-13T04:59:00.000Z",
       "url": "https://vacuumwars.com/irobots-buyers-guide/",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://vacuumwars.com/wp-content/uploads/2025/03/iRobot-Roomba-Buyers-Guide-2025-1.png",
       "imageChecked": true
     },
@@ -34901,7 +35003,7 @@
       "region": "KR",
       "publishedAt": "2026-11-13T01:41:00.000Z",
       "url": "https://news.jtbc.co.kr/article/NB12327908",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://photo.jtbc.co.kr/news/jam_photo/202611/13/478b2a82-4988-4ceb-903b-9bb70532a659.jpg",
       "imageChecked": true
     },
@@ -35032,7 +35134,7 @@
       "region": "KR",
       "publishedAt": "2026-11-13T00:37:57.000Z",
       "url": "https://www.reviewtimes.co.kr/news/articleView.html?idxno=13382",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://cdn.reviewtimes.co.kr/news/photo/202611/13382_82905_3716.jpg",
       "imageChecked": true
     },
@@ -40958,7 +41060,7 @@
       "region": "Global",
       "publishedAt": "2026-11-06T16:20:07.000Z",
       "url": "https://www.moneycontrol.com/news/india/premium-products-lead-dhanteras-diwali-shopping-consumer-durables-see-20-25-growth-14073811.html",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://images.moneycontrol.com/static-mcnews/2025/08/20250819093402_air-conditioner.jpg",
       "imageChecked": true
     },
@@ -49649,7 +49751,7 @@
       "region": "US",
       "publishedAt": "2026-10-29T22:14:03.000Z",
       "url": "https://www.channelnews.com.au/lg-profits-surge-56-but-thin-tv-and-appliance-margins-reveal-why-subscriptions-is-a-potenial-option-in-australia/",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://www.channelnews.com.au/wp-content/uploads/2025/11/image-1-3.png"
     },
     {
@@ -49923,7 +50025,7 @@
       "region": "US",
       "publishedAt": "2026-10-29T15:35:52.000Z",
       "url": "https://cei.org/news_releases/report-urges-renewal-of-us-mexico-canada-usmca-trade-agreement/",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://cei.org/wp-content/uploads/2026/10/GettyImages-1197760637-1200x628.jpg",
       "imageChecked": true
     },
@@ -49966,7 +50068,7 @@
       "region": "KR",
       "publishedAt": "2026-10-29T15:30:00.000Z",
       "url": "https://www.donga.com/news/Economy/article/all/20261029/134894463/1",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/10/29/134894471.1.jpg",
       "imageChecked": true
     },
@@ -63119,7 +63221,7 @@
       "region": "KR",
       "publishedAt": "2026-10-19T15:53:00.000Z",
       "url": "https://www.chosun.com/economy/industry-company/2026/10/20/LDDCTRVPARBWBIGVFX4IBXXHYQ/",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://www.chosun.com/resizer/v2/L7EIP6PTUFA5XPLW3DYRVZA74Q.png?auth=e8f465e35aed423d61fe2c87dd2bf8fa80179dc03d83e4dc93797bf858e97465&width=480&height=252&smart=true",
       "imageChecked": true
     },
@@ -63376,7 +63478,7 @@
       "region": "EU",
       "publishedAt": "2026-10-19T09:10:47.000Z",
       "url": "https://simplywall.st/stocks/se/consumer-durables/sto-elux-b/ab-electrolux-shares/news/3-european-appliance-stocks-that-could-gain-from-china-trade",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://images.simplywall.st/asset/industry/4114000-choice2-card/1788982022432?w=1600&h=900&fit=cover",
       "imageChecked": true
     },
@@ -64022,7 +64124,7 @@
       "region": "KR",
       "publishedAt": "2026-10-19T01:00:00.000Z",
       "url": "https://www.etnews.com/20261019000017",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://img.etnews.com/news/article/2026/10/19/news-p.v1.20261019.fc7a591605b748cb87c06d687700fa6c_P1.jpg",
       "imageChecked": true
     },
@@ -73004,7 +73106,7 @@
       "region": "KR",
       "publishedAt": "2026-10-09T22:20:55.000Z",
       "url": "https://www.2news.co.kr/news/articleView.html?idxno=28391",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://cdn.2news.co.kr/news/photo/202610/28391_19333_1952.jpeg",
       "imageChecked": true
     },
@@ -73042,7 +73144,7 @@
       "region": "US",
       "publishedAt": "2026-10-09T20:58:00.000Z",
       "url": "https://www.law360.com/amp/articles/2536233",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://static.law360news.com/images/law360_square_logo_2021.png",
       "imageChecked": true
     },
@@ -73123,7 +73225,7 @@
       "region": "US",
       "publishedAt": "2026-10-09T19:44:00.000Z",
       "url": "https://www.wdrbwave.com/2026/10/09/ge-appliances-says-it-will-continue-investing-louisville-despite-tariff-uncertainty/",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "assets/img/topics/policy.svg",
       "imageChecked": true,
       "imageOriginal": "https://gray-wave-prod.gtv-cdn.com/resizer/v2/IXYJHNG63RGSTAHWNTAYHFG4MU.jpeg?auth=b50355774cfdb7c06cdbb24fa7718f672618e7911c1020f52012bd4ac3da5517&width=1200&height=600&smart=true",
@@ -73167,7 +73269,7 @@
       "region": "Global",
       "publishedAt": "2026-10-09T18:19:00.000Z",
       "url": "https://9to5mac.com/2026/10/09/homekit-weekly-onvis-releases-a-matter-over-thread-outdoor-smart-plug-with-energy-monitoring/",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/plug.jpg?quality=82&strip=all&resize=1200,628",
       "imageChecked": true
     },
@@ -74729,7 +74831,7 @@
       "region": "KR",
       "publishedAt": "2026-10-08T00:28:00.000Z",
       "url": "https://www.kcnews.org/news/articleView.html?idxno=15324",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": null
     },
     {
@@ -76569,7 +76671,7 @@
       "region": "KR",
       "publishedAt": "2026-10-06T00:28:35.000Z",
       "url": "https://v.daum.net/v/5bIJKn3GaU",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202610/06/akn/20261006092836222xsla.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -83603,7 +83705,7 @@
       "region": "KR",
       "publishedAt": "2026-09-28T09:29:57.000Z",
       "url": "https://v.daum.net/v/20260928182957541",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202609/28/kukminilbo/20260928182959153kvvt.jpg",
       "imageChecked": true
     },
@@ -83687,7 +83789,7 @@
       "region": "EU",
       "publishedAt": "2026-09-28T07:52:30.000Z",
       "url": "https://www.bwmarketingworld.com/article/bwexclusive-bosch-home-comfort-india-calls-creative-pitch-for-hitachi-bosch-ac-brands-625801",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": null
     },
     {
@@ -83865,7 +83967,7 @@
       "region": "US",
       "publishedAt": "2026-09-28T06:56:00.000Z",
       "url": "https://finance.biggo.com/news/a8661e34-e641-428f-a886-3f3db28648a8",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://img.biggo.com/GHkrE6cRbRaIpee2J2Cw7wwkmtCHEF1vvdAV6nZoUGw/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTA5L2E4NjYxZTM0LWU2NDEtNDI4Zi1hODg2LTNmM2RiMjg2NDhhOF8xNzkwNTc4NzkxX2RlZmF1bHQuanBn.jpg",
       "imageChecked": true
     },
@@ -83912,7 +84014,7 @@
       "region": "KR",
       "publishedAt": "2026-09-28T06:16:00.000Z",
       "url": "https://www.yonhapnewstv.co.kr/news/AKR2026092815153592u",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://media.yonhapnewstv.co.kr/article/AKR/20260928/AKR2026092815153592u_01_i.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -87026,7 +87128,7 @@
       "region": "KR",
       "publishedAt": "2026-09-24T21:01:30.000Z",
       "url": "https://v.daum.net/v/XG2ZDyx2yl?f=p",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202609/25/dt/20260925060131391wkaa.png",
       "imageChecked": true
     },
@@ -99412,7 +99514,7 @@
       },
       "publishedAt": "2026-09-14T01:24:41.000Z",
       "url": "https://www.theguru.co.kr/news/article.html?no=107022",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://www.theguru.co.kr/data/photos/20260938/art_17893480590152_57caa8.jpg",
       "imageChecked": true
     },
@@ -104742,7 +104844,7 @@
       },
       "publishedAt": "2026-09-07T22:41:14.000Z",
       "url": "https://electronics.economictimes.indiatimes.com/news/manufacturing/home-appliances-maker-novamax-to-invest-200-crore-in-new-manufacturing-facility-in-dmic/133877107",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "assets/img/topics/news.svg",
       "imageChecked": true,
       "imageOriginal": "https://etimg.etb2bimg.com/thumb/msid-133877107,imgsize-121468,width-1200,height=627,overlay-etelectronics,resizemode-75/news/manufacturing/home-appliances-maker-novamax-to-invest-200-crore-in-new-manufacturing-facility-in-dmic.jpg",
@@ -114588,7 +114690,7 @@
       },
       "publishedAt": "2026-08-26T11:07:16.000Z",
       "url": "https://www.mk.co.kr/news/world/12137169",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://pimg.mk.co.kr/news/cms/202608/26/news-p.v1.20260826.c6850b2dcc534e91af1d44c134865e03_R.jpg",
       "imageChecked": true
     },
@@ -122043,7 +122145,7 @@
       },
       "publishedAt": "2026-08-17T23:26:06.000Z",
       "url": "https://www.moomoo.com/news/post/74017824/whirlpool-ceo-bitzer-improvement-in-2q-sales-adjusted-loss-shows?futusource=news_newspage_recommend",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": null
     },
     {
@@ -123559,7 +123661,7 @@
       },
       "publishedAt": "2026-08-14T21:00:26.000Z",
       "url": "https://www.mk.co.kr/news/world/12128611",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://pimg.mk.co.kr/news/cms/202608/15/news-p.v1.20260814.328562e1612c44438a22439456de2c98_R.png",
       "imageChecked": true
     },
@@ -123606,7 +123708,7 @@
       },
       "publishedAt": "2026-08-14T21:00:00.000Z",
       "url": "https://www.etnews.com/20260814000229",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://img.etnews.com/news/article/2026/08/14/news-p.v1.20260814.fccad7a9d0e44262b863eb886215121f_P1.jpg",
       "imageChecked": true
     },
@@ -128130,7 +128232,7 @@
       },
       "publishedAt": "2026-08-11T08:00:00.000Z",
       "url": "https://www.etnews.com/20260811000333",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://img.etnews.com/news/article/2026/08/11/news-p.v1.20260811.ba9135d3eceb4f81a7481102949f1f87_P1.png",
       "imageChecked": true
     },
@@ -128176,7 +128278,7 @@
       },
       "publishedAt": "2026-08-11T06:46:17.000Z",
       "url": "https://www.fonearena.com/blog/489307/haier-f17-washer-dryer-price-india-features.html",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://images.fonearena.com/blog/wp-content/uploads/2026/08/Haier-F17-washing-machine-series.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -128271,7 +128373,7 @@
       },
       "publishedAt": "2026-08-11T06:22:00.000Z",
       "url": "https://biz.sbs.co.kr/article/20000328005",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://img.biz.sbs.co.kr/upload/2026/08/11/Fsy1786440043587.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -135062,7 +135164,7 @@
       },
       "publishedAt": "2026-08-05T00:26:32.000Z",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=41315",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://cdn.aitimes.kr/news/thumbnail/202608/41315_62213_2617_v150.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -135121,7 +135223,7 @@
       },
       "publishedAt": "2026-08-05T00:06:55.000Z",
       "url": "https://www.g-enews.com/article/Global-Biz/2026/08/2026080509052440560c8c1c064d_1",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20260805090618062050c8c1c064d22114611240.jpg",
       "imageChecked": true
     },
@@ -135380,7 +135482,7 @@
       },
       "publishedAt": "2026-08-04T22:52:03.000Z",
       "url": "https://www.nytimes.com/2026/07/22/world/canada/canada-trump-tariffs-trade.html",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": null
     },
     {
@@ -135420,7 +135522,7 @@
       },
       "publishedAt": "2026-08-04T22:29:58.000Z",
       "url": "https://www.news1.kr/amp/world/usa-canada/6249314",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": null
     },
     {
@@ -135535,7 +135637,7 @@
       },
       "publishedAt": "2026-08-04T21:11:00.000Z",
       "url": "https://v.daum.net/v/20260805061133323",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202608/05/NEWS1/20260805061133441lqea.jpg",
       "imageChecked": true
     },
@@ -135852,7 +135954,7 @@
       },
       "publishedAt": "2026-08-04T16:40:00.000Z",
       "url": "https://finance.yahoo.com/markets/stocks/articles/whirlpools-q2-earnings-miss-lower-164000435.html",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": null
     },
     {
@@ -136640,7 +136742,7 @@
       },
       "publishedAt": "2026-08-04T07:31:37.000Z",
       "url": "https://warontherocks.com/is-washington-rewriting-the-north-american-trade-agreement-around-china/",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://warontherocks.com/wp-content/uploads/wotr-og-images/wotr-og-46031-29430ef33045.jpg",
       "imageChecked": true
     },
@@ -136968,7 +137070,7 @@
       },
       "publishedAt": "2026-08-04T03:02:28.000Z",
       "url": "https://www.applianceretailer.com.au/fisher-paykel-appliances-unveils-new-auckland-hq/",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://www.applianceretailer.com.au/wp-content/uploads/2026/08/Fisher-Paykel-HQ-Auckland-feature-image.jpg",
       "imageChecked": true
     },
@@ -137009,7 +137111,7 @@
       },
       "publishedAt": "2026-08-04T01:19:02.000Z",
       "url": "https://www.asiae.co.kr/en/article/2026080315572109051",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://cphoto.asiae.co.kr/listimglink/1/2026080315501067855_1785739810.jpg",
       "imageChecked": true
     },
@@ -137397,7 +137499,7 @@
       },
       "publishedAt": "2026-08-03T18:31:00.000Z",
       "url": "https://www.financialcontent.com/article/bizwire-2026-8-3-monogram-opens-submissions-for-the-inaugural-iconic-kitchen-design-awards",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://cdn.newsrpm.com/image/537006?maxWidth=1200",
       "imageChecked": true
     },
@@ -138005,7 +138107,7 @@
       },
       "publishedAt": "2026-08-03T02:50:54.000Z",
       "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=274022",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://www.businesskorea.co.kr/news/thumbnail/202608/274022_281331_505_v150.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -139315,7 +139417,7 @@
       },
       "publishedAt": "2026-08-02T02:47:39.000Z",
       "url": "https://www.newstnt.com/news/articleView.html?idxno=712524",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://www.newstnt.com/image/logo/snslogotrans_20260415040448.png",
       "imageChecked": true
     },
@@ -140553,7 +140655,7 @@
       },
       "publishedAt": "2026-07-31T02:21:38.000Z",
       "url": "https://www.channelnews.com.au/electrolux-back-in-the-black-as-new-ceos-turnaround-gains-traction/",
-      "linkCheckedAt": "2026-12-06T12:46:38.717Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://www.channelnews.com.au/wp-content/uploads/2025/11/image-1-3.png",
       "imageChecked": true
     },
@@ -145373,7 +145475,7 @@
       },
       "publishedAt": "2026-07-28T03:59:41.000Z",
       "url": "https://stockstory.org/us/stocks/nyse/jci/news/earnings/johnson-controls-earnings-what-to-look-for-from-jci-2",
-      "linkCheckedAt": "2026-12-06T01:22:38.082Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://stockstory.org/stockstory/company-image/JCI",
       "imageChecked": true
     },
@@ -146876,7 +146978,7 @@
       },
       "publishedAt": "2026-07-26T15:45:54.000Z",
       "url": "https://www.seoul.co.kr/news/economy/industry/2026/07/27/20260727031003",
-      "linkCheckedAt": "2026-12-06T01:22:38.082Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://img.seoul.co.kr//img/upload/2026/07/27/SSC_20260727004552_O2.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -149536,7 +149638,7 @@
       },
       "publishedAt": "2026-07-24T00:25:21.000Z",
       "url": "https://www.channelnews.com.au/how-hisense-is-quietly-winning-australias-appliance-tv-war-while-rivals-lose-ground/",
-      "linkCheckedAt": "2026-12-06T01:22:38.082Z",
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z",
       "image": "https://www.channelnews.com.au/wp-content/uploads/2025/11/image-1-3.png",
       "imageChecked": true
     },
@@ -183856,7 +183958,7 @@
       "publishedAt": "2026-05-11T07:00:00.000Z",
       "url": "https://www.consumeraffairs.com/homeowners/lennox-warranty.html",
       "image": null,
-      "linkCheckedAt": "2026-12-06T01:22:38.082Z"
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z"
     },
     {
       "id": 25,
@@ -183895,7 +183997,7 @@
       "publishedAt": "2026-05-11T07:00:00.000Z",
       "url": "https://www.statista.com/statistics/220929/revenue-of-bsh-since-2005/",
       "image": null,
-      "linkCheckedAt": "2026-12-06T01:22:38.082Z"
+      "linkCheckedAt": "2026-12-20T08:04:16.713Z"
     },
     {
       "id": 4913,
