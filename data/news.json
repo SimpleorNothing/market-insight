@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-25T12:07:39.112Z",
+  "updatedAt": "2026-12-25T16:05:20.392Z",
   "schemaVersion": "v2",
   "items": [
+    {
+      "id": 12503,
+      "lens": "경쟁사",
+      "grade": "주시",
+      "impact": 2.9,
+      "factors": {
+        "salesRelevance": 2,
+        "timeUrgency": 4,
+        "marketSize": 3,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [
+        "Electrolux"
+      ],
+      "tags": [
+        "사이버공격",
+        "보안",
+        "일렉트로룩스"
+      ],
+      "headline": "일렉트로룩스, 카드 스키밍 사이버공격으로 온라인 결제 중단",
+      "summary": "일렉트로룩스 5개 웹사이트가 카드 스키밍 사이버공격을 받아 온라인 결제 시스템을 잠정 중단했습니다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "일렉트로룩스 5개 웹사이트 대상 카드 스키밍 공격 발생"
+        },
+        {
+          "type": "content",
+          "text": "보안 사고 대응 위해 온라인 결제 기능 일시 중단"
+        }
+      ],
+      "source": {
+        "name": "Google News - Electrolux",
+        "url": "https://beinsure.com/news/electrolux-suspends-online-payments-after-card-skimming-attack/"
+      },
+      "region": "EU",
+      "publishedAt": "2026-12-25T14:03:16.000Z",
+      "url": "https://beinsure.com/news/electrolux-suspends-online-payments-after-card-skimming-attack/",
+      "linkCheckedAt": "2026-12-25T16:04:19.962Z",
+      "image": null
+    },
     {
       "id": 12483,
       "lens": "정책",
@@ -1876,78 +1918,6 @@
       "imageChecked": true
     },
     {
-      "id": 12338,
-      "lens": "경쟁사",
-      "grade": "주시",
-      "impact": 3,
-      "factors": {
-        "salesRelevance": 3,
-        "timeUrgency": 2,
-        "marketSize": 4,
-        "sourceReliability": 3
-      },
-      "products": [],
-      "competitors": [
-        "하이센스"
-      ],
-      "tags": [
-        "하이센스",
-        "해외생산",
-        "공장준공",
-        "수출"
-      ],
-      "headline": "하이센스, 태국에 1억 3800만 달러 규모 가전 공장 준공",
-      "summary": "하이센스가 태국에 1억 3800만 달러를 투입해 수출 중심의 가전 공장을 신규 가동했다.",
-      "summaryPoints": [
-        {
-          "type": "content",
-          "text": "하이센스가 태국에 1억 3800만 달러 규모의 가전 공장을 가동함"
-        },
-        {
-          "type": "content",
-          "text": "신규 준공된 태국 공장은 주로 수출용 물량을 생산할 예정임"
-        }
-      ],
-      "source": {
-        "name": "Google News - TCL Hisense Panasonic Global",
-        "url": "https://app.dealroom.co/news/note/hisense-opens-138m-appliance-plant-in-thailand-mostly-for-export"
-      },
-      "region": "Global",
-      "publishedAt": "2026-12-23T20:36:39.000Z",
-      "url": "https://app.dealroom.co/news/note/hisense-opens-138m-appliance-plant-in-thailand-mostly-for-export",
-      "linkCheckedAt": "2026-12-24T00:09:34.910Z",
-      "image": null,
-      "relatedArticles": [
-        {
-          "id": 12188,
-          "headline": "하이센스, 태국 촌부리에 47억 바트 규모 가전 공장 준공",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX2FRTEhkRUlrQ3dPUWhXV1ZrYXdFck9jYXBVTFZ0RUVQUFlwWUZnQUVYT3NkRDFGR2RRdlFBVkNTUzg1Q2FTUzJIMGgtUElnMEtoV00zMVo2dGM4YS0zcHlNbEJUdVYzcnI0WHdmWnBoZXdIZXBsMloyUkxydEFPWURTbk1Ta0JJR3JSLURackJyZzlfQ196MG9Wd3BqcXlZOVJxS21EX2RydmxOdW03anZEMEtackYzX3F1eGdScEoyY3IydzVJ0gHMAUFVX3lxTE14N3FITzR4dnBBVzlwV2pjQ2NvZ3lJNWhjWXBqTVoxV0lLUHB3Y3c4WkYxODN3Y1l0Q3FlejlISXFMSnlRODMtbUlRLS1Ta29GUUxkbU1hZ1h2elpNcTRGRWdMS3hmdjA1QXY3YnFXS19vamt0UXlVcVdyU09TS1pzUW9KbkNLc2RWV3A3dk1oVnEzajgzeUI5c1FPa0k1eHB2dUJCY183eVcxRi1IXzFmQkRkeVFoSnZNMUdFMmdfQVl3WjBTeU9EN3VodQ?oc=5",
-          "source": {
-            "name": "Google News - TCL Hisense Panasonic Global"
-          },
-          "publishedAt": "2026-12-21T14:25:36.000Z"
-        },
-        {
-          "id": 12105,
-          "headline": "하이센스, 태국 촌부리에 47억 바트 규모 가전 공장 준공",
-          "url": "https://www.khaosodenglish.com/tech/2026/12/21/hisense-opens-4-7-billion-baht-appliance-factory-in-chonburi-eyes-global-exports/",
-          "source": {
-            "name": "Google News - Appliance Consumer & Retail US"
-          },
-          "publishedAt": "2026-12-21T14:25:36.000Z"
-        },
-        {
-          "id": 12260,
-          "headline": "하이센스, 태국 촌부리에 47억 바트 규모 수출 허브 공장 가동",
-          "url": "https://www.globalbrandsmagazine.com/hisense-chonburi-factory/",
-          "source": {
-            "name": "Google News - TCL Hisense Panasonic Global"
-          },
-          "publishedAt": "2026-12-22T04:16:50.000Z"
-        }
-      ]
-    },
-    {
       "id": 12321,
       "lens": "정책",
       "grade": "주요",
@@ -2614,68 +2584,6 @@
       "linkCheckedAt": "2026-12-23T08:05:20.097Z",
       "image": "https://cdn.econovill.com/news/thumbnail/202612/762075_741340_1940_v150.jpg",
       "imageChecked": true
-    },
-    {
-      "id": 12493,
-      "lens": "경쟁사",
-      "grade": "주요",
-      "impact": 3.8,
-      "factors": {
-        "salesRelevance": 3,
-        "timeUrgency": 5,
-        "marketSize": 3,
-        "sourceReliability": 5
-      },
-      "products": [
-        "청소기"
-      ],
-      "competitors": [
-        "드리미"
-      ],
-      "tags": [
-        "오프라인매장",
-        "철수",
-        "자금난",
-        "로봇청소기"
-      ],
-      "headline": "'자금난' 드리미, 한국 첫 플래그십 매장 철수",
-      "summary": "자금난을 겪고 있는 로봇청소기 브랜드 드리미가 한국 내 첫 플래그십 매장의 문을 닫는다.",
-      "summaryPoints": [
-        {
-          "type": "content",
-          "text": "자금난을 겪고 있는 드리미가 한국 첫 플래그십 매장을 철수함"
-        }
-      ],
-      "source": {
-        "name": "Google News - 로봇청소기·소형가전 경쟁 KR",
-        "url": "https://v.daum.net/v/01ceceJ6oV"
-      },
-      "region": "KR",
-      "publishedAt": "2026-12-23T07:16:48.000Z",
-      "url": "https://v.daum.net/v/01ceceJ6oV",
-      "linkCheckedAt": "2026-12-25T12:05:37.745Z",
-      "image": "https://img1.daumcdn.net/thumb/S800x400/?fname=https://t1.daumcdn.net/news/202612/23/bloter/20261223161648395dqsc.jpg",
-      "imageChecked": true,
-      "relatedArticles": [
-        {
-          "id": 12462,
-          "headline": "드리미, 자금난 여파로 한국 첫 플래그십 매장 폐쇄",
-          "url": "https://www.bloter.net/news/articleView.html?idxno=682188",
-          "source": {
-            "name": "Google News - 가전 소비·유통 KR"
-          },
-          "publishedAt": "2026-12-23T04:50:09.000Z"
-        },
-        {
-          "id": 12463,
-          "headline": "'자금난' 드리미, 한국 첫 플래그십 매장 철수",
-          "url": "https://v.daum.net/v/01ceceJ6oV?f=p",
-          "source": {
-            "name": "Google News - 로봇청소기·소형가전 경쟁 KR"
-          },
-          "publishedAt": "2026-12-23T07:16:48.000Z"
-        }
-      ]
     },
     {
       "id": 12257,
@@ -4529,47 +4437,6 @@
       ]
     },
     {
-      "id": 12498,
-      "lens": "경쟁사",
-      "grade": "주요",
-      "impact": 3.6,
-      "factors": {
-        "salesRelevance": 3,
-        "timeUrgency": 3,
-        "marketSize": 5,
-        "sourceReliability": 4
-      },
-      "products": [
-        "HVAC"
-      ],
-      "competitors": [
-        "Trane"
-      ],
-      "tags": [
-        "M&A",
-        "공조",
-        "Trane"
-      ],
-      "headline": "Trane Technologies, 67.5억 달러에 BAC 인수",
-      "summary": "Trane Technologies가 BAC를 67억 5000만 달러에 인수한다고 발표했습니다.",
-      "summaryPoints": [
-        {
-          "type": "content",
-          "text": "Trane Technologies는 BAC를 67억 5000만 달러에 인수하기로 결정"
-        }
-      ],
-      "source": {
-        "name": "Google News - HVAC Majors",
-        "url": "https://www.coolingpost.com/world-news/trane-technologies-to-buy-bac-for-6-75bn/"
-      },
-      "region": "Global",
-      "publishedAt": "2026-12-21T22:22:01.000Z",
-      "url": "https://www.coolingpost.com/world-news/trane-technologies-to-buy-bac-for-6-75bn/",
-      "linkCheckedAt": "2026-12-25T12:05:37.745Z",
-      "image": "https://www.coolingpost.com/wp-content/uploads/2023/12/BAC.jpg",
-      "imageChecked": true
-    },
-    {
       "id": 12255,
       "lens": "정책",
       "grade": "주요",
@@ -4728,6 +4595,80 @@
       "linkCheckedAt": "2026-12-21T16:05:14.293Z",
       "image": "https://legis1.com/og/article/trump-tariffs-now-rest-on-four-trade-laws-after/1c793e5e-dd63-4742-a92b-2b4b26bd6ffc",
       "imageChecked": true
+    },
+    {
+      "id": 12508,
+      "lens": "경쟁사",
+      "grade": "주시",
+      "impact": 3.2,
+      "factors": {
+        "salesRelevance": 3,
+        "timeUrgency": 2,
+        "marketSize": 5,
+        "sourceReliability": 3
+      },
+      "products": [],
+      "competitors": [
+        "하이센스"
+      ],
+      "tags": [
+        "하이센스",
+        "공장",
+        "태국",
+        "글로벌수출",
+        "신사업"
+      ],
+      "headline": "하이센스, 태국 촌부리에 47억 바트 규모 가전 공장 준공",
+      "summary": "하이센스가 태국 촌부리에 47억 바트 규모의 가전 공장을 준공하고 글로벌 수출 확대를 추진한다.",
+      "summaryPoints": [
+        {
+          "type": "content",
+          "text": "하이센스가 태국 촌부리에 47억 바트 규모의 가전 공장을 오픈함"
+        },
+        {
+          "type": "content",
+          "text": "해당 신공장을 거점으로 글로벌 수출 확대 전략을 추진함"
+        }
+      ],
+      "source": {
+        "name": "Google News - TCL Hisense Panasonic Global",
+        "url": "https://www.khaosodenglish.com/tech/2026/12/21/hisense-opens-4-7-billion-baht-appliance-factory-in-chonburi-eyes-global-exports/"
+      },
+      "region": "Global",
+      "publishedAt": "2026-12-21T14:25:36.000Z",
+      "url": "https://www.khaosodenglish.com/tech/2026/12/21/hisense-opens-4-7-billion-baht-appliance-factory-in-chonburi-eyes-global-exports/",
+      "linkCheckedAt": "2026-12-25T16:04:19.962Z",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/1418990_0.jpg",
+      "imageChecked": true,
+      "relatedArticles": [
+        {
+          "id": 12188,
+          "headline": "하이센스, 태국 촌부리에 47억 바트 규모 가전 공장 준공",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX2FRTEhkRUlrQ3dPUWhXV1ZrYXdFck9jYXBVTFZ0RUVQUFlwWUZnQUVYT3NkRDFGR2RRdlFBVkNTUzg1Q2FTUzJIMGgtUElnMEtoV00zMVo2dGM4YS0zcHlNbEJUdVYzcnI0WHdmWnBoZXdIZXBsMloyUkxydEFPWURTbk1Ta0JJR3JSLURackJyZzlfQ196MG9Wd3BqcXlZOVJxS21EX2RydmxOdW03anZEMEtackYzX3F1eGdScEoyY3IydzVJ0gHMAUFVX3lxTE14N3FITzR4dnBBVzlwV2pjQ2NvZ3lJNWhjWXBqTVoxV0lLUHB3Y3c4WkYxODN3Y1l0Q3FlejlISXFMSnlRODMtbUlRLS1Ta29GUUxkbU1hZ1h2elpNcTRGRWdMS3hmdjA1QXY3YnFXS19vamt0UXlVcVdyU09TS1pzUW9KbkNLc2RWV3A3dk1oVnEzajgzeUI5c1FPa0k1eHB2dUJCY183eVcxRi1IXzFmQkRkeVFoSnZNMUdFMmdfQVl3WjBTeU9EN3VodQ?oc=5",
+          "source": {
+            "name": "Google News - TCL Hisense Panasonic Global"
+          },
+          "publishedAt": "2026-12-21T14:25:36.000Z"
+        },
+        {
+          "id": 12260,
+          "headline": "하이센스, 태국 촌부리에 47억 바트 규모 수출 허브 공장 가동",
+          "url": "https://www.globalbrandsmagazine.com/hisense-chonburi-factory/",
+          "source": {
+            "name": "Google News - TCL Hisense Panasonic Global"
+          },
+          "publishedAt": "2026-12-22T04:16:50.000Z"
+        },
+        {
+          "id": 12338,
+          "headline": "하이센스, 태국에 1억 3800만 달러 규모 가전 공장 준공",
+          "url": "https://app.dealroom.co/news/note/hisense-opens-138m-appliance-plant-in-thailand-mostly-for-export",
+          "source": {
+            "name": "Google News - TCL Hisense Panasonic Global"
+          },
+          "publishedAt": "2026-12-23T20:36:39.000Z"
+        }
+      ]
     },
     {
       "id": 12080,
@@ -8269,7 +8210,7 @@
       "thumbFace": true
     },
     {
-      "id": 12382,
+      "id": 12501,
       "lens": "경쟁사",
       "grade": "주시",
       "impact": 3,
@@ -8286,30 +8227,40 @@
       "tags": [
         "신사업",
         "스마트홈",
-        "투자",
-        "M&A"
+        "투자"
       ],
       "headline": "메이디그룹, 3.6억 위안 규모 스마트홈 산업펀드 투자",
-      "summary": "메이디그룹이 국유 자본과 함께 10억 위안 규모의 스마트홈 산업펀드에 3억 6000만 위안을 투자할 예정이다.",
+      "summary": "메이디그룹이 국유 자본과 함께 10억 위안 규모의 스마트홈 산업 펀드에 3억 6000만 위안을 투자할 예정이다.",
       "summaryPoints": [
         {
           "type": "content",
-          "text": "메이디그룹, 10억 위안 규모 스마트홈 산업펀드 참여"
+          "text": "메이디그룹, 스마트홈 산업 펀드에 3억 6000만 위안 투자"
         },
         {
           "type": "content",
-          "text": "국유 자본과 함께 3억 6000만 위안 투자 집행 예정"
+          "text": "국유 자본과 공동으로 10억 위안 규모 펀드 조성"
         }
       ],
       "source": {
         "name": "Google News - Midea Global",
-        "url": "https://finance.biggo.com/news/d12ccd08-8544-4d1f-b44c-1159fab9419a"
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WUUl5bEE3Y25RVThBUUJBUkItT1UzcmNDTGNIMkRXRGY0NlBiZHNZeXlxajdmY2NYQ202TkVKSTZkWkFoMTl0QmVrUzUydzc5RDlIeFJuNlZaRmN0UzcxeUJ6OXdpMURSZ2s1aUtySllySWhQZlE?oc=5"
       },
       "region": "Global",
       "publishedAt": "2026-12-19T00:55:00.000Z",
-      "url": "https://finance.biggo.com/news/d12ccd08-8544-4d1f-b44c-1159fab9419a",
-      "linkCheckedAt": "2026-12-24T08:06:27.136Z",
-      "image": null
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WUUl5bEE3Y25RVThBUUJBUkItT1UzcmNDTGNIMkRXRGY0NlBiZHNZeXlxajdmY2NYQ202TkVKSTZkWkFoMTl0QmVrUzUydzc5RDlIeFJuNlZaRmN0UzcxeUJ6OXdpMURSZ2s1aUtySllySWhQZlE?oc=5",
+      "linkCheckedAt": "2026-12-25T16:04:19.962Z",
+      "image": null,
+      "relatedArticles": [
+        {
+          "id": 12382,
+          "headline": "메이디그룹, 3.6억 위안 규모 스마트홈 산업펀드 투자",
+          "url": "https://finance.biggo.com/news/d12ccd08-8544-4d1f-b44c-1159fab9419a",
+          "source": {
+            "name": "Google News - Midea Global"
+          },
+          "publishedAt": "2026-12-19T00:55:00.000Z"
+        }
+      ]
     },
     {
       "id": 11872,
@@ -15185,7 +15136,7 @@
       "region": "KR",
       "publishedAt": "2026-12-14T17:00:00.000Z",
       "url": "https://www.g-enews.com/article/World/2026/12/2026121419444224509a1f309431_1",
-      "linkCheckedAt": "2026-12-15T00:05:42.838Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20261214194512043389a1f30943117511616074.jpg",
       "imageChecked": true
     },
@@ -15511,7 +15462,7 @@
       "region": "KR",
       "publishedAt": "2026-12-14T09:47:12.000Z",
       "url": "https://www.fnnews.com/news/202612141847221884",
-      "linkCheckedAt": "2026-12-15T00:05:42.838Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://image.fnnews.com/resource/media/image/2026/12/14/202612141847082228_e.jpg",
       "imageChecked": true
     },
@@ -15655,7 +15606,7 @@
       "region": "Global",
       "publishedAt": "2026-12-14T07:58:29.000Z",
       "url": "https://villagepipol.com/hisense-ranks-first-in-smart-home-appliances-for-the-third-consecutive-year-in-the-2026-global-trust-index/",
-      "linkCheckedAt": "2026-12-15T00:05:42.838Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://villagepipol.com/wp-content/uploads/2026/12/Hisense-no.1-in-Smart-Home-Appliances-FI.jpg",
       "imageChecked": true
     },
@@ -15739,7 +15690,7 @@
       "region": "KR",
       "publishedAt": "2026-12-14T07:11:18.000Z",
       "url": "https://www.mk.co.kr/news/business/12233726",
-      "linkCheckedAt": "2026-12-15T00:05:42.838Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://pimg.mk.co.kr/news/cms/202612/15/20261215_01110204000003_L00.jpg",
       "imageChecked": true
     },
@@ -16249,7 +16200,7 @@
       "region": "Global",
       "publishedAt": "2026-12-14T00:25:10.000Z",
       "url": "https://www.marketscreener.com/news/midea-group-cancels-148-5-million-repurchased-shares-ce7850d9da8ef32d",
-      "linkCheckedAt": "2026-12-15T00:05:42.838Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": null
     },
     {
@@ -35386,7 +35337,7 @@
       "region": "Global",
       "publishedAt": "2026-11-21T00:00:05.000Z",
       "url": "https://en.sedaily.com/business/2026/11/21/half-of-korean-appliance-buyers-now-turn-to-ai",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://wimg.sedaily.com/news/cms/2026/11/20/news-p.v1.20261119.f85d77f4ad644815a391b737230319df_P2.jpg",
       "imageChecked": true
     },
@@ -35597,7 +35548,7 @@
       "region": "US",
       "publishedAt": "2026-11-20T22:13:50.000Z",
       "url": "https://www.rfdtv.com/canadian-agriculture-looks-for-stability-in-usmca-trade-talks",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://rfdtv.brightspotgocdn.com/dims4/default/a898102/2147483647/strip/true/crop/720x404+0+1/resize/730x410!/quality/90/?url=https%3A%2F%2Fcdn.jwplayer.com%2Fv2%2Fmedia%2FBDR3dW6P%2Fthumbnails%2FgUNaSsq8.jpg",
       "imageChecked": true
     },
@@ -36310,7 +36261,7 @@
       "region": "KR",
       "publishedAt": "2026-11-20T02:31:55.000Z",
       "url": "https://mbiz.heraldcorp.com/article/10943930",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://wimg.heraldcorp.com/",
       "relatedArticles": [
         {
@@ -40301,7 +40252,7 @@
       "region": "KR",
       "publishedAt": "2026-11-16T05:39:44.000Z",
       "url": "https://www.theguru.co.kr/news/article.html?no=109789",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://www.theguru.co.kr/data/photos/20261147/art_17948056051007_2261d8.jpg",
       "imageChecked": true
     },
@@ -49266,7 +49217,7 @@
       "region": "KR",
       "publishedAt": "2026-11-06T03:50:00.000Z",
       "url": "https://www.viva100.com/article/20261106500299",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/11/06/.cache/512/20261106500291.jpg?v=20261106133207",
       "imageChecked": true,
       "relatedArticles": [
@@ -49566,7 +49517,7 @@
       "region": "KR",
       "publishedAt": "2026-11-05T22:42:54.000Z",
       "url": "https://www.getnews.co.kr/news/articleViewAmp.html?idxno=886222",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "assets/img/topics/policy.svg",
       "imageChecked": true,
       "imageOriginal": "https://cdn.getnews.co.kr/news/photo/202611/886222_544561_408.jpg",
@@ -49956,7 +49907,7 @@
       "region": "Global",
       "publishedAt": "2026-11-05T12:31:57.000Z",
       "url": "https://www.multibagg.ai/market-pulse/articles/lg-home-appliance-growth-q2-ppt-cmw3iz6iu0044jk2rm6ewx96w",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://multibagg.blob.core.windows.net/company-details/articles/cmw3iz6iu0044jk2rm6ewx96w-1793881929395.png",
       "imageChecked": true
     },
@@ -50607,7 +50558,7 @@
       "region": "KR",
       "publishedAt": "2026-11-05T06:10:53.000Z",
       "url": "https://www.m-i.kr/news/articleView.html?idxno=2015004",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://cdn.m-i.kr/news/photo/202611/2015004_2015408_13.png",
       "imageChecked": true
     },
@@ -50867,7 +50818,7 @@
       "region": "KR",
       "publishedAt": "2026-11-05T02:15:48.000Z",
       "url": "https://theguru.co.kr/news/article.html?no=109316",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": null
     },
     {
@@ -52959,7 +52910,7 @@
       "region": "Global",
       "publishedAt": "2026-11-03T10:55:31.000Z",
       "url": "https://www.forbes.com/sites/paullamkin/2026/11/03/jetson-home-expands-beyond-hvac-with-smart-water-heater-and-ev-charger/",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": null
     },
     {
@@ -64430,7 +64381,7 @@
       "region": "KR",
       "publishedAt": "2026-10-24T21:13:19.000Z",
       "url": "https://www.g-enews.com/article/Global-Biz/2026/10/2026102506094231212bd56fbc3c_1",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20261025061139006642bd56fbc3c21121419978.jpg",
       "imageChecked": true
     },
@@ -64474,7 +64425,7 @@
       "region": "KR",
       "publishedAt": "2026-10-24T21:09:00.000Z",
       "url": "https://www.yna.co.kr/amp/view/AKR20261023163000003",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://img5.yna.co.kr/photo/yna/YH/2026/10/01/PYH2026100103230001300_P4.jpg",
       "imageChecked": true
     },
@@ -64512,7 +64463,7 @@
       "region": "US",
       "publishedAt": "2026-10-24T14:23:29.000Z",
       "url": "https://www.businesstoday.com.my/2026/10/24/trump-adds-more-products-into-canadian-tariff-list/",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": null,
       "relatedArticles": [
         {
@@ -64644,7 +64595,7 @@
       "region": "Global",
       "publishedAt": "2026-10-24T08:03:52.000Z",
       "url": "https://nation.africa/kenya/brand-book/lg-and-opalnet-showcase-ai-powered-solutions-for-efficient-business-operations-smart-home-connectivity-5517234",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": null
     },
     {
@@ -76507,7 +76458,7 @@
       "region": "US",
       "publishedAt": "2026-10-14T21:40:41.000Z",
       "url": "https://www.mlex.com/mlex/articles/2538139/us-trade-commission-hears-testimony-on-usmca-rules-of-origin",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://www.mlex.com/images/.png"
     },
     {
@@ -76838,7 +76789,7 @@
       "region": "EU",
       "publishedAt": "2026-10-14T13:53:07.000Z",
       "url": "https://euneighbourseast.eu/news/latest-news/ecovoucher-3332-families-in-moldova-replace-old-household-appliances-with-energy-efficient-equipment-supported-by-eu/",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": null
     },
     {
@@ -79726,7 +79677,7 @@
       "region": "KR",
       "publishedAt": "2026-10-11T20:00:00.000Z",
       "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=191728",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://cdn.alphabiz.co.kr/news/photo/202610/191728_152810_916.jpg",
       "imageChecked": true
     },
@@ -81457,7 +81408,7 @@
       "region": "Global",
       "publishedAt": "2026-10-08T18:16:41.000Z",
       "url": "https://vacuumwars.com/eufy-introduces-budget-friendly-auto-empty-c10-robot-vacuum/",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://vacuumwars.com/wp-content/uploads/2025/03/Eufy-C10-Robot-Vacuum-Launch.png",
       "imageChecked": true,
       "relatedArticles": [
@@ -102395,7 +102346,7 @@
       },
       "publishedAt": "2026-09-17T02:10:32.000Z",
       "url": "https://www.etnews.com/20260917000246",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://img.etnews.com/news/article/2026/09/17/news-p.v1.20260917.033eb86e5393459d80ac2e6b45db69c3_P1.jpg",
       "imageChecked": true
     },
@@ -102437,7 +102388,7 @@
       },
       "publishedAt": "2026-09-17T02:07:00.000Z",
       "url": "https://www.etoday.co.kr/news/view/2626662",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://img.etoday.co.kr/pto_db/2024/12/20241201165029_2109191_1200_800.jpg",
       "imageChecked": true
     },
@@ -102478,7 +102429,7 @@
       },
       "publishedAt": "2026-09-17T01:25:00.000Z",
       "url": "https://sports.khan.co.kr/article/202609171025013",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://images.khan.co.kr/article/2026/09/17/news-p.v1.20260917.83d973d6641a4fbabb0670f8fa139b22_P1.jpg",
       "imageChecked": true
     },
@@ -102792,7 +102743,7 @@
       },
       "publishedAt": "2026-09-16T21:37:00.000Z",
       "url": "https://m.sedaily.com/amparticle/20091843",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://wimg.sedaily.com/news/cms/2026/09/16/rcv.YNA.20260908.PXI20260908003101009_R.jpg",
       "imageChecked": true,
       "relatedArticles": [
@@ -108709,7 +108660,7 @@
       },
       "publishedAt": "2026-09-11T11:45:00.000Z",
       "url": "https://www.slashgear.com/2255674/daikin-amana-air-conditioner-recall-fire-risk/",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://www.slashgear.com/img/gallery/daikin-just-recalled-thousands-of-these-air-conditioners-over-a-serious-fire-risk/l-intro-1789110310.jpg",
       "imageChecked": true
     },
@@ -110984,7 +110935,7 @@
       "publishedAt": "2026-09-09T11:00:00.000Z",
       "url": "https://www.hankyung.com/article/2026090947011",
       "ingestionMethod": "manual-backfill",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z"
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z"
     },
     {
       "id": 6672,
@@ -114702,7 +114653,7 @@
       },
       "publishedAt": "2026-09-05T11:03:00.000Z",
       "url": "https://www.mashed.com/2247897/jd-power-highest-rated-refrigerator-brand-samsung/",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://www.mashed.com/img/gallery/the-refrigerator-brand-customers-rated-above-lg-and-whirlpool/l-intro-1788203110.jpg",
       "imageChecked": true
     },
@@ -119165,7 +119116,7 @@
       "region": "Global",
       "publishedAt": "2026-08-30T07:00:00.000Z",
       "url": "https://finance.biggo.com/news/e39468e5-8d4e-4660-bb33-644a440ae16d",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://img.biggo.com/cHwT459_fOmZslgyUH9Tfh70U80XH3VbMS7hk212L0E/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTA4L2UzOTQ2OGU1LThkNGUtNDY2MC1iYjMzLTY0NGE0NDBhZTE2ZF8xNzg4MTM4MDcxX2RlZmF1bHQuanBn.jpg",
       "imageChecked": true
     },
@@ -122260,7 +122211,7 @@
       },
       "publishedAt": "2026-08-26T07:10:44.000Z",
       "url": "https://www.munhwa.com/article/11612293",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://wimg.munhwa.com/news/cms/2026/08/26/news-p.v1.20260826.02646ad6d25a4b4fa213af0ede428784_R.png",
       "imageChecked": true,
       "relatedArticles": [
@@ -123855,7 +123806,7 @@
       },
       "publishedAt": "2026-08-24T11:32:29.000Z",
       "url": "https://www.bizcommunity.com/article/whirlpool-launches-the-w5-built-in-oven-set-in-sa-bringing-premium-smart-cooking-within-reach-186406a",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://biz-file.com/c/2608/820370-1200x624.png?5",
       "imageChecked": true
     },
@@ -124118,7 +124069,7 @@
       },
       "publishedAt": "2026-08-24T08:09:32.000Z",
       "url": "https://www.newstomato.com/ReadNews.aspx?no=1311231",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "assets/img/topics/news.svg",
       "imageChecked": true,
       "imageOriginal": "https://image.newstomato.com/newsimg/2026/8/24/1311231/attach.jpg?v=202608241709",
@@ -124249,7 +124200,7 @@
       },
       "publishedAt": "2026-08-24T07:31:00.000Z",
       "url": "https://www.etnews.com/20260824000274",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://img.etnews.com/news/article/2026/08/24/news-p.v1.20260824.590cf199598349f2b79ad07c87be1624_P1.png",
       "imageChecked": true
     },
@@ -124291,7 +124242,7 @@
       },
       "publishedAt": "2026-08-24T07:15:00.000Z",
       "url": "https://biz.chosun.com/en/en-it/2026/08/24/RYZTSRCILJDE5PUQ6ECVFGYVYE/",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://biz.chosun.com/resizer/v2/YH3AUGLJSVNFBN4E5YWOQSLKRE.JPG?auth=722d5df89e2f5ae7434230cb4508e6bc705d24f7dd3a717639638d6debfb3016&width=1200&height=630&smart=true",
       "imageChecked": true
     },
@@ -124374,7 +124325,7 @@
       },
       "publishedAt": "2026-08-24T06:23:25.000Z",
       "url": "https://insiderph.com/lg-pairs-space-saving-design-with-bigger-appliance-capacity",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://insiderph.com/uploads/articles/thumb_1787550981685_soeq4lb53fumnvjw169t-800x600.webp?v=1",
       "imageChecked": true
     },
@@ -127781,7 +127732,7 @@
       },
       "publishedAt": "2026-08-20T06:01:22.000Z",
       "url": "https://www.newstopkorea.com/news/articleView.html?idxno=47163",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://cdn.newstopkorea.com/news/photo/202608/47163_48258_1212.jpg",
       "imageChecked": true
     },
@@ -130290,7 +130241,7 @@
       },
       "publishedAt": "2026-08-16T05:44:16.000Z",
       "url": "https://www.m-i.kr/news/articleView.html?idxno=1402804",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "assets/img/topics/policy.svg",
       "imageChecked": true,
       "imageOriginal": "https://cdn.m-i.kr/news/thumbnail/202608/1402804_1190765_4357_v150.jpg",
@@ -130331,7 +130282,7 @@
       },
       "publishedAt": "2026-08-16T03:42:31.000Z",
       "url": "https://www.asiae.co.kr/en/article/2026081612423170158",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://cphoto.asiae.co.kr/listimglink/1/2026081612410882246_1786851668.png",
       "imageChecked": true
     },
@@ -152243,7 +152194,7 @@
       },
       "publishedAt": "2026-07-28T13:10:00.000Z",
       "url": "https://www.newspim.com/news/view/20260728001143",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://img.newspim.com/news/2026/07/28/2607282204482400_t1.jpg",
       "imageChecked": true
     },
@@ -152328,7 +152279,7 @@
       },
       "publishedAt": "2026-07-28T10:31:05.000Z",
       "url": "https://m.economictimes.com/magazines/panache/whirlpool-invests-over-rs-245-crore-to-expand-refrigerator-manufacturing-capacity-in-india/articleshow/132682012.cms",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://img.etimg.com/thumb/msid-132682030,width-1200,height-630,imgsize-149994,overlay-etpanache/articleshow.jpg",
       "imageChecked": true
     },
@@ -152598,7 +152549,7 @@
       },
       "publishedAt": "2026-07-28T07:55:00.000Z",
       "url": "https://www.ferrotimes.com/news/articleView.html?idxno=49417",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": null
     },
     {
@@ -152780,7 +152731,7 @@
       },
       "publishedAt": "2026-07-28T07:00:00.000Z",
       "url": "https://www.etnews.com/20260728000210",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://img.etnews.com/news/article/2026/07/28/news-p.v1.20260728.ebb0e66fe31b4c59ba3a0b1bf1ae5f2f_P1.png",
       "imageChecked": true
     },
@@ -152824,7 +152775,7 @@
       },
       "publishedAt": "2026-07-28T06:55:04.000Z",
       "url": "https://www.newstomato.com/ReadNews.aspx?no=1308471",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://image.newstomato.com/newsimg/2026/7/28/1308471/attach.jpg?v=202607281559",
       "imageChecked": true
     },
@@ -152953,7 +152904,7 @@
       },
       "publishedAt": "2026-07-28T00:15:03.000Z",
       "url": "https://www.news1.kr/world/usa-canada/6240927",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": null
     },
     {
@@ -153971,7 +153922,7 @@
       },
       "publishedAt": "2026-07-27T05:19:04.000Z",
       "url": "https://www.thestar.com/business/the-advocate/this-couple-spent-two-months-living-out-of-a-cooler-after-their-3k-fridge-broke-heres-how-we-got-their-money-back/article_78d11191-7b09-410b-9bde-0f6fe3e9b57e.html",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/2/57/25743151-3988-5eb7-943b-8017e167ab61/6a63c1eed8cbd.image.jpg?crop=1763%2C926%2C0%2C125&resize=1200%2C630&order=crop%2Cresize",
       "imageChecked": true
     },
@@ -155277,7 +155228,7 @@
       },
       "publishedAt": "2026-07-25T05:00:04.000Z",
       "url": "https://v.daum.net/v/20260725140004458",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202607/25/552786-gygG85f/20260725140004954fbry.png",
       "imageChecked": true,
       "relatedArticles": [
@@ -155331,7 +155282,7 @@
       },
       "publishedAt": "2026-07-25T05:00:00.000Z",
       "url": "https://www.khan.co.kr/article/202607251400001",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://img.khan.co.kr/news/2026/07/25/news-p.v1.20260723.ffd4846f50524d1985c7ba343548d533_P1.jpg",
       "imageChecked": true
     },
@@ -155368,7 +155319,7 @@
       },
       "publishedAt": "2026-07-25T02:46:50.000Z",
       "url": "https://www.vietnam.vn/ko/tong-thong-sheinbaum-thong-bao-lua-chon-cua-mexico-truoc-dot-ap-thue-moi-cua-my",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "assets/img/topics/policy.svg",
       "imageChecked": true,
       "imageOriginal": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/07/25/1784945619880_130425-mexicocanda.jpeg",
@@ -159197,7 +159148,7 @@
       },
       "publishedAt": "2026-07-22T07:11:11.000Z",
       "url": "https://www.mk.co.kr/news/english/12104513",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://pimg.mk.co.kr/news/cms/202607/22/news-p.v1.20260722.de29d9ebc0964016a44e4635ad3f3442_R.jpeg",
       "imageChecked": true
     },
@@ -159241,7 +159192,7 @@
       },
       "publishedAt": "2026-07-22T06:41:55.000Z",
       "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=201625",
-      "linkCheckedAt": "2026-12-15T00:11:26.310Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "image": "https://cdn.energydaily.co.kr/news/photo/202607/201625_201392_415.jpg",
       "imageChecked": true
     },
@@ -175723,7 +175674,7 @@
       "publishedAt": "2026-06-24T08:56:00.000Z",
       "url": "https://biz.chosun.com/en/en-it/2026/06/24/4NY3GTJHMNGOVJVBIECLXITP5U/?outputType=amp",
       "image": "https://biz.chosun.com/resizer/v2/EKBXKCBV5FHSDHDNDDUHEUIV3Y.gif?auth=d09cc48e82a523090ac82e21451506f60a3c49ce7cebeeed8745b4e77f997b0c&width=654&height=343&smart=true",
-      "linkCheckedAt": "2026-12-15T00:04:23.919Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "imageChecked": true
     },
     {
@@ -175757,7 +175708,7 @@
       "publishedAt": "2026-06-24T08:12:00.000Z",
       "url": "https://www.chosun.com/economy/tech_it/2026/06/24/4FHXKZHF5VCRBNIK36RJ65DMBU/",
       "image": "https://www.chosun.com/resizer/v2/TPW2UQHSTJKBRDGKS3VEVNOSM4.jpg?auth=9e90212fbc255703790faf6f25c20170e7d0d7023b79a592b0fae6fe5435ffb2&width=1200&height=630&smart=true",
-      "linkCheckedAt": "2026-12-15T00:04:23.919Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "imageChecked": true
     },
     {
@@ -175791,7 +175742,7 @@
       "publishedAt": "2026-06-24T07:03:05.000Z",
       "url": "https://www.hankyung.com/article/2026062446371",
       "image": "https://img.hankyung.com/photo/202606/AA.44770924.1.jpg",
-      "linkCheckedAt": "2026-12-15T00:04:23.919Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "imageChecked": true
     },
     {
@@ -175826,7 +175777,7 @@
       "publishedAt": "2026-06-24T07:00:00.000Z",
       "url": "https://www.consumerreports.org/appliances/refrigerators/most-and-least-reliable-refrigerator-brands-a8271265835/",
       "image": "https://article.images.consumerreports.org/image/upload/t_article_tout/v1755106960/prod/content/dam/CRO-Images-2025/Home/CR-Home-InlineHero-Refrigerator-Reliability-0825",
-      "linkCheckedAt": "2026-12-15T00:04:23.919Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "imageChecked": true
     },
     {
@@ -175863,7 +175814,7 @@
       "publishedAt": "2026-06-24T07:00:00.000Z",
       "url": "https://www.etnews.com/20260624000096",
       "image": "https://img.etnews.com/news/article/2026/06/21/news-p.v1.20260621.98b638ee32a44ab2a6fa9981500a3499_P1.png",
-      "linkCheckedAt": "2026-12-15T00:04:23.919Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "imageChecked": true
     },
     {
@@ -175905,7 +175856,7 @@
       "publishedAt": "2026-06-24T06:42:35.000Z",
       "url": "https://v.daum.net/v/20260624154235758",
       "image": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202606/24/sbscnbc/20260624154236547prbx.jpg",
-      "linkCheckedAt": "2026-12-15T00:04:23.919Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "imageChecked": true
     },
     {
@@ -175944,7 +175895,7 @@
       "publishedAt": "2026-06-23T19:30:00.000Z",
       "url": "https://www.donga.com/news/amp/all/20260623/134160683/2",
       "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/06/23/134160677.3.jpg",
-      "linkCheckedAt": "2026-12-15T00:04:23.919Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "imageChecked": true
     },
     {
@@ -175978,7 +175929,7 @@
       "publishedAt": "2026-06-23T16:01:26.000Z",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N42V1H7:0-arcelik-says-it-completes-of-sale-of-buy-back-shares-to-whirlpool-emea-holdings-llc/",
       "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "linkCheckedAt": "2026-12-15T00:04:23.919Z",
+      "linkCheckedAt": "2026-12-25T16:03:32.951Z",
       "imageChecked": true
     },
     {
