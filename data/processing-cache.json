@@ -1,7 +1,87 @@
 {
   "schemaVersion": "v1",
-  "updatedAt": "2026-12-26T08:07:17.455Z",
+  "updatedAt": "2026-12-26T12:07:10.293Z",
   "entries": {
+    "c335463fe7c0": {
+      "headline": "산타의 선물 보따리…그 안에 숨은 산업의 힘 - 뷰어스",
+      "contentHash": "b6cf284dce917b18",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-26T12:06:51.894Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "f93651b5a091": {
+      "headline": "기아, 멕시코 페스케리아 공장에 6억 4,900만 달러 투자 - 다나와 자동차",
+      "contentHash": "9a3c3e0da9458b1f",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-26T12:06:49.755Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "be9a3c78ec42": {
+      "headline": "Best Washing Machines: Tested for Reliability - CNET",
+      "contentHash": "91816e2999b8c9aa",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-26T12:06:46.042Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "bc3d512167a7": {
+      "headline": "Guangdong TCL Smart Home Appliances Co., Ltd. Class A Market Cap – SZSE:002668 - TradingView",
+      "contentHash": "f43c81cec2c541c5",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-26T12:06:43.559Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "ef39c8bd2044": {
+      "headline": "인도 관세당국, 삼성전자 고위 임원 소환…OLED TV 관세 탈루 의혹 - 한국경제",
+      "contentHash": "408fcf523dd3ccb5",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-26T12:06:42.474Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "c72d01e052e5": {
+      "headline": "말 많았던 해리포터 '흑인 스네이프'…원작자 롤링은 극찬",
+      "contentHash": "b7fb8cece711ca2b",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-26T12:06:40.031Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "c7b8d5724de7": {
+      "headline": "엎친데 덮친 민주콩고…에볼라 창궐 와중에 곳곳 무력 분쟁",
+      "contentHash": "843359bb23bbb88d",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-26T12:06:39.017Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "0f5e59e19e16": {
+      "headline": "[세계의 지도자들] 클라우디아 셰인바움, 멕시코는 미국의 경제 압박을 어떻게 돌파할 것인가 - 강릉뉴스",
+      "contentHash": "18f3050916702346",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-26T12:06:22.107Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "aeaa71d182fb": {
+      "headline": "The Best Appliances to Buy for Your Home - Esquire",
+      "contentHash": "c52ed25bbafa6f3f",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-26T12:06:16.906Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "c8eac5697e49": {
+      "headline": "잇단 교통사고에 차량 수십대 고립…제주 대설·한파에 피해 속출",
+      "contentHash": "7c07d44b21817ee7",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-26T12:05:31.493Z",
+      "status": "prefilter",
+      "reason": "관광버스|교통사고|강진|지진 사망|실종자|tour bus|earthquake.*(?:dead|killed)"
+    },
     "23a3b0d7650b": {
       "headline": "[CES 2027 Preview] 1: \"AI Moves Beyond Demos to Make Money\"... Key Things to Watch at CES's 60th Anniversary in Las Vegas - 아시아경제",
       "contentHash": "de790a3a58e7b98d",
@@ -4671,14 +4751,6 @@
       "contentHash": "789b97365c72044b",
       "classifierVersion": "mi-v1.4-cost-guard",
       "processedAt": "2026-12-17T08:07:59.956Z",
-      "status": "skip",
-      "reason": "model_skip"
-    },
-    "be9a3c78ec42": {
-      "headline": "Best Washing Machines to Buy in 2026: Tested for Reliability - CNET",
-      "contentHash": "2cccf7488b4fcae1",
-      "classifierVersion": "mi-v1.4-cost-guard",
-      "processedAt": "2026-12-17T08:07:58.932Z",
       "status": "skip",
       "reason": "model_skip"
     },
@@ -12641,5 +12713,5 @@
       "reason": "징역|구속|살인|폭행|절도|성폭행|crime|sentenced to prison"
     }
   },
-  "nextClassificationSource": "Google News - Whirlpool"
+  "nextClassificationSource": "Google News - Appliance Tech (Refrigerant/AI/SmartHome)"
 }
