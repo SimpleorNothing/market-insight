@@ -1,7 +1,71 @@
 {
   "schemaVersion": "v1",
-  "updatedAt": "2026-12-29T04:13:58.975Z",
+  "updatedAt": "2026-12-29T08:08:23.040Z",
   "entries": {
+    "7f7f1be63d6a": {
+      "headline": "Flextronics to Lay Off 550 Employees at Sárvár Plant - Hungary Today",
+      "contentHash": "9471a0a6043d8160",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-29T08:07:17.134Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "9605b27f9fa8": {
+      "headline": "Electrolux Cyberattack May Have Exposed Australian Customer Data - Insurance Journal",
+      "contentHash": "b9945e023ec80aaa",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-29T08:07:10.848Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "cfd841797bef": {
+      "headline": "398 Central Park W, #15V, Upper West Side, New York, NY 10025 - Brownstoner",
+      "contentHash": "cc1c60adbacfe84e",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-29T08:07:07.246Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "f1223bdd02a3": {
+      "headline": "Midea Group Co. Ltd. Class A Market Cap – SZSE:000333 - TradingView",
+      "contentHash": "6969da533ad70a3c",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-29T08:07:06.206Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "d66c26dc9c5c": {
+      "headline": "Lan-Oak Park District plans pool, whirlpool, sauna repairs at Eisenhower Center in 2027 - The Lansing Journal",
+      "contentHash": "72919ff1493fcd59",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-29T08:07:03.859Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "1f020ed2fa14": {
+      "headline": "해킹 공포에 뒤집힌 IT 시총…삼성·LG·현대 IT서비스 3사, 네카오 추월",
+      "contentHash": "75170c5b6bed7aaf",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-29T08:07:01.546Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "cd36c16ac9f3": {
+      "headline": "“청년 1만명 넘게 취업시킨 삼성”…SSAFY 15기 수료식 개최",
+      "contentHash": "874d49205f58752c",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-29T08:07:00.571Z",
+      "status": "skip",
+      "reason": "model_skip"
+    },
+    "635100f99bcb": {
+      "headline": "[속보] 성북구 10대 살인범의 前 연인 ‘보복살인 교사’로 송치",
+      "contentHash": "a2753622cccdebc7",
+      "classifierVersion": "mi-v1.4-cost-guard",
+      "processedAt": "2026-12-29T08:05:50.661Z",
+      "status": "prefilter",
+      "reason": "징역|구속|살인|폭행|절도|성폭행|crime|sentenced to prison"
+    },
     "72cf57d11ed3": {
       "headline": "Weak domestic demand and exports: Where will the galvanized sheet market head in 2027? [SMM Analysis] - Shanghai Metals Market",
       "contentHash": "165a5c4faa58500c",
@@ -13145,5 +13209,5 @@
       "reason": "프로야구|프로축구|배구|농구|챔피언십|올림픽|football club|high school.*(?:football|volleyball|basketball)"
     }
   },
-  "nextClassificationSource": "Google News - TCL·하이센스·파나소닉 등 KR"
+  "nextClassificationSource": "매일경제 산업"
 }
